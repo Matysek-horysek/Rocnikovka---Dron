@@ -1,0 +1,9 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LoRa") (type "KiCad") (uri "C:/Users/matya/Documents/KiCad/10.0/footprints/LoRa.pretty") (options "") (descr ""))
+	(lib (name "SW_Push_4pin") (type "KiCad") (uri "C:/Users/matya/Documents/KiCad/10.0/SW_Push_4pin.pretty") (options "") (descr ""))
+	(lib (name "Texas_DRC0010J_VIA0.3_0.6") (type "KiCad") (uri "${KIPRJMOD}/Texas_DRC0010J_VIA0.3_0.6.pretty") (options "") (descr ""))
+	(lib (name "VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_VIA0.3_0.6") (type "KiCad") (uri "${KIPRJMOD}/VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_VIA0.3_0.6.pretty") (options "") (descr ""))
+	(lib (name "L_Taiyo-Yuden_NR-40xx_HandSoldering_MOJE") (type "KiCad") (uri "${KIPRJMOD}/L_Taiyo-Yuden_NR-40xx_HandSoldering_MOJE.pretty") (options "") (descr ""))
+	(lib (name "TDFN-12-1EP_3x3mm_P0.4mm_EP1.7x2.45mm_ThermalViasBig") (type "KiCad") (uri "${KIPRJMOD}/TDFN-12-1EP_3x3mm_P0.4mm_EP1.7x2.45mm_ThermalViasBig.pretty") (options "") (descr ""))
+)

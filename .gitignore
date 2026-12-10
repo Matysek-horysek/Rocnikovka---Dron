@@ -1,0 +1,22 @@
+# KiCad backups, locks, and local state
+*-backups/
+_autosave-*
+*.lck
+~*.lck
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+fp-info-cache
+*-cache.lib
+*.kicad_pcb-autosave
+*.sch-autosave
+
+# OS & Editor artifacts
+.history/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log

@@ -1,0 +1,253 @@
+(footprint "L_Taiyo-Yuden_NR-40xx_HandSoldering"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Inductor, Taiyo Yuden, NR series, Taiyo-Yuden_NR-40xx, 4.0mmx4.0mm")
+	(tags "inductor taiyo-yuden nr smd")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(uuid "8eeba88c-4466-4661-80d6-62cacfe68b90")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Taiyo-Yuden_NR-40xx_HandSoldering"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "5cc4350e-7ae2-4d78-bbef-96b5e4669377")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f061a685-a000-43e9-ad22-a01e47453b43")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3cb444dc-bb07-4b61-8fa4-9d6327f18a25")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.25 -2.25)
+		(end -3.25 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c7a0653c-7d46-4712-8f7b-06b308d946b9")
+	)
+	(fp_line
+		(start -3.25 2.25)
+		(end 3.25 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fcf26de4-431f-4b5e-8a0a-02a0e4a9a90d")
+	)
+	(fp_line
+		(start 3.25 -2.25)
+		(end -3.25 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e988fb6a-812d-4ad9-95df-e3d345a9d2fb")
+	)
+	(fp_line
+		(start 3.25 2.25)
+		(end 3.25 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b4bae2a6-8e43-4be1-a16d-7aa02fe35c26")
+	)
+	(fp_line
+		(start -2 -1.25)
+		(end -1.25 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8fcdae6f-7f69-4bbd-8437-c9d7e9b6433d")
+	)
+	(fp_line
+		(start -2 0)
+		(end -2 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3bb008b4-e163-4e70-b7f5-93af8c000402")
+	)
+	(fp_line
+		(start -2 0)
+		(end -2 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bfaa0a7a-8b32-4c0e-8481-13f4040c81c2")
+	)
+	(fp_line
+		(start -2 1.25)
+		(end -1.25 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c8b3f92d-73a2-4db0-aaa0-97390a3b7a16")
+	)
+	(fp_line
+		(start -1.25 -2)
+		(end 0 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dd66adc4-3efc-4106-a4db-19ea35cd3012")
+	)
+	(fp_line
+		(start -1.25 2)
+		(end 0 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "143ec114-b5be-4059-a536-7464f0ee4a76")
+	)
+	(fp_line
+		(start 1.25 -2)
+		(end 0 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "366ed416-ef56-4f85-bf08-f66886627cbc")
+	)
+	(fp_line
+		(start 1.25 2)
+		(end 0 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3770bbef-71e5-4a7d-a2f7-d4d62588374b")
+	)
+	(fp_line
+		(start 2 -1.25)
+		(end 1.25 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85d67ac1-9fda-43da-a8e9-aad8789bc993")
+	)
+	(fp_line
+		(start 2 0)
+		(end 2 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6fb043f7-8edd-4b97-8879-6d664f6289d1")
+	)
+	(fp_line
+		(start 2 0)
+		(end 2 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1336fbc1-5ac1-4955-b44f-73c1628c22b9")
+	)
+	(fp_line
+		(start 2 1.25)
+		(end 1.25 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9343bcfc-2db8-425a-8b8a-88abf12227a2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "65797cc1-aeb7-4940-973e-7c01b3b74688")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.9 0)
+		(size 2.2 3.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e16cd2fe-636e-4e97-952d-89e9d4beb9f8")
+	)
+	(pad "2" smd rect
+		(at 1.9 0)
+		(size 2.2 3.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4fd0a282-45a6-4446-ac84-7342a1bea58e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Taiyo-Yuden_NR-40xx.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

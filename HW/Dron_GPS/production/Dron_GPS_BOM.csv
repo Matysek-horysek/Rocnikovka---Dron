@@ -1,0 +1,14 @@
+﻿Oznaceni;Hodnota / Typ;Pocet;Pouzdro / Footprint;Kde vzit;MPN / Nahrada;Odkaz;Cena (Kc);Poznamka
+U1;SAM-M10Q;1;SAM-M10Q-00B (LGA-20 15.5x15.5mm);Koupit (TME);SAM-M10Q-00B;https://www.tme.eu/cz/katalog/?search=SAM-M10Q-00B;;u-blox M10 GNSS modul s integrovanou antenou
+U2;QMC5883L;1;LGA-16_3x3mm_P0.5mm;Koupit (mimo TME);QMC5883L;https://www.lcsc.com/search?q=QMC5883L;;Na TME neni skladem - LCSC / AliExpress / vykuchat z GY-271
+IC1;RT9080-33GJ5;1;SOT-23-5 (SOT94P280X100-5N);Koupit (Mouser / TME nahrada);RT9080-33GJ5 (TME: AP2112K-3.3TRG1 / MIC5504-3.3YM5);https://www.tme.eu/cz/katalog/?search=AP2112K-3.3TRG1;;"3.3V LDO. RT9080 je na Mouser/DigiKey; na TME pinove shodny AP2112K-3.3TRG1 nebo MIC5504-3.3YM5"
+J1;Conn_01x06 (JST-GH 6pin);1;JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal;Koupit (TME);SM06B-GHS-TB;https://www.tme.eu/cz/katalog/?search=SM06B-GHS-TB;;6pin JST-GH konektor (5V, GND, TX, RX, SDA, SCL)
+Q1;BSS138;1;SOT-23;Koupit (TME);BSS138;https://www.tme.eu/cz/katalog/?search=BSS138+SOT23;;N-MOSFET pro spinani GPS_FIX LED
+D1;SMF5V0A;1;D_SMF;Zbytek z ovladace (0 Kc);SMF5V0A-E3-08;https://www.tme.eu/cz/details/smf5v0a-e3-08/diody-transil-smd-jednosmerne/vishay/;0;Koupeno 10 ks k ovladaci (1 ks pouzit, 9 ks zbyva)
+D2;LED zelena;1;LED_0603;Mame doma (0 Kc);LG-Q396;;0;Domaci zasoba (LG-Q396)
+C1, C3, C5, C6;100nF;4;C_0603;Zbytek z ovladace (0 Kc);0603B104K500CT;https://www.tme.eu/cz/details/0603b104k500ct/kondenzatory-mlcc-smd/walsin/;0;Koupeno 20 ks k ovladaci (13 ks pouzito, 7 ks zbyva - staci na vsechny 4 ks)
+C2;1uF;1;C_0603;Zbytek z ovladace (0 Kc);CL10A105KB8NNNC;https://www.tme.eu/cz/details/cl10a105kb8nnnc/kondenzatory-mlcc-smd/samsung/;0;Koupeno 10 ks k ovladaci (2 ks pouzity, 8 ks zbyva)
+C4, C8;4.7uF;2;C_0603;Zbytek z ovladace (0 Kc);ZRB18AR6YA475KE05L;https://www.tme.eu/cz/details/zrb18ar6ya475ke05l/kondenzatory-mlcc-smd/murata/;0;Koupeno 10 ks k ovladaci (3 ks pouzity, 7 ks zbyva)
+C7;220nF;1;C_0603;Koupit (TME);CL10B224KB8NNNC (0603 X7R 25V/50V);https://www.tme.eu/cz/katalog/?search=CL10B224KB8NNNC;;Kondenzator k QMC5883L (SETP/C1)
+R1;1k;1;R_0603;Koupit (TME);0603 1k 1%;https://www.tme.eu/cz/katalog/?search=0603+1k+1%25;;Omezovaci rezistor pro D2 (pripadne lze osadit rezervnim 1k5 z ovladace)
+R2;1M;1;R_0603;Zbytek z ovladace (0 Kc);WR06X1004FTL;https://www.tme.eu/cz/details/wr06x1004ftl/rezistory-smd/walsin/;0;Koupeno 10 ks k ovladaci (2 ks pouzity, 8 ks zbyva)
