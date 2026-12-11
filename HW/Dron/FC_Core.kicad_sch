@@ -8331,6 +8331,16 @@
 		)
 		(uuid "fcceeba5-4613-4b52-9203-4bd306e60522")
 	)
+	(label "USB_D+"
+		(at 113.03 226.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0dac5296-a1ea-44e1-9dd9-0e26d7436877")
+	)
 	(label "SWCLK"
 		(at 58.42 90.17 0)
 		(effects
@@ -8390,16 +8400,6 @@
 			(justify left bottom)
 		)
 		(uuid "1e8691cc-7489-490d-b7f1-61b4968992ad")
-	)
-	(label "USB_D-"
-		(at 113.03 226.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "205652bc-8d47-416e-aca2-091ace348a2d")
 	)
 	(label "BUZZER"
 		(at 41.91 58.42 0)
@@ -8521,16 +8521,6 @@
 		)
 		(uuid "6e9ec96e-965c-4e08-8f61-502c9c71a10b")
 	)
-	(label "USB_D-_CON"
-		(at 68.58 226.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "72151c4e-a045-4483-93af-3573ee1b6b5d")
-	)
 	(label "BETA_INAV"
 		(at 248.92 168.91 180)
 		(effects
@@ -8560,6 +8550,16 @@
 			(justify left bottom)
 		)
 		(uuid "8a423231-e9a5-4730-a1c4-cbb970083b93")
+	)
+	(label "USB_D+_CON"
+		(at 68.58 226.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d140f95-8db0-40aa-9fb9-1f6587abb0dc")
 	)
 	(label "+5V_USB"
 		(at 87.63 213.36 180)
@@ -8622,16 +8622,6 @@
 		(uuid "b140f43a-5c15-46a9-af7e-0b749dba2a2d")
 	)
 	(label "USB_D+"
-		(at 113.03 223.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c89aa51a-6a7e-4d2d-9cba-164a79170833")
-	)
-	(label "USB_D+"
 		(at 246.38 143.51 180)
 		(effects
 			(font
@@ -8641,15 +8631,15 @@
 		)
 		(uuid "ceb66126-a05d-4f58-8910-9823ca50f3ce")
 	)
-	(label "USB_D+_CON"
-		(at 68.58 223.52 0)
+	(label "USB_D-"
+		(at 113.03 223.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "dcee9349-1f5d-4d9e-873c-1d11cfc74cba")
+		(uuid "cfbfff95-b07e-40df-94c4-17b209fb1f54")
 	)
 	(label "NRST"
 		(at 58.42 97.79 0)
@@ -8670,6 +8660,16 @@
 			(justify right bottom)
 		)
 		(uuid "e8fd2465-4b2f-4c74-8740-0ab8a6898517")
+	)
+	(label "USB_D-_CON"
+		(at 68.58 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eabecc1b-1836-4c5b-929b-bf26ac0eb4c8")
 	)
 	(label "USB_D+_CON"
 		(at 87.63 195.58 180)
