@@ -16128,7 +16128,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "2k2"
 			(at 52.324 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
