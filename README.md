@@ -7,7 +7,7 @@ ať to spolužák zohlední v návrhu desky: Betaflight má vestavěné ovladač
 
 ## Hardware (HW/)
 
-- `HW/Dron/` – letová jednotka / Flight Controller `STM32F405RGT6` + `ICM-42688-P` + `BMP280` + `W25Q128JVS` + `E28-2G4M12SX` + `TPS54331D` (hotové 4vrstvé PCB `57.5 × 50 mm`, M3 rozteč `56 × 42 mm`, `DRC 0/0`)
+- `HW/Dron/` – letová jednotka / Flight Controller `STM32F405RGT6` + `ICM-42688-P` + `BMP280` + `W25Q128JVS` + `E28-2G4M12SX` + `TPS54331D` (hotovo, 4vrstvé PCB `57.5 × 50 mm`, M3 rozteč `56 × 42 mm`, `ERC/DRC/Parity 0/0/0`, výrobní Gerbery + BOM ve složce `production/`)
 - `HW/Dron_GPS/` – externí GNSS + kompas modul `SAM-M10Q` + `QMC5883L` (hotovo, 4vrstvé PCB, výrobní Gerbery + BOM ve složce `production/`)
 - `HW/Dron_Controler/` – dálkový ovladač (hotovo, výrobní Gerbery + BOM ve složce `production/`)
 - `HW/Dron_ESC/` – 4-in-1 ESC pro 4S LiPo (rozpracováno)

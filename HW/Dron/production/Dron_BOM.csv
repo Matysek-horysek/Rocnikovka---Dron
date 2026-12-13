@@ -1,0 +1,50 @@
+﻿Oznaceni;Hodnota / Typ;Pocet;Pouzdro / Footprint;Kde vzit;MPN / Nahrada;Odkaz;Cena (Kc);Poznamka
+U2;STM32F405RGT6;1;LQFP-64 (10x10mm, P0.5mm);Koupit (TME);STM32F405RGT6;https://www.tme.eu/cz/katalog/?search=STM32F405RGT6;;Hlavni 32bit MCU (168 MHz, 1 MB Flash, FPU)
+U5;ICM-42688-P;1;LGA-14 (2.5x3.0mm, P0.5mm);Koupit (Mouser);ICM-42688-P;https://cz.mouser.com/en/ProductDetail/TDK-InvenSense/ICM-42688-P?qs=OlC7AqGiEDk8QrNAV728zw%3D%3D;;6-ose IMU (gyro + akcelerometr), SPI1
+U6;BMP280;1;Bosch LGA-8 (2.0x2.5mm, P0.65mm);Koupit (TME / Mouser);BMP280;https://www.tme.eu/cz/katalog/?search=BMP280;;Barometricky senzor tlaku/vysky, I2C1 (adresa 0x76)
+U3;W25Q128JVS;1;SOIC-8 (5.3x5.3mm, 208mil);Koupit (TME);W25Q128JVSIQ;https://www.tme.eu/cz/katalog/?search=W25Q128JVSIQ;;16 MB (128 Mbit) Blackbox SPI3 Flash, 208mil SOIC-8
+U7;E28-2G4M12SX;1;EBYTE SMD 14-pin (IPEX);Koupit (AliExpress / EBYTE);E28-2G4M12SX;https://www.aliexpress.com/item/1005010288386483.html;;2.4 GHz LoRa modul SX1280 s IPEX konektorem (+ dokoupit 2.4 GHz IPEX antenu)
+U1;TPS54331D;1;SOIC-8 (SOIC127P599X175-8N);Koupit (TME);TPS54331D / TPS54331DR;https://www.tme.eu/cz/katalog/?search=TPS54331D;;5V/3A step-down buck menic pro 4S LiPo (bez PowerPAD, verze D/DR)
+IC1;RT9080-33GJ5 (3.3V LDO);1;SOT-23-5 (SOT94P280X100-5N);Koupit (TME nahrada / Mouser);AP2112K-3.3TRG1 (nebo RT9080-33GJ5);https://www.tme.eu/cz/katalog/?search=AP2112K-3.3TRG1;;"3.3V 600mA LDO (na TME pinove shodna nahrada AP2112K-3.3TRG1; nepouzivat 300mA verzi!)"
+U4;USBLC6-2SC6;1;SOT-23-6;Zbytek z ovladace (0 Kc);USBLC6-2SC6;https://www.tme.eu/cz/details/usblc6-2sc6-aks/ochranne-diody-site/akyga-semi/aks1201/;0;Koupeno 10 ks k ovladaci (1 ks pouzit, 9 ks zbyva)
+Y1;8 MHz krystal (CL = 12 pF);1;SMD 5032-2Pin (5.0x3.2mm);Koupit (TME);8MHz 5032 2-pin CL=12pF;https://www.tme.eu/cz/katalog/?search=8MHz+5032+12pF;;"Dulezite: CL = 12 pF (odpovida C22/C23 = 18 pF; pri jine CL upravit C22/C23 viz soucastky.md)"
+L1;6.8uH (I_sat >= 4A);1;SMD 7.3x6.6mm (SRP7028A);Koupit (TME);SRP7028A-6R8M;https://www.tme.eu/cz/katalog/?search=SRP7028A-6R8M;;Stinena vykonova civka pro TPS54331D (Bourns SRP7028A 6.8uH)
+FB1, FB2;600R @ 100MHz (ferit);2;L_0603;Zbytek z ovladace (0 Kc);BLM18AG601SN1D;https://www.tme.eu/cz/details/blm18ag601sn1d/koralky-s-feritem/murata/;0;Koupeno 10 ks k ovladaci (1 ks pouzit, 9 ks zbyva)
+Q1;BC847B;1;SOT-23;Koupit (TME);BC847B;https://www.tme.eu/cz/katalog/?search=BC847B+SOT23;;NPN tranzistor pro spinani bzucaku BZ1 z PC13
+D1, D2, D3;B340A (Schottky 40V 3A);3;SMA (DO-214AC);Koupit (TME);B340A-13-F / SS34;https://www.tme.eu/cz/katalog/?search=B340A;;"D1: catch dioda bucku U1; D2/D3: OR-ing napajeni USB / 5V buck"
+D4;SMF18A (TVS 18V);1;D_SMF (SOD-123FL);Koupit (TME);SMF18A;https://www.tme.eu/cz/katalog/?search=SMF18A;;Jednosmerna 18V TVS ochrana na vstupu +BATT (4S LiPo max 16.8V)
+D7;BAT54S (dvojita Schottky);1;SOT-23;Koupit (TME);BAT54S;https://www.tme.eu/cz/katalog/?search=BAT54S+SOT23;;Ochranna clamping dioda (GND / +3V3) na vstupu CURR_SENSE (PA0)
+D10;1N4148W;1;SOD-123;Koupit (TME);1N4148W;https://www.tme.eu/cz/katalog/?search=1N4148W+SOD123;;Ochranna (flyback) dioda paralelne k bzucaku BZ1
+D5, D6, D8, D9;LED 0603;4;LED_0603;Mame doma (0 Kc);LED 0603 (barvy dle vyberu);;0;Indikacni LED (+5V, +3V3, stavove LED1/LED2) - domaci zasoba
+J1;JST-GH 8-pin (J_ESC);1;JST_GH_SM08B-GHS-TB (1.25mm);Koupit (TME);SM08B-GHS-TB;https://www.tme.eu/cz/katalog/?search=SM08B-GHS-TB;;8pin konektor pro propojeni s 4-in-1 ESC (+BATT, GND, DSH1-4, CURR, TLM)
+J2;JST-GH 6-pin (GPS);1;JST_GH_SM06B-GHS-TB (1.25mm);Koupit (TME);SM06B-GHS-TB;https://www.tme.eu/cz/katalog/?search=SM06B-GHS-TB;;6pin konektor pro externi Dron_GPS modul (+5V_SYS, GND, TX, RX, SDA, SCL)
+J3;Kolikova lista 1x5 (SWD);1;PinHeader 1x05 P2.54mm Vertical;Mame doma (0 Kc);PinHeader 1x5 2.54mm;;0;SWD konektor 1:1 pro ST-LINK Nucleo CN4 (3V3, SWCLK, GND, SWDIO, NRST)
+J4;USB-C 16-pin (USB 2.0);1;GCT USB4105-GF-A (16P);Zbytek z ovladace (0 Kc);USB4105-GF-A;https://www.tme.eu/cz/details/usb4105-gf-a/konektory-usb-a-ieee1394/gct/;0;Koupeno 3 ks k ovladaci (2 ks pouzity, 1 ks zbyva presne pro FC)
+BZ1;Aktivni 5V bzucak (12mm);1;THT 12x9.5mm, roztec RM7.6mm;Koupit (TME);Aktivni buzzer 5V 12mm RM7.6;https://www.tme.eu/cz/katalog/?search=buzzer+5V+12mm+7.6mm;;Aktivni 5V bzucak (napajen z +5V pres R17=47R a Q1)
+C1, C2;4.7uF (min. 35-50V X7R);2;C_1206;Koupit (TME);1206 4.7uF 50V X7R;https://www.tme.eu/cz/katalog/?search=1206+4.7uF+50V+X7R;;Vstupni kondenzatory bucku U1 (+BATT 4S max 16.8V) - nutne min. 35-50V X7R!
+C8, C9;47uF (min. 10-16V X5R/X7R);2;C_1206;Koupit (TME);1206 47uF 16V X5R;https://www.tme.eu/cz/katalog/?search=1206+47uF+16V;;Vystupni kondenzatory bucku U1 (+5V) - min. 10-16V X5R/X7R
+C3, C5, C32;10nF (50V X7R);3;C_0603;Zbytek z ovladace (0 Kc);CC0603KRX7R9BB103;https://www.tme.eu/cz/details/cc0603krx7r9103/kondenzatory-mlcc-smd/yageo/cc0603krx7r9bb103/;0;"Koupeno 10 ks k ovladaci (1 ks pouzit, 9 ks zbyva); 50V X7R splnuje i C3 na +BATT"
+C4, C12-C16, C19, C24, C27, C28, C30, C33, C34;100nF (50V X7R);13;C_0603;Dokoupit (TME) - zbyvaji jen 3 ks;0603B104K500CT (koupit min. 20 ks);https://www.tme.eu/cz/details/0603b104k500ct/kondenzatory-mlcc-smd/walsin/;;"Z ovladace (20 ks) bylo pouzito 13 + 4 na GPS = zbyvaji jen 3 ks; nutno dokoupit min. 10-20 ks (50V X7R i pro C4 bootstrap)"
+C6;1nF (50V C0G/X7R);1;C_0603;Koupit (TME);0603 1nF 50V C0G/X7R;https://www.tme.eu/cz/katalog/?search=0603+1nF+50V;;Kompenzace bucku TPS54331D (COMP)
+C7;47pF (50V C0G/NP0);1;C_0603;Koupit (TME);0603 47pF 50V C0G;https://www.tme.eu/cz/katalog/?search=0603+47pF+C0G;;Kompenzace bucku TPS54331D (COMP)
+C10, C18;1uF (16V/25V X5R/X7R);2;C_0603;Zbytek z ovladace (0 Kc);CL10A105KB8NNNC;https://www.tme.eu/cz/details/cl10a105kb8nnnc/kondenzatory-mlcc-smd/samsung/;0;Koupeno 10 ks k ovladaci (2 + 1 GPS pouzity, 7 ks zbyva)
+C11, C17;4.7uF (16V/25V X5R);2;C_0603;Zbytek z ovladace (0 Kc);ZRB18AR6YA475KE05L;https://www.tme.eu/cz/details/zrb18ar6ya475ke05l/kondenzatory-mlcc-smd/murata/;0;Koupeno 10 ks k ovladaci (3 + 2 GPS pouzity, 5 ks zbyva)
+C20, C21, C26, C31;2.2uF (16V/25V X5R/X7R);4;C_0603;Koupit (TME);0603 2.2uF 16V/25V X5R;https://www.tme.eu/cz/katalog/?search=0603+2.2uF+25V;;"C20/C21: STM32 VCAP (low ESR MLCC); C26: USB VBUS; C31: IMU VDD"
+C22, C23;18pF (50V C0G/NP0);2;C_0603;Koupit (TME);0603 18pF 50V C0G/NP0;https://www.tme.eu/cz/katalog/?search=0603+18pF+C0G;;"Zatezovaci kondenzatory ke krystalu Y1 (pro CL = 12 pF; viz soucastky.md)"
+C25;47nF (min. 50V X7R);1;C_0603;Koupit (TME);0603 47nF 50V X7R;https://www.tme.eu/cz/katalog/?search=0603+47nF+50V+X7R;;Oddeleni stineni USB-C SHIELD <-> GND paralelne k R24 (1M)
+C29;10uF (16V X5R);1;C_0603;Zbytek z ovladace (0 Kc);CL10A106MO8NQNC;https://www.tme.eu/cz/details/cl10a106mo8nqnc/kondenzatory-mlcc-smd/samsung/;0;Koupeno 10 ks k ovladaci (3 ks pouzity, 7 ks zbyva)
+R1;332k (1%);1;R_0603;Koupit (TME);0603 332k 1%;https://www.tme.eu/cz/katalog/?search=0603+332k+1%25;;UVLO delic na pinu EN bucku U1
+R2;68.1k (1%);1;R_0603;Koupit (TME);0603 68.1k 1%;https://www.tme.eu/cz/katalog/?search=0603+68.1k+1%25;;UVLO delic na pinu EN bucku U1
+R3;29.4k (1%);1;R_0603;Koupit (TME);0603 29.4k 1%;https://www.tme.eu/cz/katalog/?search=0603+29.4k+1%25;;Kompenzace bucku U1 (COMP)
+R4;10.2k (1%);1;R_0603;Koupit (TME);0603 10.2k 1%;https://www.tme.eu/cz/katalog/?search=0603+10.2k+1%25;;Zpetnovazebni delic VSENSE bucku U1 (nastavuje 5.0V)
+R5;1.96k (1%);1;R_0603;Koupit (TME);0603 1.96k 1%;https://www.tme.eu/cz/katalog/?search=0603+1.96k+1%25;;Zpetnovazebni delic VSENSE bucku U1 (nastavuje 5.0V)
+R6;56k (1%);1;R_0603;Koupit (TME);0603 56k 1%;https://www.tme.eu/cz/katalog/?search=0603+56k+1%25;;"Merici delic napeti baterie VBAT_SENSE (s R7 = 10k; 16.8V -> 2.55V)"
+R7, R10, R19, R25;10k (1%);4;R_0603;Zbytek z ovladace (0 Kc);RC0603FR-0710KL;https://www.tme.eu/cz/details/rc0603fr-0710k/rezistory-smd/yageo/rc0603fr-0710kl/;0;Koupeno 20 ks k ovladaci (10 ks pouzito, 10 ks zbyva)
+R8, R18, R20, R21;1k (1%);4;R_0603;Koupit (TME);0603 1k 1%;https://www.tme.eu/cz/katalog/?search=0603+1k+1%25;;"R18: proudovy ochranny odpor CURR_SENSE; R8/R20/R21: LED (+ 1 ks na Dron_GPS)"
+R9;680R (1%);1;R_0603;Koupit (TME);0603 680R 1%;https://www.tme.eu/cz/katalog/?search=0603+680R+1%25;;Omezovaci rezistor pro +3V3 indikacni LED D6
+R11, R12;5k1 (1%);2;R_0603;Zbytek z ovladace (0 Kc);AC0603FR-075K1L;https://www.tme.eu/cz/details/ac0603fr-075k1l/rezistory-smd/yageo/;0;Koupeno 10 ks k ovladaci (4 ks pouzity, 6 ks zbyva) - USB-C CC1/CC2
+R13, R14, R22;2k2 (1%);3;R_0603;Koupit (TME);0603 2k2 1%;https://www.tme.eu/cz/katalog/?search=0603+2k2+1%25;;"R13/R14: I2C1 pull-upy; R22: baze Q1 z PC13 (max 3 mA limit)"
+R15, R16;22R (1%);2;R_0603;Koupit (TME);0603 22R 1%;https://www.tme.eu/cz/katalog/?search=0603+22R+1%25;;Seriove tlumici rezistory na USB_D+ / USB_D- za ESD U4
+R17;47R (1%);1;R_0603;Koupit (TME);0603 47R 1%;https://www.tme.eu/cz/katalog/?search=0603+47R+1%25;;Omezovaci rezistor v serii s bzucakem BZ1
+R24;1M (1%, min. 50V);1;R_0603;Zbytek z ovladace (0 Kc);WR06X1004FTL;https://www.tme.eu/cz/details/wr06x1004ftl/rezistory-smd/walsin/;0;Koupeno 10 ks k ovladaci (2 + 1 GPS pouzity, 7 ks zbyva) - USB SHIELD
+R23;0R (DNP);1;R_0603;DNP (neosazovat);DNP;;0;"NEOSAZOVAT - rezerva pro prime propojeni SHIELD-GND; osadit jen R24 || C25"
