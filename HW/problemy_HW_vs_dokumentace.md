@@ -76,3 +76,22 @@ Přiřazení pinů bylo vytaženo přímo z netů na padech `U2` (STM32F405RGT6)
 2. Potvrdit bzučák na **PC13** a dělič **56k/10k** (pak opravit `.md`).
 3. Šlo by v příští revizi vyvést USART2 (PA2/PA3) na pájecí body jako záložní vstup pro přijímač?
 4. Jaký bude u ESC desky přesný převod proudového senzoru (bočník + zesilovač + odpor)?
+
+---
+
+## 5. Odpovědi autora HW (16. 12. 2026)
+
+1. **`PB5` (`BETA_INAV` → `R20 1k` → `D8`):** Ano, je to čistě **stavová LED (`LED0`)**. Název `BETA_INAV` zůstal jen historicky z původního návrhu schématu, žádnou jinou funkci nemá.
+2. **Bzučák `PC13`, dělič `56k / 10k` a ostatní rozdíly z tabulky 1:** **Potvrzeno — platí aktuální deska `HW/Dron/Dron.kicad_pcb`**, tj.:
+   - Bzučák je na **`PC13`** (`R22 = 2k2` → `Q1 BC847B`, aktivní v `1`), `PB4` je volný.
+   - Napěťový dělič je **`R6 = 56k` / `R7 = 10k`** (`×6,6`, `vbat_scale = 66`).
+   - Barometr **`U6` (`BMP280`)** na `I2C1` (`PB6/PB7`, adresa `0x76`) a Blackbox flash **`U3` (`W25Q128JVS`)** na `SPI3` (`PA15, PC10–PC12`) jsou osazené a zapojené přesně tak, jak jsi vytáhl z PCB.
+3. **Záložní `USART2` (`PA2/PA3`):** Současná revize FC (`HW/Dron`) už je finální (Gerbery + BOM připravené k výrobě), ale **v případné další revizi `PA2/PA3` určitě vyvedeme na pájecí pady** jako záložní UART pro přijímač.
+4. **Převod proudového senzoru na 4-in-1 ESC (`HW/Dron_ESC`):**
+   - Na ESC je **`INA139`** (`g_m = 1 mA/V`, napájený z `+10V_DRV`, lineární rozsah `0–3,3 V`), bočník **`R3 = 0,25 mΩ`** a zátěžový odpor **`R4 = 100 kΩ`** (+ ochranný sériový `R5 = 1 kΩ` do `/CURR_SENSE`).
+   - Převod vychází přesně **`25 mV/A`** (rozsah `0–132 A` při `3,3 V`) → v Betaflightu **`ibata_scale = 250`** *(místo původních `340`)*.
+   - *Poznámka k nákupu součástek:* pokud bychom při objednávání místo `0,25 mΩ` vzali běžnější bočník (`0,2 mΩ` / `0,3 mΩ` / `0,5 mΩ`), upravíme k němu odpovídajícím způsobem `R4` (`120k` / `82k` / `51k`), aby převod zůstal těsně kolem **`25 mV/A` (`ibata_scale ≈ 250`)** — přesnou finální hodnotu potvrdíme po objednání BOMu.
+
+### Doplňující upřesnění k bodu 2.5 (napájení při ladění z USB)
+- **`+5V_SYS` je napájené přes ORing Schottky diody jak z bucku (`D1`), tak z `+5V_USB` (`D2`)** — a konektor `J2` (GPS + kompas) bere napájení právě ze **`+5V_SYS`**.
+- Při ladění na stole **jen přes USB tedy poběží celý FC, IMU, barometr, flash, LoRa i externí GPS + kompas** (bez baterie neběží jen ESC a bzučák na `+5V` za buckem).
