@@ -17,35 +17,28 @@ ať to spolužák zohlední v návrhu desky: Betaflight má vestavěné ovladač
 ### 3D náhledy PCB (barevný interaktivní 3D prohlížeč + obrázky)
 
 #### Barevné interaktivní 3D modely (`.glb` — jako v KiCad 3D vieweru)
-> **Proč `.glb` nejde otevřít přímo kliknutím na GitHubu?** GitHub v náhledu souborů nativně neumí vykreslovat `.glb` (pouze jednobarevné `.stl`) a u souborů nad pár MB zobrazí jen *„View raw / we can't show files that are this big“*. Proto je v repozitáři připraven vlastní barevný 3D prohlížeč (`HW/3d/index.html`).
 
-- **Spuštění lokálně na Windows (1 dvojklik, bez instalace čehokoliv):**
-  Spusť dvojklikem soubor **`start_3d_viewer.bat`** v kořenu repozitáře (nebo v PowerShellu `.\start_3d_viewer.ps1`). Automaticky otevře prohlížeč na `http://127.0.0.1:8765/HW/3d/index.html` s přepínáním všech 4 desek a pohledy **Iso / Top (`F.Cu`) / Bottom (`B.Cu`) / Bok**.
-- **Na Linuxu / macOS (nebo s Pythonem):**
-  ```bash
-  python3 -m http.server 8765
-  ```
-  a otevřít `http://127.0.0.1:8765/HW/3d/index.html`.
-- **Online na 1 klik přes GitHub Pages (volitelně):**
-  V *Settings → Pages* nastav `Deploy from a branch` → `main` → `/ (root)` → *Save* (na soukromém repu vyžaduje GitHub Student Pack / Pro, na veřejném repu zdarma). Prohlížeč pak poběží přímo na:
-  `https://matysek-horysek.github.io/Rocnikovka---Dron/HW/3d/`
+### 👉 [🎨 OTEVŘÍT ONLINE BAREVNÝ 3D PROHLÍŽEČ VŠECH 4 DESEK](https://matysek-horysek.github.io/Rocnikovka---Dron/HW/3d/)
 
-#### Flight Controller (`HW/Dron`) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron.glb)
+- **Online přímo v prohlížeči:** klikni na odkaz výše nebo na konkrétní desku níže (volné otáčení, zoom, pohledy **Iso / Top (`F.Cu`) / Bottom (`B.Cu`) / Bok**).
+- **Lokálně bez internetu (Windows):** dvojklikni na `start_3d_viewer.bat` v kořenu repozitáře.
+
+#### Flight Controller (`HW/Dron`) — [🎨 Barevný 3D prohlížeč](https://matysek-horysek.github.io/Rocnikovka---Dron/HW/3d/?board=dron) · [🔄 GitHub `.stl`](HW/3d/Dron.stl) · [💾 Stáhnout `.glb`](HW/3d/Dron.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron FC 3D](HW/renders/Dron_FC_iso.png) | ![Dron FC Top](HW/renders/Dron_FC_top.png) | ![Dron FC Bottom](HW/renders/Dron_FC_bottom.png) |
 
-#### 4-in-1 ESC (`HW/Dron_ESC`, WIP) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron_ESC.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron_ESC.glb)
+#### 4-in-1 ESC (`HW/Dron_ESC`, WIP) — [🎨 Barevný 3D prohlížeč](https://matysek-horysek.github.io/Rocnikovka---Dron/HW/3d/?board=esc) · [🔄 GitHub `.stl`](HW/3d/Dron_ESC.stl) · [💾 Stáhnout `.glb`](HW/3d/Dron_ESC.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron ESC 3D](HW/renders/Dron_ESC_iso.png) | ![Dron ESC Top](HW/renders/Dron_ESC_top.png) | ![Dron ESC Bottom](HW/renders/Dron_ESC_bottom.png) |
 
-#### GPS + Kompas modul (`HW/Dron_GPS`) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron_GPS.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron_GPS.glb)
+#### GPS + Kompas modul (`HW/Dron_GPS`) — [🎨 Barevný 3D prohlížeč](https://matysek-horysek.github.io/Rocnikovka---Dron/HW/3d/?board=gps) · [🔄 GitHub `.stl`](HW/3d/Dron_GPS.stl) · [💾 Stáhnout `.glb`](HW/3d/Dron_GPS.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron GPS 3D](HW/renders/Dron_GPS_iso.png) | ![Dron GPS Top](HW/renders/Dron_GPS_top.png) | ![Dron GPS Bottom](HW/renders/Dron_GPS_bottom.png) |
 
-#### Dálkový ovladač (`HW/Dron_Controler`) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron_Controler.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron_Controler.glb)
+#### Dálkový ovladač (`HW/Dron_Controler`) — [🎨 Barevný 3D prohlížeč](https://matysek-horysek.github.io/Rocnikovka---Dron/HW/3d/?board=controler) · [🔄 GitHub `.stl`](HW/3d/Dron_Controler.stl) · [💾 Stáhnout `.glb`](HW/3d/Dron_Controler.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron Controler 3D](HW/renders/Dron_Controler_iso.png) | ![Dron Controler Top](HW/renders/Dron_Controler_top.png) | ![Dron Controler Bottom](HW/renders/Dron_Controler_bottom.png) |
