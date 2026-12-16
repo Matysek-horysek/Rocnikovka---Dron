@@ -6,7 +6,7 @@ Přehled toho, co je potřeba vědět k softwaru. HW problémy a rozdíly mezi d
 
 | Zařízení | MCU | Firmware | Stav |
 |---|---|---|---|
-| Letový kontrolér (FC) | STM32F405RGT6 | **Betaflight** (zatím beze změn) | Zvoleno, zatím se neupravuje |
+| Letový kontrolér (FC) | STM32F405RGT6 | **Betaflight** upravený pro naši desku (`SW/Betaflight`) | Konfigurace desky hotová, build ověřený, na HW zatím nezkoušeno |
 | ESC (4-in-1) | STM32G071KBU6**N** | **AM32**, skupina `HARDWARE_GROUP_G0_G`, vychází z targetu `AORC_PD_G071` | Hotový open-source, vytvořit vlastní target |
 | Ovladač | STM32G431KBT6 | **vlastní** (STM32 HAL/LL) | Nezačato, záleží na volbě rádiového protokolu |
 | Android aplikace | – | vlastní | Nezačato |
@@ -14,7 +14,7 @@ Přehled toho, co je potřeba vědět k softwaru. HW problémy a rozdíly mezi d
 ## 2. Betaflight (FC)
 
 - Lokální kopie: klon `github.com/betaflight/betaflight`, větev `master` (vývojová, `4.5.0-1690-ge83c4e9bf`, commit `e83c4e9bf`), zhruba 590 MB včetně `.git`.
-- Složka `SW/Betaflight` je zatím **prázdná** (jen `.gitkeep`, protože git neumí uložit prázdnou složku). Betaflight se do ní doplní později, doporučeně jako git submodul (repo tak zůstane malé), případně z vlastního forku.
+- Složka `SW/Betaflight` obsahuje Betaflight osekaný jen na STM32F405 a součástky naší desky (z 4802 souborů zbylo ~920). Podrobnosti v `SW/Betaflight/HORNET_KM.md`.
 - Pro létání doporučeno přejít z `master` na **poslední stabilní vydání**.
 - Konfigurace desek (`src/config`) je v Betaflightu samostatný submodul (`betaflight/config`). Pro naši desku bude potřeba vlastní `config.h`.
 
@@ -25,78 +25,24 @@ Přehled toho, co je potřeba vědět k softwaru. HW problémy a rozdíly mezi d
 | ICM-42688-P (SPI1, INT PC1) | `USE_ACC_SPI_ICM42688P`, `USE_GYRO_SPI_ICM42688P` | ✅ |
 | BMP280 (I2C1, 0x76) | `USE_BARO_BMP280`, `BARO_I2C_INSTANCE I2CDEV_1` | ✅ |
 | QMC5883L (I2C1, 0x0D) | `USE_MAG_QMC5883`, `MAG_I2C_INSTANCE I2CDEV_1` | ✅ |
-| W25Q128JVS (SPI3, CS PA15) | `USE_FLASH_W25Q128FV`, blackbox na flash | ✅ |
+| W25Q128JVS (SPI3, CS PA15) | `USE_FLASH_M25P16` (obecný SPI NOR ovladač, W25Q128JV pozná podle JEDEC ID), blackbox na flash | ✅ `USE_FLASH_W25Q128FV` je jen pro QuadSPI |
 | GPS SAM-M10Q (USART1) | `USE_GPS`, protokol UBX | ✅ Výchozí 38400 Bd, Betaflight si rychlost nastaví sám |
 | DShot (TIM8, PC6–PC9) | `TIMER_PIN_MAPPING`, DShot 300/600, obousměrný DShot | ✅ Pozor na DMA, viz HW dokument |
 | ESC telemetrie (USART3 RX, PB11) | `USE_ESC_SENSOR` | ✅ KISS telemetrie z AM32 |
 | Napětí baterie (PC0) | `ADC_VBAT_PIN PC0`, `vbat_scale = 66` | ✅ Dělič 56k/10k |
-| Proud (PA0) | `ADC_CURR_PIN PA0`, `ibata_scale = 340` | ✅ 34 mV/A, offset doladit |
-| Bzučák (PC13) | `BEEPER_PIN PC13`, ne invertovaný | ✅ Aktivní bzučák |
+| Proud (PA0) | `ADC_CURR_PIN PA0`, `ibata_scale = 250` | ✅ INA139 + bočník 0,25 mΩ + R4 100k = 25 mV/A, offset doladit |
+| Bzučák (PC13) | `BEEPER_PIN PC13` + `BEEPER_INVERTED` (v Betaflightu to znamená spínání log. 1) | ✅ Aktivní bzučák |
 | LED (PB5, PB8) | `LED0_PIN PB5`, `LED1_PIN PB8` | ✅ |
 | USB (PA11/PA12) | VCP | ✅ Konfigurátor, MSC pro stažení blackboxu |
 | Passthrough na ESC | ESC passthrough (BLHeli/AM32) | ✅ Nastavování AM32 přes FC |
 | **SX1280 (SPI2)** | `USE_RX_EXPRESSLRS`, `RX_SPI_*`, `RX_EXPRESSLRS_SPI_BUSY_PIN PC2`, `RX_SPI_EXTI_PIN PC3`, `RX_EXPRESSLRS_SPI_RESET_PIN PC4` | ⚠️ **Jen protokol ExpressLRS**, viz níže |
 
-### 2.2 Předběžný návrh konfigurace desky (zatím jen poznámka, nic se neměnilo)
+### 2.2 Konfigurace naší desky
 
-```c
-#define FC_TARGET_MCU     STM32F405
-#define BOARD_NAME        DRON_FC
+Hotová konfigurace je v [`Betaflight/src/config/configs/HORNET_KM_F405/config.h`](Betaflight/src/config/configs/HORNET_KM_F405/config.h).
+Co bylo v Betaflightu změněno, jak firmware přeložit a nahrát a co ověřit na skutečném dronu, je v [`Betaflight/HORNET_KM.md`](Betaflight/HORNET_KM.md).
 
-#define USE_ACC_SPI_ICM42688P
-#define USE_GYRO_SPI_ICM42688P
-#define USE_BARO_BMP280
-#define USE_MAG_QMC5883
-#define USE_FLASH_W25Q128FV
-#define USE_RX_EXPRESSLRS          // nebo vlastní protokol – zatím nerozhodnuto
-
-#define GYRO_1_SPI_INSTANCE  SPI1
-#define GYRO_1_CS_PIN        PA4
-#define GYRO_1_EXTI_PIN      PC1
-#define SPI1_SCK_PIN PA5
-#define SPI1_SDI_PIN PA6
-#define SPI1_SDO_PIN PA7
-
-#define RX_SPI_INSTANCE      SPI2
-#define RX_SPI_CS_PIN        PB12
-#define RX_SPI_EXTI_PIN      PC3
-#define RX_EXPRESSLRS_SPI_BUSY_PIN  PC2
-#define RX_EXPRESSLRS_SPI_RESET_PIN PC4
-#define SPI2_SCK_PIN PB13
-#define SPI2_SDI_PIN PB14
-#define SPI2_SDO_PIN PB15
-
-#define FLASH_SPI_INSTANCE   SPI3
-#define FLASH_CS_PIN         PA15
-#define SPI3_SCK_PIN PC10
-#define SPI3_SDI_PIN PC11
-#define SPI3_SDO_PIN PC12
-
-#define I2C1_SCL_PIN PB6
-#define I2C1_SDA_PIN PB7
-#define BARO_I2C_INSTANCE I2CDEV_1
-#define MAG_I2C_INSTANCE  I2CDEV_1
-
-#define UART1_TX_PIN PA9     // -> GPS
-#define UART1_RX_PIN PA10    // <- GPS
-#define UART3_RX_PIN PB11    // ESC telemetrie
-
-#define MOTOR1_PIN PC6       // TIM8 CH1
-#define MOTOR2_PIN PC7       // TIM8 CH2
-#define MOTOR3_PIN PC8       // TIM8 CH3
-#define MOTOR4_PIN PC9       // TIM8 CH4
-
-#define ADC_VBAT_PIN PC0
-#define ADC_CURR_PIN PA0
-#define BEEPER_PIN   PC13
-#define LED0_PIN     PB5
-#define LED1_PIN     PB8
-
-#define DEFAULT_VOLTAGE_METER_SCALE 66
-#define DEFAULT_CURRENT_METER_SCALE 340
-```
-
-Názvy defines se mezi verzemi Betaflightu mění. Před použitím je ověřit podle existujícího F405 configu v `betaflight/config`.
+Přeložení (Windows): `make arm_sdk_install`, pak `make CONFIG=HORNET_KM_F405`. Výsledek: `obj/betaflight_2027.6.0_STM32F405_HORNET_KM_F405.hex`.
 
 ### 2.3 Pořadí motorů
 Betaflight (Quad X) má pevné pořadí: **1 = vzadu vpravo, 2 = vpředu vpravo, 3 = vzadu vlevo, 4 = vpředu vlevo**. Buď se tak zapojí DSH1–4 na rámu, nebo se pořadí přemapuje (`resource`/`MOTORx_PIN`, případně v konfigurátoru). Směr otáčení se nastaví v AM32 (reverse), ne zapojením.
