@@ -86,7 +86,13 @@ Přiřazení pinů bylo vytaženo přímo z netů na padech `U2` (STM32F405RGT6)
    - Bzučák je na **`PC13`** (`R22 = 2k2` → `Q1 BC847B`, aktivní v `1`), `PB4` je volný.
    - Napěťový dělič je **`R6 = 56k` / `R7 = 10k`** (`×6,6`, `vbat_scale = 66`).
    - Barometr **`U6` (`BMP280`)** na `I2C1` (`PB6/PB7`, adresa `0x76`) a Blackbox flash **`U3` (`W25Q128JVS`)** na `SPI3` (`PA15, PC10–PC12`) jsou osazené a zapojené přesně tak, jak jsi vytáhl z PCB.
-3. **Záložní `USART2` (`PA2/PA3`):** Současná revize FC (`HW/Dron`) už je finální (Gerbery + BOM připravené k výrobě), ale **v případné další revizi `PA2/PA3` určitě vyvedeme na pájecí pady** jako záložní UART pro přijímač.
+3. **Záložní `USART2` (`PA2/PA3`) — DOPLNĚNO NA DESKU (`16. 12. 2026`):**
+   - Na horní stranu **`F.Cu`** desky `HW/Dron/Dron.kicad_pcb` (u horní hrany pod textem `FC F405`, přístupné přímo shora i ve stacku) byly přidány **4 pájecí pady `Ø 1,5 mm` s roztečí `2,54 mm`** a popisky **`5V`**, **`GND`**, **`TX2`**, **`RX2`**:
+     - `TP9` (`5V`) → **`+5V`** *(výstup z bucku `TPS54331D` — při letu z baterie bez úbytku na diodě; pozor: při napájení jen z USB bez baterie na něm `+5V` není)*
+     - `TP10` (`GND`) → **`GND`**
+     - `TP11` (`TX2`) → **`PA2` (`USART2_TX`, `U2` pin `16`)**
+     - `TP12` (`RX2`) → **`PA3` (`USART2_RX`, `U2` pin `17`)**
+   - Deska je znovu ověřená (`ERC / DRC / Parity = 0 / 0 / 0`), výrobní Gerbery v `HW/Dron/production/Dron_JLCPCB.zip` i 3D náhledy jsou přegenerované. Kdykoli teď půjde snadno připájet záložní UART přijímač (ELRS / CRSF / SBUS) na `USART2`.
 4. **Převod proudového senzoru na 4-in-1 ESC (`HW/Dron_ESC`):**
    - Na ESC je **`INA139`** (`g_m = 1 mA/V`, napájený z `+10V_DRV`, lineární rozsah `0–3,3 V`), bočník **`R3 = 0,25 mΩ`** a zátěžový odpor **`R4 = 100 kΩ`** (+ ochranný sériový `R5 = 1 kΩ` do `/CURR_SENSE`).
    - Převod vychází přesně **`25 mV/A`** (rozsah `0–132 A` při `3,3 V`) → v Betaflightu **`ibata_scale = 250`** *(místo původních `340`)*.

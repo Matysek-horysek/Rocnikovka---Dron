@@ -5918,6 +5918,12 @@
 		(uuid "1138c12e-9563-492d-851c-4de235e4ddd0")
 	)
 	(junction
+		(at 241.3 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11a0f76f-26b0-424f-ac15-4b80fff8adc2")
+	)
+	(junction
 		(at 73.66 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6098,12 +6104,6 @@
 		(uuid "d32846e0-a5eb-4518-b3f7-490bde99d8d0")
 	)
 	(junction
-		(at 241.3 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d984bd27-f5eb-4244-ae9e-9e27691187ce")
-	)
-	(junction
 		(at 217.17 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6132,10 +6132,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f83cd384-0716-4109-9ec6-54d840cc493c")
-	)
-	(no_connect
-		(at 237.49 118.11)
-		(uuid "0f0cd49b-cf89-46a2-a6e4-f01e49aafb85")
 	)
 	(no_connect
 		(at 237.49 158.75)
@@ -6174,10 +6170,6 @@
 		(uuid "b2d95b05-bb6c-434d-b6ec-c8cca39e4d5c")
 	)
 	(no_connect
-		(at 237.49 120.65)
-		(uuid "c4135d73-5673-4cb3-985a-538e9f84e695")
-	)
-	(no_connect
 		(at 237.49 156.21)
 		(uuid "e3f25dc7-1a61-4813-9849-8bea7c09040b")
 	)
@@ -6213,6 +6205,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 120.65) (xy 246.38 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "040e8407-2b75-4cdf-8105-cea38d0b8576")
+	)
+	(wire
+		(pts
 			(xy 58.42 87.63) (xy 66.04 87.63)
 		)
 		(stroke
@@ -6240,6 +6242,16 @@
 			(type default)
 		)
 		(uuid "04dc2f48-2ed7-4c2a-8d14-7d750f8c5686")
+	)
+	(wire
+		(pts
+			(xy 241.3 91.44) (xy 241.3 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075539e6-4c7a-4bdd-a90c-133b95f3d73c")
 	)
 	(wire
 		(pts
@@ -6300,6 +6312,16 @@
 			(type default)
 		)
 		(uuid "0bcda969-52be-487e-bccf-4bc966598211")
+	)
+	(wire
+		(pts
+			(xy 246.38 96.52) (xy 246.38 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0be12d82-a7a6-4fb0-8993-f5d3acad450a")
 	)
 	(wire
 		(pts
@@ -6380,16 +6402,6 @@
 			(type default)
 		)
 		(uuid "12baf14f-da62-41f6-a3b3-337de1334cae")
-	)
-	(wire
-		(pts
-			(xy 241.3 101.6) (xy 241.3 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12f0f2db-da72-49be-98fa-2a41728ddee0")
 	)
 	(wire
 		(pts
@@ -6543,6 +6555,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 118.11) (xy 246.38 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "272ba6a5-69af-4a6b-b958-7ba438247e12")
+	)
+	(wire
+		(pts
 			(xy 332.74 92.71) (xy 339.09 92.71)
 		)
 		(stroke
@@ -6670,6 +6692,16 @@
 			(type default)
 		)
 		(uuid "36340179-b2f4-45b8-b760-96a21e471152")
+	)
+	(wire
+		(pts
+			(xy 241.3 96.52) (xy 241.3 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3669832b-0942-4fe7-b00f-eb8a9ab0a63a")
 	)
 	(wire
 		(pts
@@ -6910,16 +6942,6 @@
 			(type default)
 		)
 		(uuid "4fd3408c-edb5-453e-a846-743fdd531a27")
-	)
-	(wire
-		(pts
-			(xy 241.3 91.44) (xy 241.3 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "506cee93-e7ca-420b-967d-dbaf0f5c7527")
 	)
 	(wire
 		(pts
@@ -7433,6 +7455,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 148.59) (xy 367.03 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93967373-77b8-4880-a91a-5ab389d1a4a4")
+	)
+	(wire
+		(pts
 			(xy 78.74 50.8) (xy 78.74 52.07)
 		)
 		(stroke
@@ -7480,6 +7512,16 @@
 			(type default)
 		)
 		(uuid "9732f72f-7d3f-4bb6-96a5-083dc2f65f13")
+	)
+	(wire
+		(pts
+			(xy 367.03 142.24) (xy 361.95 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ba7226d-16eb-4c4a-8864-ead9876eba61")
 	)
 	(wire
 		(pts
@@ -7633,6 +7675,16 @@
 	)
 	(wire
 		(pts
+			(xy 367.03 128.27) (xy 359.41 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac7569cc-2f76-4ddf-84aa-719cc4f169d1")
+	)
+	(wire
+		(pts
 			(xy 284.48 80.01) (xy 288.29 80.01)
 		)
 		(stroke
@@ -7670,6 +7722,16 @@
 			(type default)
 		)
 		(uuid "ae15bd73-3d08-4f6f-8516-d0187460bb88")
+	)
+	(wire
+		(pts
+			(xy 367.03 134.62) (xy 359.41 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aef872fa-23a5-4652-a030-d4b63b01c2e5")
 	)
 	(wire
 		(pts
@@ -7723,7 +7785,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 96.52) (xy 245.11 96.52)
+			(xy 241.3 96.52) (xy 246.38 96.52)
 		)
 		(stroke
 			(width 0)
@@ -7890,6 +7952,16 @@
 			(type default)
 		)
 		(uuid "c2eb4552-55bd-4036-a556-527375e8e686")
+	)
+	(wire
+		(pts
+			(xy 360.68 149.86) (xy 360.68 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c47a37fc-7ec4-40dd-b227-77cf9fe66c79")
 	)
 	(wire
 		(pts
@@ -8481,6 +8553,16 @@
 		)
 		(uuid "5b05635e-baa6-41a1-9c84-a1cfcdd9b79a")
 	)
+	(label "RX2"
+		(at 246.38 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5f88c371-153b-4f5d-a718-3c8b13bfa431")
+	)
 	(label "SWDIO"
 		(at 246.38 146.05 180)
 		(effects
@@ -8530,6 +8612,26 @@
 			(justify right bottom)
 		)
 		(uuid "7ec10f0f-d7df-449a-8e1b-9dfe76d8fbf2")
+	)
+	(label "RX2"
+		(at 359.41 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87251204-3b04-4be6-a9e0-d1fca02dcfb4")
+	)
+	(label "TX2"
+		(at 359.41 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88b6b5e8-d4d0-4e12-a786-d9cc5d8bc92e")
 	)
 	(label "SPI3_MOSI"
 		(at 323.85 191.77 0)
@@ -8590,6 +8692,16 @@
 			(justify right bottom)
 		)
 		(uuid "98197f92-2d33-40ae-9f15-a45377df262e")
+	)
+	(label "TX2"
+		(at 246.38 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9df8e17e-7e05-4239-96a8-6afde774025d")
 	)
 	(label "SPI3_MISO"
 		(at 186.69 163.83 0)
@@ -8944,6 +9056,84 @@
 			(justify left)
 		)
 		(uuid "fa085037-cbdb-432c-9200-6d2241c07c47")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 367.03 142.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "005dce03-2b84-47b6-bc08-c2faec71e8ce")
+		(property "Reference" "TP9"
+			(at 372.11 141.224 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+5V_UART2"
+			(at 372.11 143.764 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 367.03 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 367.03 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 367.03 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90c75968-e527-4eda-a1f2-c4e96c29f5e1")
+		)
+		(instances
+			(project "Dron"
+				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -10705,6 +10895,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 367.03 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d0db5f9-880c-46db-83a5-5c4317ea023a")
+		(property "Reference" "TP10"
+			(at 372.11 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_UART2"
+			(at 372.11 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 367.03 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 367.03 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 367.03 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0d7f434-afa5-40d7-920b-b71e3876e24b")
+		)
+		(instances
+			(project "Dron"
+				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 168.91 130.81 0)
 		(unit 1)
@@ -12331,8 +12599,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 245.11 96.52 90)
+		(lib_id "Connector:TestPoint")
+		(at 367.03 128.27 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12340,32 +12608,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6a386924-5868-4738-b9e6-b05934cea5fe")
-		(property "Reference" "#PWR022"
-			(at 251.46 96.52 0)
-			(hide yes)
+		(uuid "69dc107b-265f-4edf-889f-280366b48522")
+		(property "Reference" "TP11"
+			(at 372.364 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 248.92 96.5199 90)
+		(property "Value" "TX_UART2"
+			(at 372.364 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 245.11 96.52 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 367.03 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12376,7 +12643,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 96.52 0)
+			(at 367.03 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 367.03 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56adf26b-5ffc-4b93-b971-e771668902cf")
+		)
+		(instances
+			(project "Dron"
+				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a386924-5868-4738-b9e6-b05934cea5fe")
+		(property "Reference" "#PWR022"
+			(at 246.38 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.92 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12387,7 +12733,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 245.11 96.52 0)
+			(at 246.38 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13217,6 +13563,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 361.95 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9013a27c-f25e-4b85-ac90-52df8430a7fb")
+		(property "Reference" "#PWR057"
+			(at 365.76 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 357.124 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 361.95 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 361.95 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8433313c-fcf9-4c87-8996-16284571530d")
+		)
+		(instances
+			(project "Dron"
+				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 99.06 179.07 0)
 		(unit 1)
@@ -13290,6 +13713,84 @@
 			(project "Dron"
 				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
 					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 367.03 134.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "947beea2-7290-42c8-aacd-e44761aa40a0")
+		(property "Reference" "TP12"
+			(at 372.11 133.8579 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RX_UART2"
+			(at 372.11 136.3979 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 367.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 367.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 367.03 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98f00af0-d1d5-4ebc-ae54-05f10e5d57df")
+		)
+		(instances
+			(project "Dron"
+				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -14091,6 +14592,84 @@
 			(project "Dron"
 				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 360.68 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1011e35-1a13-4528-b6c6-da778fffff1e")
+		(property "Reference" "#PWR047"
+			(at 360.68 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 360.68 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 360.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c62cb11-cf6f-433a-82f2-7c871138b52f")
+		)
+		(instances
+			(project "Dron"
+				(path "/acf3df1c-0bec-4266-9e2e-55ff732f2438/efbb3317-f31f-448c-9475-04038a26e47a"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
