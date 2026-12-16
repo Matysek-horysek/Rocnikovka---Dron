@@ -17,38 +17,35 @@ ať to spolužák zohlední v návrhu desky: Betaflight má vestavěné ovladač
 ### 3D náhledy PCB (barevný interaktivní 3D prohlížeč + obrázky)
 
 #### Barevné interaktivní 3D modely (`.glb` — jako v KiCad 3D vieweru)
-Všechny 4 desky jsou vyexportovány v plně barevném formátu `.glb` (maska, měď, potisk, barevné rezistory, kondenzátory, IC, konektory) a mají vlastní interaktivní 3D prohlížeč (`HW/3d/index.html`) s přepínáním desek a pohledy **Iso / Top (`F.Cu`) / Bottom (`B.Cu`) / Bok**.
+> **Proč `.glb` nejde otevřít přímo kliknutím na GitHubu?** GitHub v náhledu souborů nativně neumí vykreslovat `.glb` (pouze jednobarevné `.stl`) a u souborů nad pár MB zobrazí jen *„View raw / we can't show files that are this big“*. Proto je v repozitáři připraven vlastní barevný 3D prohlížeč (`HW/3d/index.html`).
 
-- **Spuštění lokálně na 1 příkaz (Windows, bez nutnosti instalovat cokoliv navíc):**
-  ```powershell
-  powershell -ExecutionPolicy Bypass -File .\start_3d_viewer.ps1
-  ```
-  *(Automaticky spustí lokální HTTP server a otevře prohlížeč na `http://127.0.0.1:8765/HW/3d/index.html`. Funguje i bez serveru — stačí otevřít `HW/3d/index.html` přímo v prohlížeči a přetáhnout do něj libovolný `.glb` z `HW/3d/`.)*
+- **Spuštění lokálně na Windows (1 dvojklik, bez instalace čehokoliv):**
+  Spusť dvojklikem soubor **`start_3d_viewer.bat`** v kořenu repozitáře (nebo v PowerShellu `.\start_3d_viewer.ps1`). Automaticky otevře prohlížeč na `http://127.0.0.1:8765/HW/3d/index.html` s přepínáním všech 4 desek a pohledy **Iso / Top (`F.Cu`) / Bottom (`B.Cu`) / Bok**.
 - **Na Linuxu / macOS (nebo s Pythonem):**
   ```bash
   python3 -m http.server 8765
   ```
   a otevřít `http://127.0.0.1:8765/HW/3d/index.html`.
-- **GitHub Pages (volitelně, pokud je repozitář veřejný nebo má účet GitHub Pro/Education):** v *Settings → Pages* nastavit `Deploy from a branch` → `main` → `/ (root)` a prohlížeč pak běží přímo na `/HW/3d/`.
+- **Online na 1 klik přes GitHub Pages (volitelně):**
+  V *Settings → Pages* nastav `Deploy from a branch` → `main` → `/ (root)` → *Save* (na soukromém repu vyžaduje GitHub Student Pack / Pro, na veřejném repu zdarma). Prohlížeč pak poběží přímo na:
+  `https://matysek-horysek.github.io/Rocnikovka---Dron/HW/3d/`
 
-> **Rychlý náhled přímo v GitHub UI:** GitHub nativně renderuje pouze jednobarevné `.stl` soubory. Odkazy níže vedou jak na plně barevný `.glb` (ke stažení / pro prohlížeč), tak na rychlý jednobarevný `.stl` náhled přímo na GitHubu.
-
-#### Flight Controller (`HW/Dron`) — [🎨 Barevný 3D model (`Dron.glb`)](HW/3d/Dron.glb) · [🔄 GitHub `.stl` náhled](HW/3d/Dron.stl)
+#### Flight Controller (`HW/Dron`) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron FC 3D](HW/renders/Dron_FC_iso.png) | ![Dron FC Top](HW/renders/Dron_FC_top.png) | ![Dron FC Bottom](HW/renders/Dron_FC_bottom.png) |
 
-#### 4-in-1 ESC (`HW/Dron_ESC`, WIP) — [🎨 Barevný 3D model (`Dron_ESC.glb`)](HW/3d/Dron_ESC.glb) · [🔄 GitHub `.stl` náhled](HW/3d/Dron_ESC.stl)
+#### 4-in-1 ESC (`HW/Dron_ESC`, WIP) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron_ESC.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron_ESC.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron ESC 3D](HW/renders/Dron_ESC_iso.png) | ![Dron ESC Top](HW/renders/Dron_ESC_top.png) | ![Dron ESC Bottom](HW/renders/Dron_ESC_bottom.png) |
 
-#### GPS + Kompas modul (`HW/Dron_GPS`) — [🎨 Barevný 3D model (`Dron_GPS.glb`)](HW/3d/Dron_GPS.glb) · [🔄 GitHub `.stl` náhled](HW/3d/Dron_GPS.stl)
+#### GPS + Kompas modul (`HW/Dron_GPS`) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron_GPS.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron_GPS.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron GPS 3D](HW/renders/Dron_GPS_iso.png) | ![Dron GPS Top](HW/renders/Dron_GPS_top.png) | ![Dron GPS Bottom](HW/renders/Dron_GPS_bottom.png) |
 
-#### Dálkový ovladač (`HW/Dron_Controler`) — [🎨 Barevný 3D model (`Dron_Controler.glb`)](HW/3d/Dron_Controler.glb) · [🔄 GitHub `.stl` náhled](HW/3d/Dron_Controler.stl)
+#### Dálkový ovladač (`HW/Dron_Controler`) — [🔄 3D náhled na GitHubu (`.stl`)](HW/3d/Dron_Controler.stl) · [💾 Stáhnout barevný `.glb`](HW/3d/Dron_Controler.glb)
 | 3D pohled | Vrchní strana (`F.Cu`) | Spodní strana (`B.Cu`) |
 | :---: | :---: | :---: |
 | ![Dron Controler 3D](HW/renders/Dron_Controler_iso.png) | ![Dron Controler Top](HW/renders/Dron_Controler_top.png) | ![Dron Controler Bottom](HW/renders/Dron_Controler_bottom.png) |
