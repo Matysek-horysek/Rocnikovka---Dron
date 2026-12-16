@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ročníkovka Dron — Barevný 3D prohlížeč PCB</title>
+  <style>
+    :root {
+      --bg: #11161d;
+      --panel: rgba(20, 26, 35, 0.9);
+      --panel-border: rgba(255, 255, 255, 0.12);
+      --text: #e8eef7;
+      --muted: #9aa7b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --btn-bg: rgba(255, 255, 255, 0.07);
+      --btn-hover: rgba(255, 255, 255, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    }
+
+    #canvas-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Top bar */
+    .topbar {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      backdrop-filter: blur(12px);
+      z-index: 10;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 0.2px;
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      color: #07131d;
+      font-weight: 700;
+      font-size: 11px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .board-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--panel-border);
+      background: var(--btn-bg);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, transform 0.08s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn:hover {
+      background: var(--btn-hover);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #06131f;
+      font-weight: 600;
+    }
+
+    /* Right view controls */
+    .controls-panel {
+      position: fixed;
+      right: 12px;
+      top: 76px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 10px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      backdrop-filter: blur(12px);
+      z-index: 10;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      min-width: 136px;
+    }
+
+    .controls-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--muted);
+      margin-bottom: 2px;
+      padding-left: 2px;
+    }
+
+    .controls-panel .btn {
+      justify-content: flex-start;
+      width: 100%;
+      padding: 6px 10px;
+      font-size: 12.5px;
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--panel-border);
+      margin: 4px 0;
+    }
+
+    /* Bottom info bar */
+    .infobar {
+      position: fixed;
+      left: 12px;
+      bottom: 12px;
+      right: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      backdrop-filter: blur(12px);
+      z-index: 10;
+      font-size: 12.5px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .infobar strong {
+      color: var(--text);
+    }
+
+    .info-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+
+    /* Loading & error overlay */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(11, 15, 21, 0.72);
+      backdrop-filter: blur(6px);
+      z-index: 20;
+      transition: opacity 0.2s;
+    }
+
+    .overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .card {
+      background: #161d27;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      max-width: 460px;
+      width: calc(100% - 32px);
+      text-align: center;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+    }
+
+    .card h2 {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.09);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #22c55e, #38bdf8);
+      transition: width 0.12s ease-out;
+    }
+
+    .progress-text {
+      font-size: 12px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .error-box {
+      display: none;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 10px;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #fecaca;
+      font-size: 13px;
+      text-align: left;
+      line-height: 1.5;
+    }
+
+    .error-box code {
+      background: rgba(0, 0, 0, 0.35);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: #fff;
+      font-size: 12px;
+    }
+
+    .drop-hint {
+      position: fixed;
+      inset: 16px;
+      border: 2px dashed var(--accent);
+      border-radius: 16px;
+      background: rgba(14, 165, 233, 0.14);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 600;
+      z-index: 30;
+      pointer-events: none;
+    }
+
+    .drop-hint.visible {
+      display: flex;
+    }
+
+    @media (max-width: 720px) {
+      .controls-panel {
+        top: auto;
+        bottom: 68px;
+        right: 12px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        min-width: auto;
+        max-width: calc(100% - 24px);
+      }
+      .controls-title, .divider {
+        display: none;
+      }
+      .controls-panel .btn {
+        width: auto;
+      }
+      .infobar .hint-mouse {
+        display: none;
+      }
+    }
+  </style>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">3D PCB</span>
+      <span>Ročníkovka — Dron</span>
+    </div>
+    <nav class="board-tabs" id="board-tabs"></nav>
+  </header>
+
+  <aside class="controls-panel">
+    <div class="controls-title">Pohledy</div>
+    <button class="btn" id="view-iso">Iso (3D)</button>
+    <button class="btn" id="view-top">Top (F.Cu)</button>
+    <button class="btn" id="view-bottom">Bottom (B.Cu)</button>
+    <button class="btn" id="view-side">Bok</button>
+    <button class="btn" id="view-reset">Reset kamery</button>
+    <div class="divider"></div>
+    <div class="controls-title">Zobrazení</div>
+    <button class="btn" id="toggle-rotate">Auto-rotace: Vyp</button>
+    <button class="btn" id="toggle-theme">Pozadí: Tmavé</button>
+    <button class="btn" id="open-local-btn">Otevřít .glb…</button>
+    <input type="file" id="file-input" accept=".glb,.gltf" style="display:none" />
+  </aside>
+
+  <footer class="infobar">
+    <div class="info-left">
+      <strong id="info-title">Načítám…</strong>
+      <span id="info-desc"></span>
+      <span class="pill" id="info-size"></span>
+    </div>
+    <div class="hint-mouse">
+      Levé tlačítko: otáčet &nbsp;|&nbsp; Pravé tlačítko: posun &nbsp;|&nbsp; Kolečko: zoom
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay">
+    <div class="card">
+      <h2 id="overlay-title">Načítám 3D model…</h2>
+      <p id="overlay-sub">Chvilku strpení, stahuji barevný GLB model z KiCadu.</p>
+      <div class="progress-track" id="progress-track">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <div class="progress-text" id="progress-text">0 %</div>
+      <div class="error-box" id="error-box"></div>
+      <div style="margin-top: 14px; display: none;" id="error-actions">
+        <button class="btn active" id="overlay-open-file">Vybrat .glb soubor z disku</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="drop-hint" id="drop-hint">Přetáhni sem libovolný .glb soubor PCB</div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+    const BOARDS = [
+      {
+        id: 'dron',
+        label: 'Dron FC',
+        file: './Dron.glb',
+        desc: 'Flight Controller — STM32F405RGT6, ICM-42688-P, BMP280, W25Q128, E28-2G4M12SX, TPS54331D'
+      },
+      {
+        id: 'esc',
+        label: 'Dron ESC',
+        file: './Dron_ESC.glb',
+        desc: '4-in-1 ESC (4S LiPo) — 4× STM32G071, 4× FD6288Q, 24× BSC028N06LS3, TPS54331D, INA139'
+      },
+      {
+        id: 'gps',
+        label: 'Dron GPS',
+        file: './Dron_GPS.glb',
+        desc: 'Externí GNSS + kompas modul — u-blox SAM-M10Q + QMC5883L'
+      },
+      {
+        id: 'controler',
+        label: 'Dron Controller',
+        file: './Dron_Controler.glb',
+        desc: 'Dálkový ovladač — 2.4 GHz LoRa / joystick ovládání'
+      }
+    ];
+
+    // DOM elements
+    const container = document.getElementById('canvas-container');
+    const tabsEl = document.getElementById('board-tabs');
+    const overlay = document.getElementById('overlay');
+    const overlayTitle = document.getElementById('overlay-title');
+    const overlaySub = document.getElementById('overlay-sub');
+    const progressTrack = document.getElementById('progress-track');
+    const progressBar = document.getElementById('progress-bar');
+    const progressText = document.getElementById('progress-text');
+    const errorBox = document.getElementById('error-box');
+    const errorActions = document.getElementById('error-actions');
+    const infoTitle = document.getElementById('info-title');
+    const infoDesc = document.getElementById('info-desc');
+    const infoSize = document.getElementById('info-size');
+    const fileInput = document.getElementById('file-input');
+    const dropHint = document.getElementById('drop-hint');
+
+    // Renderer
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.15;
+    container.appendChild(renderer.domElement);
+
+    // Scene & Environment
+    const scene = new THREE.Scene();
+    let darkTheme = true;
+    const DARK_BG = new THREE.Color(0x11161d);
+    const LIGHT_BG = new THREE.Color(0xe9eef4);
+    scene.background = DARK_BG;
+
+    const pmremGenerator = new THREE.PMREMGenerator(renderer);
+    const envTexture = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environment = envTexture;
+    scene.environmentIntensity = 0.75;
+
+    // Balanced lighting from BOTH top and bottom so B.Cu is equally clear
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xdbe7f5, 0.85);
+    scene.add(hemiLight);
+
+    const topLight = new THREE.DirectionalLight(0xffffff, 1.35);
+    topLight.position.set(1.2, 2.2, 1.4);
+    scene.add(topLight);
+
+    const fillLight = new THREE.DirectionalLight(0xeef6ff, 0.75);
+    fillLight.position.set(-1.5, 1.0, -1.2);
+    scene.add(fillLight);
+
+    const bottomLight = new THREE.DirectionalLight(0xffffff, 1.1);
+    bottomLight.position.set(-0.6, -2.0, -0.8);
+    scene.add(bottomLight);
+
+    // Camera & Controls
+    const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.0005, 50);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.07;
+    controls.screenSpacePanning = true;
+    controls.autoRotate = false;
+    controls.autoRotateSpeed = 1.6;
+
+    // Model state
+    const loader = new GLTFLoader();
+    let currentGroup = null;
+    let modelRadius = 0.05;
+    let loadSeq = 0;
+
+    function disposeGroup(group) {
+      if (!group) return;
+      group.traverse((obj) => {
+        if (obj.isMesh) {
+          if (obj.geometry) obj.geometry.dispose();
+          const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+          for (const m of mats) {
+            if (m) m.dispose();
+          }
+        }
+      });
+    }
+
+    /**
+     * KiCad 10 GLB export sets baseColorFactor accurately, but leaves metallicFactor
+     * and roughnessFactor unset (glTF defaults both to 1.0, which looks overly dark/metallic).
+     * Tune PBR values by material color so solder mask, silkscreen, ICs, resistors, caps,
+     * and gold/copper/tin pads look like KiCad's 3D viewer.
+     */
+    function tuneKiCadMaterial(mat) {
+      if (!mat || !mat.isMeshStandardMaterial) return;
+      mat.side = THREE.DoubleSide;
+      if (mat.metalness > 0.95 && mat.roughness > 0.95) {
+        const c = mat.color;
+        const lum = 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+        const maxC = Math.max(c.r, c.g, c.b);
+        const minC = Math.min(c.r, c.g, c.b);
+        const sat = maxC > 0.001 ? (maxC - minC) / maxC : 0;
+
+        // Gold / copper / silver / tin pads & leads
+        const isGoldOrCopper = c.r > 0.5 && c.g > 0.3 && c.b < 0.35 && sat > 0.35;
+        const isSilver = sat < 0.14 && lum > 0.45 && lum < 0.85;
+        // White silkscreen
+        const isSilk = sat < 0.12 && lum >= 0.85;
+
+        if (isGoldOrCopper) {
+          mat.metalness = 0.65;
+          mat.roughness = 0.26;
+        } else if (isSilver) {
+          mat.metalness = 0.58;
+          mat.roughness = 0.3;
+        } else if (isSilk) {
+          mat.metalness = 0.05;
+          mat.roughness = 0.65;
+        } else {
+          // Solder mask, IC epoxy, resistor/capacitor bodies
+          mat.metalness = 0.12;
+          mat.roughness = 0.42;
+        }
+      }
+      mat.needsUpdate = true;
+    }
+
+    function setCameraView(view) {
+      const d = modelRadius * 2.35;
+      controls.target.set(0, 0, 0);
+
+      switch (view) {
+        case 'top':
+          camera.position.set(0, d, 0.0001 * d);
+          break;
+        case 'bottom':
+          camera.position.set(0, -d, -0.0001 * d);
+          break;
+        case 'side':
+          camera.position.set(0, d * 0.12, d * 1.05);
+          break;
+        case 'iso':
+        default:
+          camera.position.set(d * 0.72, d * 0.78, d * 0.82);
+          break;
+      }
+
+      camera.near = Math.max(modelRadius * 0.005, 0.0002);
+      camera.far = Math.max(modelRadius * 100, 10);
+      camera.updateProjectionMatrix();
+      controls.minDistance = modelRadius * 0.25;
+      controls.maxDistance = modelRadius * 12;
+      controls.update();
+    }
+
+    function showLoading(title, sub) {
+      overlayTitle.textContent = title;
+      overlaySub.textContent = sub;
+      progressTrack.style.display = 'block';
+      progressText.style.display = 'block';
+      progressBar.style.width = '0%';
+      progressText.textContent = '0 %';
+      errorBox.style.display = 'none';
+      errorActions.style.display = 'none';
+      overlay.classList.remove('hidden');
+    }
+
+    function showError(boardLabel, errMsg) {
+      overlayTitle.textContent = `Nepodařilo se načíst ${boardLabel}`;
+      overlaySub.textContent = 'Prohlížeč pravděpodobně otevřel stránku přímo jako soubor (file://), kde blokuje automatické načítání .glb.';
+      progressTrack.style.display = 'none';
+      progressText.style.display = 'none';
+      errorBox.style.display = 'block';
+      errorBox.innerHTML =
+        `<strong>Jak to vyřešit (2 možnosti):</strong><br>` +
+        `1. Spusť v kořenu repozitáře <code>.\\start_3d_viewer.ps1</code> (spustí lokální server a otevře prohlížeč).<br>` +
+        `2. Nebo klikni na tlačítko níže a vyber soubor <code>HW/3d/*.glb</code> ručně (nebo ho sem přetáhni myší).<br><br>` +
+        `<small>Detail: ${errMsg}</small>`;
+      errorActions.style.display = 'block';
+      overlay.classList.remove('hidden');
+    }
+
+    function hideOverlay() {
+      overlay.classList.add('hidden');
+    }
+
+    function mountGltf(gltf, title, desc) {
+      if (currentGroup) {
+        scene.remove(currentGroup);
+        disposeGroup(currentGroup);
+      }
+
+      const root = gltf.scene;
+      root.traverse((obj) => {
+        if (obj.isMesh) {
+          const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+          mats.forEach(tuneKiCadMaterial);
+        }
+      });
+
+      // Center model at origin
+      const box = new THREE.Box3().setFromObject(root);
+      const center = new THREE.Vector3();
+      const size = new THREE.Vector3();
+      box.getCenter(center);
+      box.getSize(size);
+
+      root.position.sub(center);
+
+      const wrapper = new THREE.Group();
+      wrapper.add(root);
+      scene.add(wrapper);
+      currentGroup = wrapper;
+
+      const sphere = new THREE.Sphere();
+      new THREE.Box3().setFromObject(wrapper).getBoundingSphere(sphere);
+      modelRadius = Math.max(sphere.radius, 0.005);
+
+      infoTitle.textContent = title;
+      infoDesc.textContent = desc;
+      infoSize.textContent = `${(size.x * 1000).toFixed(1)} × ${(size.z * 1000).toFixed(1)} × ${(size.y * 1000).toFixed(1)} mm`;
+
+      setCameraView('iso');
+      hideOverlay();
+    }
+
+    function loadBoard(board) {
+      const seq = ++loadSeq;
+      document.querySelectorAll('.board-tabs .btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.id === board.id);
+      });
+
+      const url = new URL(window.location.href);
+      url.searchParams.set('board', board.id);
+      window.history.replaceState({}, '', url);
+
+      showLoading(`Načítám ${board.label}…`, `Stahuji barevný model ${board.file}`);
+
+      loader.load(
+        board.file,
+        (gltf) => {
+          if (seq !== loadSeq) return;
+          mountGltf(gltf, board.label, board.desc);
+        },
+        (xhr) => {
+          if (seq !== loadSeq) return;
+          if (xhr.lengthComputable && xhr.total > 0) {
+            const pct = Math.min(100, Math.round((xhr.loaded / xhr.total) * 100));
+            const mbLoaded = (xhr.loaded / (1024 * 1024)).toFixed(1);
+            const mbTotal = (xhr.total / (1024 * 1024)).toFixed(1);
+            progressBar.style.width = `${pct}%`;
+            progressText.textContent = `${pct} % (${mbLoaded} / ${mbTotal} MB)`;
+          } else {
+            const mbLoaded = (xhr.loaded / (1024 * 1024)).toFixed(1);
+            progressBar.style.width = '60%';
+            progressText.textContent = `Načteno ${mbLoaded} MB…`;
+          }
+        },
+        (err) => {
+          if (seq !== loadSeq) return;
+          console.error(err);
+          showError(board.label, err?.message || String(err));
+        }
+      );
+    }
+
+    function loadLocalFile(file) {
+      if (!file) return;
+      const seq = ++loadSeq;
+      const blobUrl = URL.createObjectURL(file);
+      document.querySelectorAll('.board-tabs .btn').forEach((b) => b.classList.remove('active'));
+      showLoading(`Načítám ${file.name}…`, 'Zpracovávám lokální GLB model…');
+
+      loader.load(
+        blobUrl,
+        (gltf) => {
+          URL.revokeObjectURL(blobUrl);
+          if (seq !== loadSeq) return;
+          mountGltf(gltf, file.name, 'Lokálně otevřený 3D model');
+        },
+        undefined,
+        (err) => {
+          URL.revokeObjectURL(blobUrl);
+          if (seq !== loadSeq) return;
+          showError(file.name, err?.message || String(err));
+        }
+      );
+    }
+
+    // Build board tabs
+    BOARDS.forEach((board) => {
+      const btn = document.createElement('button');
+      btn.className = 'btn';
+      btn.dataset.id = board.id;
+      btn.textContent = board.label;
+      btn.addEventListener('click', () => loadBoard(board));
+      tabsEl.appendChild(btn);
+    });
+
+    // View & display buttons
+    document.getElementById('view-iso').addEventListener('click', () => setCameraView('iso'));
+    document.getElementById('view-top').addEventListener('click', () => setCameraView('top'));
+    document.getElementById('view-bottom').addEventListener('click', () => setCameraView('bottom'));
+    document.getElementById('view-side').addEventListener('click', () => setCameraView('side'));
+    document.getElementById('view-reset').addEventListener('click', () => setCameraView('iso'));
+
+    const rotateBtn = document.getElementById('toggle-rotate');
+    rotateBtn.addEventListener('click', () => {
+      controls.autoRotate = !controls.autoRotate;
+      rotateBtn.textContent = `Auto-rotace: ${controls.autoRotate ? 'Zap' : 'Vyp'}`;
+      rotateBtn.classList.toggle('active', controls.autoRotate);
+    });
+
+    const themeBtn = document.getElementById('toggle-theme');
+    themeBtn.addEventListener('click', () => {
+      darkTheme = !darkTheme;
+      scene.background = darkTheme ? DARK_BG : LIGHT_BG;
+      themeBtn.textContent = `Pozadí: ${darkTheme ? 'Tmavé' : 'Světlé'}`;
+    });
+
+    document.getElementById('open-local-btn').addEventListener('click', () => fileInput.click());
+    document.getElementById('overlay-open-file').addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', (e) => {
+      if (e.target.files && e.target.files[0]) {
+        loadLocalFile(e.target.files[0]);
+        fileInput.value = '';
+      }
+    });
+
+    // Drag & Drop support
+    window.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      dropHint.classList.add('visible');
+    });
+    window.addEventListener('dragleave', (e) => {
+      if (e.relatedTarget === null) dropHint.classList.remove('visible');
+    });
+    window.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropHint.classList.remove('visible');
+      const file = e.dataTransfer?.files?.[0];
+      if (file) loadLocalFile(file);
+    });
+
+    // Resize
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    // Render loop
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    // Initial board from ?board=... or default to Dron FC
+    const params = new URLSearchParams(window.location.search);
+    const reqId = (params.get('board') || 'dron').toLowerCase();
+    const initial = BOARDS.find((b) => b.id === reqId) || BOARDS[0];
+    loadBoard(initial);
+  </script>
+</body>
+</html>
