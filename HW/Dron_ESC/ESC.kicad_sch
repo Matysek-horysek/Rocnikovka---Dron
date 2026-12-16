@@ -2967,12 +2967,6 @@
 		(uuid "1a67494a-2909-4882-98fd-1c6b21af024e")
 	)
 	(junction
-		(at 33.02 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c4b0968-c573-4ca1-bbc9-5214e7253b03")
-	)
-	(junction
 		(at 135.89 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3376,7 +3370,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 88.9) (xy 33.02 88.9)
+			(xy 30.48 88.9) (xy 49.53 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3706,16 +3700,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 125.73) (xy 140.97 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c666ea1-49f7-41ec-9390-b57edc93fd37")
-	)
-	(wire
-		(pts
 			(xy 345.44 198.12) (xy 345.44 203.2)
 		)
 		(stroke
@@ -4033,16 +4017,6 @@
 			(type default)
 		)
 		(uuid "7b78dd33-60d0-4223-aa7b-cd4783ecfd7a")
-	)
-	(wire
-		(pts
-			(xy 33.02 88.9) (xy 49.53 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c40ede1-1a50-4912-adad-b0123a00a5e2")
 	)
 	(wire
 		(pts
@@ -4823,16 +4797,6 @@
 			(type default)
 		)
 		(uuid "ea53edbf-3ef7-401d-a139-6382fa5174dc")
-	)
-	(wire
-		(pts
-			(xy 125.73 125.73) (xy 125.73 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaf31fd3-6a3e-4738-bb06-2a8cd31271e2")
 	)
 	(wire
 		(pts
@@ -6639,97 +6603,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 140.97 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28d4328e-15d2-4d01-a755-aff436876b58")
-		(property "Reference" "TP10"
-			(at 143.51 121.1579 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 143.51 123.6979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 146.05 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 140.97 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bf0c1dd3-57bc-4169-8399-a8fbee18485e")
-		)
-		(instances
-			(project "Dron_ESC"
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "TP10")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "TP24")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "TP31")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "TP17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 81.28 194.31 0)
 		(unit 1)
@@ -7086,96 +6959,6 @@
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
 					(reference "#PWR055")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 140.97 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32d80662-a613-427f-9251-8310705776fc")
-		(property "Reference" "#PWR037"
-			(at 140.97 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 140.97 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 140.97 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 140.97 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "340a7218-b750-4114-805c-7b0b3cb80103")
-		)
-		(instances
-			(project "Dron_ESC"
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR037")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR083")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0106")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -7574,97 +7357,6 @@
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
 					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 33.02 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4b7f8664-1efd-4fd0-ab31-c8637ef84740")
-		(property "Reference" "TP5"
-			(at 35.56 84.3279 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 35.56 86.8679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 38.1 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 33.02 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2c6aa6f2-ee3e-42c0-a6f0-8e31dd20d5cf")
-		)
-		(instances
-			(project "Dron_ESC"
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "TP5")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "TP19")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "TP26")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -8404,96 +8096,6 @@
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
 					(reference "C39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 125.73 129.54 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f3f4a96-7dd6-4e0a-ae84-bf1d4800aec6")
-		(property "Reference" "#PWR034"
-			(at 125.73 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_ESC"
-			(at 125.73 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 125.73 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0fb8b377-f4ed-4ae0-b3f2-7de575689f32")
-		)
-		(instances
-			(project "Dron_ESC"
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR034")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR080")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0103")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -10789,97 +10391,6 @@
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
 					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 125.73 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a28d36a1-f318-47de-ad8b-197186a7cceb")
-		(property "Reference" "TP9"
-			(at 128.27 121.1579 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 128.27 123.6979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 130.81 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 125.73 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bc0040c6-ed7d-40d7-ae07-2ff46be35bf2")
-		)
-		(instances
-			(project "Dron_ESC"
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "TP9")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "TP23")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "TP30")
-					(unit 1)
-				)
-				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "TP16")
 					(unit 1)
 				)
 			)

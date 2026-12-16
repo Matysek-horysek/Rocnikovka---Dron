@@ -1,4 +1,9 @@
-# Rocnikovka---Dron
+<p align="center">
+  <img src="assets/logo_hornet_km.png" alt="HORNET-KM Logo" width="180" />
+</p>
+
+<h1 align="center">HORNET-KM — Rocnikovka---Dron</h1>
+
 repository na dron idk co vic napsat
 matysek pindicek ma maly parecek
 

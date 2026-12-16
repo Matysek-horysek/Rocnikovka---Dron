@@ -3683,6 +3683,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 96.52) (xy 209.55 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02f30f5c-2a8b-4664-9747-362f0267697d")
+	)
+	(wire
+		(pts
 			(xy 171.45 39.37) (xy 171.45 44.45)
 		)
 		(stroke
@@ -3943,6 +3953,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 96.52) (xy 222.25 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe3aa05-40d1-4b58-a47f-9379a03aa972")
+	)
+	(wire
+		(pts
 			(xy 116.84 39.37) (xy 116.84 27.94)
 		)
 		(stroke
@@ -3980,6 +4000,16 @@
 			(type default)
 		)
 		(uuid "49faed2e-f8e5-41c6-88eb-4711691ffc29")
+	)
+	(wire
+		(pts
+			(xy 254 105.41) (xy 250.19 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50c975da-075d-466c-b83c-0a2780dd7c61")
 	)
 	(wire
 		(pts
@@ -4063,6 +4093,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 99.06) (xy 254 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61099b0a-70fb-4eca-83a6-6435ecf8d44b")
+	)
+	(wire
+		(pts
 			(xy 38.1 41.91) (xy 38.1 44.45)
 		)
 		(stroke
@@ -4140,6 +4180,16 @@
 			(type default)
 		)
 		(uuid "6c222500-2af0-4d0b-be13-f2a47b70c981")
+	)
+	(wire
+		(pts
+			(xy 191.77 96.52) (xy 196.85 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fa1b003-a97a-43bd-b7c8-b9c7ea8e442a")
 	)
 	(wire
 		(pts
@@ -4493,6 +4543,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 105.41) (xy 250.19 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8b16fcf-394b-465c-b09e-7b5aa067fc69")
+	)
+	(wire
+		(pts
 			(xy 171.45 55.88) (xy 171.45 60.96)
 		)
 		(stroke
@@ -4813,6 +4873,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 96.52) (xy 222.25 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e23ff08d-9445-455b-b55e-61acd8860251")
+	)
+	(wire
+		(pts
 			(xy 215.9 143.51) (xy 215.9 140.97)
 		)
 		(stroke
@@ -5048,6 +5118,85 @@
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 254 105.41 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0657cddb-fce0-4e73-a2ff-386249f99998")
+		(property "Reference" "TP10"
+			(at 259.08 104.1399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AUX_GND"
+			(at 259.08 106.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_2.5x2.5mm"
+			(at 254 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 254 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26bdaa80-fc5c-4a96-aed7-e086cfebdb69")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -5373,6 +5522,163 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 250.19 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0eedc8ef-f108-4668-89de-391219dc1161")
+		(property "Reference" "#PWR060"
+			(at 254 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+10V_DRV"
+			(at 246.38 99.0599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 250.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d63a3637-749b-468d-bc5e-e59433b73c98")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 222.25 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "129434a6-4387-4ab6-a678-97ea3558616f")
+		(property "Reference" "#PWR037"
+			(at 222.25 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 222.25 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 222.25 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "684d4d5d-49bb-4c27-85f2-99c18083b3e6")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Zener")
 		(at 233.68 148.59 270)
 		(unit 1)
@@ -5455,6 +5761,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 191.77 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "182469ae-eb66-40e4-b965-bbb0fbdb6fa7")
+		(property "Reference" "#PWR034"
+			(at 195.58 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_ESC"
+			(at 187.96 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 191.77 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 191.77 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a751214e-f69b-4738-a714-f28178e680ba")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+BATT")
 		(at 76.2 134.62 0)
 		(unit 1)
@@ -5527,6 +5912,96 @@
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 213.36 96.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21f5eb7a-c8e6-48d4-8a26-9267ece06976")
+		(property "Reference" "D6"
+			(at 213.36 89.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED_3V3"
+			(at 213.36 92.456 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 213.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 213.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 213.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2d982e8f-c972-44f4-9c2c-bbb85e52dc45")
+		)
+		(pin "1"
+			(uuid "f786fc54-d9a8-42e0-a7da-2247d2c4a970")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -6687,6 +7162,84 @@
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 250.19 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "406bea49-9b13-493c-b5bf-86cbbdd18acc")
+		(property "Reference" "#PWR057"
+			(at 250.19 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 250.19 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 250.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1da19b4d-c7ed-448f-a101-2d3d89e5371b")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -7912,6 +8465,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 200.66 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "857e4e80-79d9-4a7e-b2a4-c2b5b0440f06")
+		(property "Reference" "R82"
+			(at 200.66 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 200.66 92.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 200.66 98.298 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 200.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd7eafb3-04db-460e-b30d-a8485faaba72")
+		)
+		(pin "2"
+			(uuid "1b087ac4-5b1e-4e6f-851a-ca2d2b5d8c97")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "R82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 109.22 107.95 0)
 		(unit 1)
@@ -8066,6 +8699,85 @@
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 254 99.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b8b2616-1b0e-4bc9-9644-a0a6baac6481")
+		(property "Reference" "TP9"
+			(at 259.08 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AUX_+10V"
+			(at 259.08 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_2.5x2.5mm"
+			(at 254 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 254 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4139bc3e-581a-4831-ac01-840ba50329d0")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
+					(reference "TP9")
 					(unit 1)
 				)
 			)

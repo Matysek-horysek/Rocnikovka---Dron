@@ -696,7 +696,7 @@
         "uuid": "d8e5c001-4e5c-4000-8000-000000000001"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D6,#PWR34,#PWR37,#PWR57,#PWR60,#PWR118-119,TP5,TP9-10,TP32-33,R82",
     "variants": []
   },
   "sheets": [
