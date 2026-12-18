@@ -196,7 +196,9 @@
       "track_widths": [
         0.0,
         0.127,
-        0.254,
+        0.15,
+        0.2,
+        0.3,
         0.508,
         0.762
       ],
@@ -696,7 +698,7 @@
         "uuid": "d8e5c001-4e5c-4000-8000-000000000001"
       }
     ],
-    "used_designators": "",
+    "used_designators": "TP6,TP12-13,TP16",
     "variants": []
   },
   "sheets": [

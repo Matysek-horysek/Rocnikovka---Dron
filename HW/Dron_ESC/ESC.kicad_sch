@@ -4998,6 +4998,16 @@
 		)
 		(uuid "0c064f69-3043-4274-8151-b3314d013dbf")
 	)
+	(label "GATE_WL"
+		(at 259.08 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ce0c6d6-3064-405f-a597-7c6b534794de")
+	)
 	(label "MOTOR_W"
 		(at 317.5 193.04 270)
 		(effects
@@ -5008,7 +5018,7 @@
 		)
 		(uuid "19150e77-6baa-4a30-b1eb-883f8e489967")
 	)
-	(label "MOTOR_U"
+	(label "MOTOR_W"
 		(at 261.62 88.9 180)
 		(effects
 			(font
@@ -5018,15 +5028,15 @@
 		)
 		(uuid "197eb427-718e-405a-a845-e176c881d6fc")
 	)
-	(label "GATE_UL"
-		(at 259.08 68.58 180)
+	(label "GATE_UH"
+		(at 259.08 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "1c96a729-c06c-41bb-ae0f-6180037cf172")
+		(uuid "1c2c7865-9a94-4cb1-9138-18f82ec3a406")
 	)
 	(label "MOTOR_U"
 		(at 261.62 193.04 270)
@@ -5068,16 +5078,6 @@
 		)
 		(uuid "2cc67b19-601b-4c27-9991-8a93c954c141")
 	)
-	(label "IN_WH"
-		(at 214.63 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f1b3420-07ef-402e-b743-79babd44cc9a")
-	)
 	(label "SWCLK_ESC"
 		(at 113.03 91.44 180)
 		(effects
@@ -5108,15 +5108,15 @@
 		)
 		(uuid "42991796-f68a-4697-994e-75ff048ffc69")
 	)
-	(label "IN_WL"
-		(at 214.63 83.82 0)
+	(label "GATE_UL"
+		(at 259.08 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "48c11011-8789-4ad8-b7af-c542d2c3e368")
+		(uuid "480a446f-98be-41bb-88c4-0df02358c024")
 	)
 	(label "GATE_VH"
 		(at 259.08 73.66 180)
@@ -5198,6 +5198,26 @@
 		)
 		(uuid "744ae0e4-60d0-476b-94d8-fa1f297f2607")
 	)
+	(label "IN_WL"
+		(at 214.63 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77f3b594-9319-43d2-af2d-73a62aabf0ee")
+	)
+	(label "IN_WH"
+		(at 214.63 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7821784c-267d-462c-9845-1f0f0a146400")
+	)
 	(label "BEMF_BAT"
 		(at 110.49 68.58 180)
 		(effects
@@ -5207,16 +5227,6 @@
 			(justify right bottom)
 		)
 		(uuid "7b9923d6-7c47-4bd4-b1f2-4142dd1216f4")
-	)
-	(label "IN_UL"
-		(at 214.63 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7c8021a6-537f-4f3e-9bfd-7cef4965c6d7")
 	)
 	(label "IN_VL"
 		(at 41.91 83.82 0)
@@ -5238,15 +5248,15 @@
 		)
 		(uuid "81c45e86-9f41-49ff-8480-1d41f248c520")
 	)
-	(label "GATE_WL"
-		(at 259.08 83.82 180)
+	(label "GATE_WH"
+		(at 259.08 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "839713e2-af17-4cbe-8420-e57ce4256f1d")
+		(uuid "83a6cedc-e3fe-4e56-9336-d68d15914000")
 	)
 	(label "COMP_N"
 		(at 123.19 60.96 180)
@@ -5259,14 +5269,14 @@
 		(uuid "84913f29-58a7-401f-b276-386fd0e559a9")
 	)
 	(label "IN_UH"
-		(at 214.63 66.04 0)
+		(at 214.63 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "8cfd0bb9-d4b4-491a-9b9d-10b213fc5d3d")
+		(uuid "8874d271-c329-474c-b6a6-6e45ca91c57f")
 	)
 	(label "IN_VH"
 		(at 107.95 78.74 180)
@@ -5277,6 +5287,16 @@
 			(justify right bottom)
 		)
 		(uuid "98bb62b4-aaa4-41cf-9c55-e06fabe5a105")
+	)
+	(label "IN_UL"
+		(at 214.63 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f29660e-d3a1-42bb-b7e2-9ffda07a3f51")
 	)
 	(label "IN_VL"
 		(at 214.63 76.2 0)
@@ -5368,26 +5388,6 @@
 		)
 		(uuid "c5380f00-2df6-414b-ac35-a601fa8c262a")
 	)
-	(label "GATE_WH"
-		(at 259.08 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c5f476dd-2386-4185-8abc-bb96f2abe9b4")
-	)
-	(label "GATE_UH"
-		(at 259.08 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cc6ddb19-ea48-4f55-bee2-eae6f333bb9d")
-	)
 	(label "MOTOR_W"
 		(at 105.41 38.1 0)
 		(effects
@@ -5398,7 +5398,7 @@
 		)
 		(uuid "d21849e3-0546-4e00-aa02-bad335c42f18")
 	)
-	(label "MOTOR_W"
+	(label "MOTOR_U"
 		(at 261.62 93.98 180)
 		(effects
 			(font

@@ -1359,16 +1359,6 @@
 		)
 		(uuid "078473b3-663f-4d07-bd2b-77fed48c8f36")
 	)
-	(label "DSH1"
-		(at 34.29 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1b327c1a-e7cd-4c18-a5da-9b364b65febf")
-	)
 	(label "ESC_TLM_ALL"
 		(at 41.91 120.65 180)
 		(effects
@@ -1390,14 +1380,14 @@
 		(uuid "40dec67b-9352-4cac-929b-f4e72a74bab7")
 	)
 	(label "DSH1"
-		(at 121.92 88.9 0)
+		(at 34.29 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "59ae38bd-54ab-4555-b6fc-d9aafc1f59e3")
+		(uuid "5ed106fd-04c6-4cd9-a1ee-2262424331cb")
 	)
 	(label "ESC_TLM_ALL"
 		(at 41.91 80.01 180)
@@ -1419,7 +1409,7 @@
 		)
 		(uuid "84b424ce-2abc-40a8-945a-7a6fdec677ed")
 	)
-	(label "DSH2"
+	(label "DSH1"
 		(at 121.92 91.44 0)
 		(effects
 			(font
@@ -1427,7 +1417,27 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8b4961e3-0d3c-4b7d-825a-2d7431648452")
+		(uuid "8e7195c2-c566-418c-b2de-4ed0e972b4d5")
+	)
+	(label "DSH2"
+		(at 34.29 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "98e00977-b314-46e2-90b4-ef2437d4112d")
+	)
+	(label "DSH2"
+		(at 121.92 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b59a3386-b98c-4e90-be52-ade22a6ec0af")
 	)
 	(label "DSH3"
 		(at 34.29 118.11 180)
@@ -1488,16 +1498,6 @@
 			(justify right bottom)
 		)
 		(uuid "ed771496-c516-43e1-8443-bcc82542ed0f")
-	)
-	(label "DSH2"
-		(at 34.29 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fc2ca8b7-342f-4a08-bbb0-e03fe31f0377")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
