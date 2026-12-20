@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "FD6288Q")(type "KiCad")(uri "${KIPRJMOD}/FD6288Q.pretty")(options "")(descr "FD6288Q local footprint"))
   (lib (name "TPS54331D")(type "KiCad")(uri "${KIPRJMOD}/TPS54331D.pretty")(options "")(descr "TPS54331D local footprint"))
+  (lib (name "HORNET_KM")(type "KiCad")(uri "${KIPRJMOD}/HORNET_KM.pretty")(options "")(descr "HORNET-KM local custom footprints"))
 )

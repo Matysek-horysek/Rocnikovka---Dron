@@ -16,7 +16,7 @@
 		(uuid "49558142-7e27-4aef-91f2-07e7245b3076")
 		(effects (font (size 1 1) (thickness 0.15)))
 	)
-	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 	(fp_rect (start -0.5513 -5.5932) (end 0.5513 -5.5105) (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (uuid "d18ae8c7-3d49-4733-a3ad-4f84d3ecdc38"))
 	(fp_rect (start -1.1025 -5.5145) (end 1.1025 -5.4318) (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (uuid "744389c8-a9b9-414f-990f-70041fae12f8"))
 	(fp_rect (start -1.4175 -5.4357) (end 1.4175 -5.3530) (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (uuid "8dc2785a-5573-4c6f-8ce3-2c591e46f588"))

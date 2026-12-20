@@ -5157,7 +5157,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.5x2.5mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_2.5x2.5mm"
 			(at 254 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6450,7 +6450,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm"
+		(property "Footprint" "HORNET_KM:L_Bourns_SRP7028A_7.3x6.6mm"
 			(at 140.97 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -7785,7 +7785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.5mm"
 			(at 144.78 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8340,7 +8340,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.5mm"
 			(at 109.22 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8738,7 +8738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.5x2.5mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_2.5x2.5mm"
 			(at 254 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9698,7 +9698,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.0mm"
 			(at 148.59 147.32 0)
 			(hide yes)
 			(show_name no)

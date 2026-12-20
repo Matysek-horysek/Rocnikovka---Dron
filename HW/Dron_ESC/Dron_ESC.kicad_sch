@@ -1533,7 +1533,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.5mm"
 			(at 130.81 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -1712,7 +1712,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.0mm"
 			(at 114.3 101.6 0)
 			(hide yes)
 			(show_name no)

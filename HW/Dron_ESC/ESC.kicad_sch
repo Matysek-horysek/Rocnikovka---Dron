@@ -6332,7 +6332,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "207b86bc-0390-4bd5-b183-c4c537df4c1c")
 		(property "Reference" "U4"
 			(at 77.0733 45.72 0)
@@ -6725,7 +6724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.0mm"
 			(at 30.48 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10815,7 +10814,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.0mm"
 			(at 118.11 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -11182,7 +11181,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.0mm"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12287,7 +12286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "HORNET_KM:TestPoint_Pad_D1.0mm"
 			(at 119.38 88.9 0)
 			(hide yes)
 			(show_name no)
