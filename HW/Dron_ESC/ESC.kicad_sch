@@ -412,6 +412,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2949,16 +3115,22 @@
 		(uuid "03a9c9b8-ddf3-46b3-bb17-55e9db2fa13c")
 	)
 	(junction
+		(at 254 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a9f7342-5232-4fd6-bbfb-d7d30db5e260")
+	)
+	(junction
+		(at 50.8 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ebf5605-b476-4866-9d04-41fa64e11495")
+	)
+	(junction
 		(at 289.56 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1443bc30-d35b-449f-8adb-c37c507c3c85")
-	)
-	(junction
-		(at 254 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "16bbed63-f276-4a4f-bca0-2c5dd52d70fe")
 	)
 	(junction
 		(at 261.62 214.63)
@@ -2967,7 +3139,7 @@
 		(uuid "1a67494a-2909-4882-98fd-1c6b21af024e")
 	)
 	(junction
-		(at 135.89 30.48)
+		(at 176.53 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "277dc03e-6664-4ae2-9ebf-e8bf6ab0b361")
@@ -2979,16 +3151,40 @@
 		(uuid "2af94524-a1dd-4ac8-82ff-e65ab7f28e07")
 	)
 	(junction
+		(at 285.75 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2eb81c68-80ee-4901-b8df-0d83c85ab85d")
+	)
+	(junction
+		(at 111.76 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f4a0449-43a2-41be-9efa-5fc3422fc4d8")
+	)
+	(junction
 		(at 133.35 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "35dee5d1-83de-4244-9e99-39d189ca0558")
 	)
 	(junction
-		(at 146.05 30.48)
+		(at 254 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4988845e-0f9f-4a61-8d99-dda175694f3b")
+	)
+	(junction
+		(at 186.69 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "540190e4-a7d2-43e9-a1f2-b0e300a41fa6")
+	)
+	(junction
+		(at 299.72 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "546f0714-5507-48f1-8e38-2fc290b1d896")
 	)
 	(junction
 		(at 162.56 167.64)
@@ -3027,10 +3223,34 @@
 		(uuid "8218b287-f1d3-4ba9-83e5-187fadf45d5e")
 	)
 	(junction
+		(at 101.6 210.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d5b07db-633b-4f51-ab00-0fcc5ba52ec3")
+	)
+	(junction
 		(at 74.93 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8ded8c1f-ee02-4ab0-93ee-fc2e3c1de2ff")
+	)
+	(junction
+		(at 265.43 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e9ee0b7-3432-4b7b-8f51-42b085e2bd11")
+	)
+	(junction
+		(at 152.4 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ec4ac82-5db4-42e4-bd4d-121e39a550ec")
+	)
+	(junction
+		(at 60.96 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "919f7ad3-bc45-48e7-b1cd-2b6a4ec3a9e0")
 	)
 	(junction
 		(at 113.03 71.12)
@@ -3045,16 +3265,22 @@
 		(uuid "9a014431-e5db-414e-ab4b-ea6abc92eec3")
 	)
 	(junction
-		(at 60.96 167.64)
+		(at 162.56 255.27)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9ca06239-daf8-43e9-be7c-82512e3657f9")
+		(uuid "9bb26d89-85ce-493e-b85d-0196d39830b7")
 	)
 	(junction
 		(at 111.76 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ea2dbce-c5bd-4ff0-8972-7c4a31ffec8a")
+	)
+	(junction
+		(at 60.96 255.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab0acc5d-f6d4-4558-97cd-71e8d1a65b03")
 	)
 	(junction
 		(at 74.93 45.72)
@@ -3069,13 +3295,19 @@
 		(uuid "be670a7d-0ec1-4f82-9da5-336fc39aeae4")
 	)
 	(junction
+		(at 101.6 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5e3fb26-63eb-4fe3-89b3-dc568087494a")
+	)
+	(junction
 		(at 59.69 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc2c3050-c3fc-4b21-9cdc-d7775e8f39d7")
 	)
 	(junction
-		(at 129.54 30.48)
+		(at 170.18 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd582e4f-c6a9-45b9-b192-483d4cc6ece3")
@@ -3093,6 +3325,30 @@
 		(uuid "d275010e-3da6-4e5e-859f-582a7fa17df8")
 	)
 	(junction
+		(at 60.96 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d28d8bb8-3511-45fc-a90d-51169161843e")
+	)
+	(junction
+		(at 111.76 255.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4195b62-1e42-48c6-8592-0cfe149c9ea2")
+	)
+	(junction
+		(at 285.75 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d879bda7-72fa-4e67-9a82-4bfc335937d0")
+	)
+	(junction
+		(at 152.4 210.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dabb73ac-dfaa-4658-aa7d-5518c4e734ab")
+	)
+	(junction
 		(at 345.44 229.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3105,6 +3361,18 @@
 		(uuid "db2d5fae-ad44-4e21-82df-9cd640ab5330")
 	)
 	(junction
+		(at 162.56 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed522e29-12af-488d-8d8e-f7ed351154eb")
+	)
+	(junction
+		(at 271.78 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edea476f-0349-4104-8bb1-43c8a28f24ea")
+	)
+	(junction
 		(at 185.42 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3115,6 +3383,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3ca1ce8-7899-4f10-a482-d44c84c1c5a7")
+	)
+	(junction
+		(at 50.8 210.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fab91a27-ae40-47ab-a559-7e7606bce808")
 	)
 	(no_connect
 		(at 49.53 96.52)
@@ -3170,7 +3444,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 22.86) (xy 129.54 30.48)
+			(xy 170.18 62.23) (xy 170.18 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3200,7 +3474,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 60.96) (xy 251.46 60.96)
+			(xy 251.46 60.96) (xy 299.72 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3210,13 +3484,63 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 167.64) (xy 60.96 207.01)
+			(xy 60.96 215.9) (xy 60.96 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07a57fc4-0409-4a3a-a380-37b7d0a0e6ea")
+	)
+	(wire
+		(pts
+			(xy 152.4 210.82) (xy 154.94 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09cd885c-908a-4fb6-b626-b18078edfa47")
+	)
+	(wire
+		(pts
+			(xy 60.96 167.64) (xy 60.96 205.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0ac47fb4-9d63-417b-9279-790a3f1cf33d")
+	)
+	(wire
+		(pts
+			(xy 285.75 40.64) (xy 285.75 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b829c22-0ad3-4f9c-a520-c00d701074c0")
+	)
+	(wire
+		(pts
+			(xy 299.72 48.26) (xy 299.72 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0caab922-e1ea-44bd-8b8e-a42c56ff451c")
+	)
+	(wire
+		(pts
+			(xy 101.6 210.82) (xy 101.6 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ce4fde3-8920-4d5d-b7f4-e726a8f64cde")
 	)
 	(wire
 		(pts
@@ -3230,6 +3554,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 254) (xy 101.6 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e3a92a9-1ba7-44c6-b1c3-9cb881f66f2f")
+	)
+	(wire
+		(pts
 			(xy 74.93 26.67) (xy 74.93 30.48)
 		)
 		(stroke
@@ -3240,6 +3574,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 254) (xy 50.8 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11f5e817-663e-45b9-a8bc-9da13541c4e3")
+	)
+	(wire
+		(pts
 			(xy 111.76 257.81) (xy 162.56 257.81)
 		)
 		(stroke
@@ -3247,6 +3591,26 @@
 			(type default)
 		)
 		(uuid "121ac798-a347-47d5-85db-90371721f0c7")
+	)
+	(wire
+		(pts
+			(xy 152.4 223.52) (xy 162.56 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1278e6ed-52e2-4c39-b1e4-155786569d85")
+	)
+	(wire
+		(pts
+			(xy 50.8 223.52) (xy 60.96 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12b1915a-46e0-4240-ae0a-2eb40d962d8b")
 	)
 	(wire
 		(pts
@@ -3350,7 +3714,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 250.19) (xy 60.96 257.81)
+			(xy 60.96 250.19) (xy 60.96 255.27)
 		)
 		(stroke
 			(width 0)
@@ -3370,16 +3734,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 88.9) (xy 49.53 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23660d0d-75cd-469d-818e-80060d1824c2")
-	)
-	(wire
-		(pts
 			(xy 185.42 172.72) (xy 194.31 172.72)
 		)
 		(stroke
@@ -3390,7 +3744,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 38.1) (xy 129.54 30.48)
+			(xy 50.8 245.11) (xy 50.8 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23b0d196-9695-4863-b331-0823092d4a1f")
+	)
+	(wire
+		(pts
+			(xy 170.18 77.47) (xy 170.18 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3400,7 +3764,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 245.11) (xy 104.14 245.11)
+			(xy 95.25 245.11) (xy 101.6 245.11)
 		)
 		(stroke
 			(width 0)
@@ -3417,6 +3781,16 @@
 			(type default)
 		)
 		(uuid "26c48c79-9757-4b1f-b43b-786c700c9240")
+	)
+	(wire
+		(pts
+			(xy 111.76 255.27) (xy 111.76 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2768a590-2cd7-471f-a72b-685ffc0eecac")
 	)
 	(wire
 		(pts
@@ -3440,6 +3814,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 245.11) (xy 53.34 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a666311-8295-4b30-9d49-e94358945cf7")
+	)
+	(wire
+		(pts
 			(xy 100.33 91.44) (xy 114.3 91.44)
 		)
 		(stroke
@@ -3460,7 +3844,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 210.82) (xy 104.14 210.82)
+			(xy 95.25 210.82) (xy 101.6 210.82)
 		)
 		(stroke
 			(width 0)
@@ -3490,7 +3874,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 250.19) (xy 162.56 257.81)
+			(xy 162.56 250.19) (xy 162.56 255.27)
 		)
 		(stroke
 			(width 0)
@@ -3530,6 +3914,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 223.52) (xy 162.56 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3821c503-8b0b-4b3e-b6cd-da01e4b4d042")
+	)
+	(wire
+		(pts
 			(xy 251.46 68.58) (xy 259.08 68.58)
 		)
 		(stroke
@@ -3540,7 +3934,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 91.44) (xy 278.13 91.44)
+			(xy 251.46 91.44) (xy 285.75 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3557,6 +3951,16 @@
 			(type default)
 		)
 		(uuid "39a7e27e-8d2a-40b5-ad1f-a5c718d40fc6")
+	)
+	(wire
+		(pts
+			(xy 162.56 255.27) (xy 162.56 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e836776-2f62-4374-b8bf-7fa92e9e99d5")
 	)
 	(wire
 		(pts
@@ -3590,23 +3994,23 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 217.17) (xy 60.96 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41f98fa6-11e5-4e06-ab5e-8770945e96ef")
-	)
-	(wire
-		(pts
-			(xy 254 36.83) (xy 262.89 36.83)
+			(xy 254 36.83) (xy 260.35 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "42fe4cee-d69d-4b58-aba0-6190d05c0f2b")
+	)
+	(wire
+		(pts
+			(xy 265.43 55.88) (xy 271.78 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4314640a-ae35-4472-8b52-5906c809520d")
 	)
 	(wire
 		(pts
@@ -3700,6 +4104,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 48.26) (xy 271.78 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c961ce3-b6ca-4e5f-b7a5-dc5030d054b4")
+	)
+	(wire
+		(pts
 			(xy 345.44 198.12) (xy 345.44 203.2)
 		)
 		(stroke
@@ -3710,7 +4124,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 76.2) (xy 290.83 93.98)
+			(xy 299.72 76.2) (xy 299.72 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3730,6 +4144,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 223.52) (xy 111.76 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5177edfe-113f-4881-9ed6-3bc93bf4defe")
+	)
+	(wire
+		(pts
 			(xy 311.15 214.63) (xy 317.5 214.63)
 		)
 		(stroke
@@ -3740,7 +4164,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 215.9) (xy 111.76 240.03)
+			(xy 111.76 215.9) (xy 111.76 223.52)
 		)
 		(stroke
 			(width 0)
@@ -3760,13 +4184,33 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 30.48) (xy 146.05 30.48)
+			(xy 176.53 69.85) (xy 186.69 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "53124d3e-9c35-43fd-86d0-67707e28e922")
+	)
+	(wire
+		(pts
+			(xy 152.4 255.27) (xy 162.56 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "539ed00e-9305-4755-a9f3-10acf9d9fbac")
+	)
+	(wire
+		(pts
+			(xy 50.8 210.82) (xy 50.8 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "567b011c-cdcc-440f-8043-e2e125e570cb")
 	)
 	(wire
 		(pts
@@ -3820,13 +4264,23 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 39.37) (xy 262.89 36.83)
+			(xy 260.35 39.37) (xy 260.35 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5978fcbc-056c-45ae-b339-2d4a96b5bc18")
+	)
+	(wire
+		(pts
+			(xy 152.4 220.98) (xy 152.4 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a91ecc4-3e29-4b1e-a750-9a594459704e")
 	)
 	(wire
 		(pts
@@ -3880,7 +4334,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 210.82) (xy 154.94 210.82)
+			(xy 146.05 210.82) (xy 152.4 210.82)
 		)
 		(stroke
 			(width 0)
@@ -3890,7 +4344,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 30.48) (xy 135.89 30.48)
+			(xy 170.18 69.85) (xy 176.53 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3910,7 +4364,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 245.11) (xy 53.34 245.11)
+			(xy 44.45 245.11) (xy 50.8 245.11)
 		)
 		(stroke
 			(width 0)
@@ -3970,6 +4424,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 255.27) (xy 60.96 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "759e843b-c32b-41e9-8c93-6c1f3b1dc11b")
+	)
+	(wire
+		(pts
 			(xy 317.5 193.04) (xy 317.5 203.2)
 		)
 		(stroke
@@ -3990,7 +4454,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 30.48) (xy 135.89 33.02)
+			(xy 176.53 69.85) (xy 176.53 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4010,13 +4474,33 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 33.02) (xy 146.05 30.48)
+			(xy 152.4 210.82) (xy 152.4 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79fb6c8a-d87f-4a5b-9fd2-3fbad5276cda")
+	)
+	(wire
+		(pts
+			(xy 186.69 72.39) (xy 186.69 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7b78dd33-60d0-4223-aa7b-cd4783ecfd7a")
+	)
+	(wire
+		(pts
+			(xy 26.67 88.9) (xy 49.53 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be69f27-1406-42bd-a246-6a8740421ffc")
 	)
 	(wire
 		(pts
@@ -4030,7 +4514,17 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 212.09) (xy 53.34 212.09)
+			(xy 101.6 255.27) (xy 111.76 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81a84942-da5c-45f7-a0e1-25c07bd83975")
+	)
+	(wire
+		(pts
+			(xy 44.45 210.82) (xy 50.8 210.82)
 		)
 		(stroke
 			(width 0)
@@ -4100,13 +4594,33 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 215.9) (xy 162.56 240.03)
+			(xy 60.96 223.52) (xy 60.96 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af0c25c-c3a8-487a-9bec-5763d3434318")
+	)
+	(wire
+		(pts
+			(xy 162.56 215.9) (xy 162.56 223.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8c41cbc2-f388-444b-957f-5932d83f9c83")
+	)
+	(wire
+		(pts
+			(xy 285.75 48.26) (xy 285.75 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cafb826-b6b0-4285-a8bd-fafda6655543")
 	)
 	(wire
 		(pts
@@ -4150,7 +4664,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 38.1) (xy 129.54 38.1)
+			(xy 163.83 77.47) (xy 170.18 77.47)
 		)
 		(stroke
 			(width 0)
@@ -4170,13 +4684,33 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 30.48) (xy 115.57 30.48)
+			(xy 146.05 69.85) (xy 156.21 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "91dff84d-af25-4626-b901-743de0983d03")
+	)
+	(wire
+		(pts
+			(xy 50.8 255.27) (xy 60.96 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9392a985-26f2-4189-8137-5ae7e40c47a0")
+	)
+	(wire
+		(pts
+			(xy 101.6 245.11) (xy 101.6 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94201ae8-6782-4d73-92ad-c89f05f2eb34")
 	)
 	(wire
 		(pts
@@ -4200,7 +4734,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 30.48) (xy 129.54 30.48)
+			(xy 163.83 69.85) (xy 170.18 69.85)
 		)
 		(stroke
 			(width 0)
@@ -4290,7 +4824,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 33.02) (xy 254 36.83)
+			(xy 254 30.48) (xy 254 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4300,7 +4834,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 49.53) (xy 262.89 46.99)
+			(xy 260.35 46.99) (xy 260.35 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4317,6 +4851,16 @@
 			(type default)
 		)
 		(uuid "a886f2f5-7efb-4e87-9367-9cb10491b01b")
+	)
+	(wire
+		(pts
+			(xy 152.4 254) (xy 152.4 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aabfe23b-c530-4ba3-b087-6532e957206b")
 	)
 	(wire
 		(pts
@@ -4340,7 +4884,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 245.11) (xy 154.94 245.11)
+			(xy 146.05 245.11) (xy 152.4 245.11)
 		)
 		(stroke
 			(width 0)
@@ -4400,7 +4944,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 40.64) (xy 135.89 43.18)
+			(xy 176.53 80.01) (xy 176.53 82.55)
 		)
 		(stroke
 			(width 0)
@@ -4427,6 +4971,16 @@
 			(type default)
 		)
 		(uuid "b9753d89-af03-4f3e-8ff8-8cb5d763d189")
+	)
+	(wire
+		(pts
+			(xy 285.75 33.02) (xy 299.72 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba0cc280-971b-4cae-b8de-14a3df7dcff9")
 	)
 	(wire
 		(pts
@@ -4460,7 +5014,27 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 58.42) (xy 278.13 58.42)
+			(xy 111.76 223.52) (xy 111.76 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd2fcf94-7b81-4647-bf1c-06f8f5e92dbb")
+	)
+	(wire
+		(pts
+			(xy 254 33.02) (xy 271.78 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c00d604a-d82d-411c-8243-32e381bd0a89")
+	)
+	(wire
+		(pts
+			(xy 251.46 58.42) (xy 285.75 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4500,6 +5074,26 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 245.11) (xy 154.94 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c263590a-cb36-4579-b659-1061893b5315")
+	)
+	(wire
+		(pts
+			(xy 271.78 33.02) (xy 271.78 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c529596d-997f-48ea-a4c7-d92e5c5ee543")
+	)
+	(wire
+		(pts
 			(xy 72.39 172.72) (xy 72.39 177.8)
 		)
 		(stroke
@@ -4520,7 +5114,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 76.2) (xy 278.13 91.44)
+			(xy 285.75 76.2) (xy 285.75 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4530,7 +5124,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 68.58) (xy 290.83 60.96)
+			(xy 299.72 68.58) (xy 299.72 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4620,6 +5214,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 33.02) (xy 285.75 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d478bf4e-9dac-4365-9fdd-8e8780b76776")
+	)
+	(wire
+		(pts
 			(xy 259.08 97.79) (xy 254 97.79)
 		)
 		(stroke
@@ -4630,7 +5234,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 22.86) (xy 115.57 22.86)
+			(xy 146.05 62.23) (xy 156.21 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4660,7 +5264,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 22.86) (xy 129.54 22.86)
+			(xy 163.83 62.23) (xy 170.18 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4670,7 +5274,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 38.1) (xy 115.57 38.1)
+			(xy 146.05 77.47) (xy 156.21 77.47)
 		)
 		(stroke
 			(width 0)
@@ -4700,6 +5304,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 33.02) (xy 254 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfb35575-26c8-40f2-b95d-3cce6f136ff2")
+	)
+	(wire
+		(pts
 			(xy 283.21 229.87) (xy 289.56 229.87)
 		)
 		(stroke
@@ -4710,7 +5324,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 40.64) (xy 146.05 43.18)
+			(xy 186.69 80.01) (xy 186.69 82.55)
 		)
 		(stroke
 			(width 0)
@@ -4720,7 +5334,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 93.98) (xy 251.46 93.98)
+			(xy 299.72 93.98) (xy 251.46 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4750,7 +5364,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 58.42) (xy 278.13 68.58)
+			(xy 285.75 58.42) (xy 285.75 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4767,6 +5381,16 @@
 			(type default)
 		)
 		(uuid "e6c826d0-501e-4bec-856a-37dc9a2dc9d7")
+	)
+	(wire
+		(pts
+			(xy 101.6 245.11) (xy 104.14 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e78e2718-1d51-4622-8710-dc7aa8db11ae")
 	)
 	(wire
 		(pts
@@ -4787,6 +5411,16 @@
 			(type default)
 		)
 		(uuid "e8e4fe9e-c85c-447d-a195-fa98311de998")
+	)
+	(wire
+		(pts
+			(xy 101.6 220.98) (xy 101.6 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e95c743f-6264-43bc-8d8e-04eff9706b5b")
 	)
 	(wire
 		(pts
@@ -4820,6 +5454,16 @@
 	)
 	(wire
 		(pts
+			(xy 299.72 40.64) (xy 299.72 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee6f8df2-5d30-44a2-9018-2b7a64755876")
+	)
+	(wire
+		(pts
 			(xy 113.03 58.42) (xy 113.03 60.96)
 		)
 		(stroke
@@ -4847,6 +5491,16 @@
 			(type default)
 		)
 		(uuid "efd63a14-8b6e-4ef3-87c3-4caa7f59d0bb")
+	)
+	(wire
+		(pts
+			(xy 101.6 210.82) (xy 104.14 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f10db0a6-db7d-4ae1-813d-7d2ac7e4ebf1")
 	)
 	(wire
 		(pts
@@ -4890,7 +5544,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 250.19) (xy 111.76 257.81)
+			(xy 152.4 245.11) (xy 152.4 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5b8b1ca-8c9b-42f8-b3d6-79b5207b7df3")
+	)
+	(wire
+		(pts
+			(xy 111.76 250.19) (xy 111.76 255.27)
 		)
 		(stroke
 			(width 0)
@@ -4920,6 +5584,26 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 210.82) (xy 36.83 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f77fc869-7295-4119-81d7-68f4739f0af8")
+	)
+	(wire
+		(pts
+			(xy 50.8 210.82) (xy 53.34 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8685566-463b-45c1-9949-ba4128903ece")
+	)
+	(wire
+		(pts
 			(xy 251.46 66.04) (xy 259.08 66.04)
 		)
 		(stroke
@@ -4927,6 +5611,16 @@
 			(type default)
 		)
 		(uuid "f8890b6b-35dc-40ec-ad75-8691a109472f")
+	)
+	(wire
+		(pts
+			(xy 50.8 220.98) (xy 50.8 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9804125-8f35-4758-a597-a88b5bab832a")
 	)
 	(wire
 		(pts
@@ -4950,7 +5644,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 30.48) (xy 156.21 30.48)
+			(xy 186.69 69.85) (xy 196.85 69.85)
 		)
 		(stroke
 			(width 0)
@@ -4979,7 +5673,7 @@
 		(uuid "02bd0c0c-0cd1-4121-80f4-a47d5eb7cd57")
 	)
 	(label "MOTOR_U"
-		(at 105.41 22.86 0)
+		(at 146.05 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5389,7 +6083,7 @@
 		(uuid "c5380f00-2df6-414b-ac35-a601fa8c262a")
 	)
 	(label "MOTOR_W"
-		(at 105.41 38.1 0)
+		(at 146.05 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5409,7 +6103,7 @@
 		(uuid "d3308d3a-9949-4f34-a76b-6aa328cee361")
 	)
 	(label "MOTOR_V"
-		(at 105.41 30.48 0)
+		(at 146.05 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5439,7 +6133,7 @@
 		(uuid "ed57f972-54e5-4c6c-be1e-342338e5dd14")
 	)
 	(label "COMP_N"
-		(at 156.21 30.48 180)
+		(at 196.85 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5450,7 +6144,7 @@
 	)
 	(hierarchical_label "ESC_TLM"
 		(shape output)
-		(at 30.48 88.9 180)
+		(at 26.67 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5481,7 +6175,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00ae48b8-95f7-4df2-8ebd-5a9c44e60eb6")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR040"
 			(at 133.35 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -5541,19 +6235,113 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR035")
+					(reference "#PWR040")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR081")
+					(reference "#PWR082")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0104")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR058")
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 285.75 44.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0320c00f-c947-4b12-96c6-0cdff7fb2bcb")
+		(property "Reference" "D8"
+			(at 288.29 43.4974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT46W"
+			(at 288.29 46.0374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 285.75 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 285.75 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 285.75 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e07b8b3-a274-4b9b-8aa2-4b99f250496f")
+		)
+		(pin "2"
+			(uuid "c8c31f19-9935-411e-b61f-425bc7066fb2")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "D8")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "D14")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "D17")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -5675,10 +6463,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "07f9ee62-833c-4682-b2ae-0de766f503de")
 		(property "Reference" "C27"
-			(at 269.24 71.1199 0)
+			(at 268.224 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5688,8 +6475,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220nF"
-			(at 269.24 73.6599 0)
+		(property "Value" "470nF"
+			(at 268.224 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5971,7 +6758,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1326f29a-1e78-4c1b-b2c0-c665066ad454")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR050"
 			(at 317.5 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -6031,7 +6818,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR046")
+					(reference "#PWR050")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
@@ -6039,11 +6826,11 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0115")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR069")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -6060,7 +6847,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "1387bc84-5a66-4f90-9987-48d3d737251d")
-		(property "Reference" "C29"
+		(property "Reference" "C28"
 			(at 276.86 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6124,19 +6911,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "C29")
+					(reference "C28")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "C65")
+					(reference "C64")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "C83")
+					(reference "C82")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "C47")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -6144,7 +6931,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 254 33.02 0)
+		(at 254 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6154,8 +6941,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1536a675-bedd-44f4-b11f-3b2bd90390a8")
-		(property "Reference" "#PWR041"
-			(at 254 36.83 0)
+		(property "Reference" "#PWR045"
+			(at 254 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6166,7 +6953,7 @@
 			)
 		)
 		(property "Value" "+10V_DRV"
-			(at 256.54 31.7499 0)
+			(at 256.54 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6177,7 +6964,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 33.02 0)
+			(at 254 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6188,7 +6975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 33.02 0)
+			(at 254 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,7 +6986,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 254 33.02 0)
+			(at 254 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6215,7 +7002,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR041")
+					(reference "#PWR045")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
@@ -6223,11 +7010,291 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0110")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR064")
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "173aef79-1c8a-483a-87c3-79c2994488ab")
+		(property "Reference" "R14"
+			(at 48.26 215.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 48.26 218.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 49.022 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "849ecb60-f0a3-4a8b-8c13-58f235479856")
+		)
+		(pin "2"
+			(uuid "171357b8-3173-40b0-9587-30511d29bb0a")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "R14")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "R62")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "R86")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 299.72 44.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a524274-54ce-4a92-b5b3-7cc21431b34c")
+		(property "Reference" "D9"
+			(at 302.26 43.4974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT46W"
+			(at 302.26 46.0374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 299.72 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 299.72 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "351b21b7-cf43-446f-8dde-b4d3f8eb838a")
+		)
+		(pin "2"
+			(uuid "f2ae2eaa-42c3-43b6-9786-f32b7dc0be55")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "D9")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "D15")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "D18")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1cb386c5-b6d8-40b0-a3f6-131c609e20a3")
+		(property "Reference" "R18"
+			(at 99.06 215.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 99.06 218.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 99.822 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "141932c0-1ad2-488c-b247-082c8797fef9")
+		)
+		(pin "2"
+			(uuid "eec20ea0-f6d6-40b4-a322-fb3c6e481b1b")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "R18")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "R66")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "R90")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -6244,7 +7311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2048178f-5e41-4731-8c41-2f8ccc93cbd7")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR034"
 			(at 60.96 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6304,11 +7371,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR028")
+					(reference "#PWR034")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR074")
+					(reference "#PWR076")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -6316,7 +7383,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR051")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -6521,7 +7588,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2147d0ba-3538-4426-a11b-14366ff617c2")
-		(property "Reference" "R18"
+		(property "Reference" "R20"
 			(at 142.24 204.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6583,19 +7650,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R18")
+					(reference "R20")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R54")
+					(reference "R68")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R72")
+					(reference "R92")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R36")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -6612,7 +7679,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2957db28-9225-4982-9455-a8b731bdc618")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR037"
 			(at 81.28 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -6672,11 +7739,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR031")
+					(reference "#PWR037")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR077")
+					(reference "#PWR079")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -6684,7 +7751,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR054")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -6702,7 +7769,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a1fc8b8-4364-4b57-b06f-8f4e5235f6ba")
-		(property "Reference" "TP4"
+		(property "Reference" "TP8"
 			(at 27.94 50.0379 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6763,59 +7830,59 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "TP4")
+					(reference "TP8")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "TP18")
+					(reference "TP16")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "TP25")
+					(reference "TP20")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "TP11")
+					(reference "TP12")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 146.05 36.83 0)
+		(lib_id "Device:R")
+		(at 50.8 250.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "2af82f2d-157e-458a-944a-f171dbf6ebc8")
-		(property "Reference" "C22"
-			(at 149.352 35.306 0)
+		(dnp no)
+		(uuid "2af2ad83-e707-4436-a7a2-a4d1a0f4a683")
+		(property "Reference" "R15"
+			(at 48.26 248.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "1nF"
-			(at 149.352 37.846 0)
+		(property "Value" "10k"
+			(at 48.26 251.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 147.0152 40.64 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 49.022 250.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6826,7 +7893,100 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 36.83 0)
+			(at 50.8 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b17e4ad6-8c51-4547-be63-0a4a951aeeaf")
+		)
+		(pin "2"
+			(uuid "bf290f1e-49e4-4614-9325-c1bffdf52f73")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "R15")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "R63")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "R87")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 186.69 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "2af82f2d-157e-458a-944a-f171dbf6ebc8")
+		(property "Reference" "C23"
+			(at 189.992 74.676 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nF"
+			(at 189.992 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 187.6552 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6837,7 +7997,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 146.05 36.83 0)
+			(at 186.69 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6856,19 +8016,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "C22")
+					(reference "C23")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "C58")
+					(reference "C59")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "C76")
+					(reference "C77")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "C40")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -6885,7 +8045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b08f698-6bbf-460c-8042-e13838319080")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR038"
 			(at 111.76 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6945,11 +8105,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR032")
+					(reference "#PWR038")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR078")
+					(reference "#PWR080")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -6957,7 +8117,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR055")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -6965,7 +8125,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSC028N06LS3")
-		(at 58.42 212.09 0)
+		(at 58.42 210.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6976,7 +8136,7 @@
 		(fields_autoplaced yes)
 		(uuid "35a3dad4-be76-4198-a3fc-d39a7c58344a")
 		(property "Reference" "Q1"
-			(at 64.77 210.8199 0)
+			(at 64.77 209.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6987,7 +8147,7 @@
 			)
 		)
 		(property "Value" "BSC028N06LS3"
-			(at 64.77 213.3599 0)
+			(at 64.77 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6998,7 +8158,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
-			(at 63.5 213.995 0)
+			(at 63.5 212.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7011,7 +8171,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BSC028N06LS3-DS-v02_02-en.pdf?fileId=db3a30431ddc9372011ebafa4c607f8c"
-			(at 63.5 215.9 0)
+			(at 63.5 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7023,7 +8183,7 @@
 			)
 		)
 		(property "Description" "100A Id, 60V Vds, OptiMOS N-Channel Power MOSFET, 2.8mOhm Ron, Qg (typ) 31.0nC, PG-TDSON-8"
-			(at 58.42 212.09 0)
+			(at 58.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7177,6 +8337,99 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 152.4 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e8a85a4-bcac-4996-ac8a-6f71f9a27d82")
+		(property "Reference" "R22"
+			(at 149.86 215.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 149.86 218.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 150.622 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 152.4 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c892164-adb5-4800-994f-d843b5033a0c")
+		)
+		(pin "2"
+			(uuid "18fd289b-f45a-4bc2-ab8e-f084b94518ab")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "R22")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "R70")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "R94")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 345.44 222.25 0)
 		(unit 1)
 		(body_style 1)
@@ -7187,7 +8440,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46e9eff5-75ff-435a-b537-1bb1cc22cf9b")
-		(property "Reference" "R27"
+		(property "Reference" "R35"
 			(at 347.98 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7251,19 +8504,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R27")
+					(reference "R35")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R63")
+					(reference "R83")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R81")
+					(reference "R107")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R45")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -7271,7 +8524,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 40.64 212.09 90)
+		(at 40.64 210.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7281,8 +8534,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49e1f126-de07-44de-a4df-e7438ea3d8cb")
-		(property "Reference" "R10"
-			(at 40.64 205.74 90)
+		(property "Reference" "R12"
+			(at 40.64 204.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7292,7 +8545,7 @@
 			)
 		)
 		(property "Value" "10R"
-			(at 40.64 208.28 90)
+			(at 40.64 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7302,7 +8555,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 40.64 213.868 90)
+			(at 40.64 212.598 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +8566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 212.09 0)
+			(at 40.64 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7324,7 +8577,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 40.64 212.09 0)
+			(at 40.64 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,19 +8596,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R46")
+					(reference "R60")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R64")
+					(reference "R84")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R28")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -7363,7 +8616,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.38 30.48 90)
+		(at 160.02 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7372,8 +8625,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bfd87b8-243f-4ac4-98e6-501a3945964d")
-		(property "Reference" "R15"
-			(at 117.348 25.654 90)
+		(property "Reference" "R25"
+			(at 157.988 65.024 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7384,7 +8637,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 117.348 28.194 90)
+			(at 157.988 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7395,7 +8648,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 119.38 32.258 90)
+			(at 160.02 71.628 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7406,7 +8659,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 30.48 0)
+			(at 160.02 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7417,7 +8670,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 119.38 30.48 0)
+			(at 160.02 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7436,19 +8689,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R15")
+					(reference "R25")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R51")
+					(reference "R73")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R69")
+					(reference "R97")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R33")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -7638,7 +8891,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 278.13 72.39 0)
+		(at 285.75 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7646,10 +8899,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "543baa41-8ee0-49e8-8cfc-8133b8eec550")
-		(property "Reference" "C28"
-			(at 281.94 71.1199 0)
+		(property "Reference" "C29"
+			(at 288.544 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7659,8 +8911,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220nF"
-			(at 281.94 73.6599 0)
+		(property "Value" "470nF"
+			(at 288.544 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7671,7 +8923,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 279.0952 76.2 0)
+			(at 286.7152 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7682,7 +8934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 72.39 0)
+			(at 285.75 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7693,7 +8945,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 278.13 72.39 0)
+			(at 285.75 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7712,19 +8964,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "C28")
+					(reference "C29")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "C64")
+					(reference "C65")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "C82")
+					(reference "C83")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "C46")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -7835,7 +9087,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5966f266-cfbc-49e5-8098-c39991aacfeb")
-		(property "Reference" "C23"
+		(property "Reference" "C22"
 			(at 180.34 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7899,19 +9151,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "C23")
+					(reference "C22")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "C59")
+					(reference "C58")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "C77")
+					(reference "C76")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "C41")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -7928,7 +9180,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5cab1855-3bf9-4fc9-b0ac-3ab63ed7e8eb")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR039"
 			(at 111.76 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -7988,11 +9240,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR033")
+					(reference "#PWR039")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR079")
+					(reference "#PWR081")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -8000,7 +9252,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR056")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -8102,7 +9354,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 262.89 43.18 0)
+		(at 260.35 43.18 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8114,7 +9366,7 @@
 		(fields_autoplaced yes)
 		(uuid "6088114d-b5b6-4cd5-a198-8b3bb16ae76f")
 		(property "Reference" "C26"
-			(at 266.7 44.4501 0)
+			(at 264.16 44.4501 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8124,8 +9376,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
-			(at 266.7 41.9101 0)
+		(property "Value" "10uF"
+			(at 264.16 41.9101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8136,7 +9388,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 263.8552 39.37 0)
+			(at 261.3152 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8147,7 +9399,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 43.18 0)
+			(at 260.35 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8158,7 +9410,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 262.89 43.18 0)
+			(at 260.35 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8207,7 +9459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "618b4c6b-5ed7-4247-bda2-f1b259379679")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR036"
 			(at 74.93 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8267,11 +9519,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR030")
+					(reference "#PWR036")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR076")
+					(reference "#PWR078")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -8279,7 +9531,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR053")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -8297,7 +9549,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "698023b2-5282-4cac-b30f-7bedfa46697f")
-		(property "Reference" "R22"
+		(property "Reference" "R30"
 			(at 292.1 205.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8361,19 +9613,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R22")
+					(reference "R30")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R58")
+					(reference "R78")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R76")
+					(reference "R102")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R40")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -8475,7 +9727,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 146.05 43.18 0)
+		(at 186.69 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8485,8 +9737,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6eec2461-b111-4b2a-b66b-8fcbddbf4f0d")
-		(property "Reference" "#PWR038"
-			(at 146.05 49.53 0)
+		(property "Reference" "#PWR044"
+			(at 186.69 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8497,7 +9749,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 48.26 0)
+			(at 186.69 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8507,7 +9759,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 43.18 0)
+			(at 186.69 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8518,7 +9770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 43.18 0)
+			(at 186.69 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8529,7 +9781,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 146.05 43.18 0)
+			(at 186.69 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8545,11 +9797,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR038")
+					(reference "#PWR044")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR084")
+					(reference "#PWR086")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -8557,7 +9809,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR061")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -8824,7 +10076,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 43.18 0)
+		(at 176.53 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8834,8 +10086,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75c258e5-f2f9-4c14-9b99-cef5b9732c17")
-		(property "Reference" "#PWR036"
-			(at 135.89 49.53 0)
+		(property "Reference" "#PWR042"
+			(at 176.53 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8846,7 +10098,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 48.26 0)
+			(at 176.53 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8856,7 +10108,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 43.18 0)
+			(at 176.53 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8867,7 +10119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 43.18 0)
+			(at 176.53 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8878,7 +10130,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 43.18 0)
+			(at 176.53 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8894,11 +10146,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR036")
+					(reference "#PWR042")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR082")
+					(reference "#PWR084")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -8906,7 +10158,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR059")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -9098,7 +10350,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 262.89 49.53 0)
+		(at 260.35 49.53 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9108,8 +10360,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e13ccdd-bfda-4674-a166-9fcf4fa249f8")
-		(property "Reference" "#PWR044"
-			(at 262.89 55.88 0)
+		(property "Reference" "#PWR047"
+			(at 260.35 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9120,7 +10372,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 262.89 53.848 0)
+			(at 260.35 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9130,7 +10382,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.89 49.53 0)
+			(at 260.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9141,7 +10393,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 49.53 0)
+			(at 260.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9152,7 +10404,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 262.89 49.53 0)
+			(at 260.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9168,19 +10420,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR044")
+					(reference "#PWR047")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR090")
+					(reference "#PWR089")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0113")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR067")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -9198,7 +10450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7fdda8ae-e909-47fe-822a-ae8d46c6b380")
-		(property "Reference" "R23"
+		(property "Reference" "R31"
 			(at 292.1 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9262,19 +10514,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R23")
+					(reference "R31")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R59")
+					(reference "R79")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R77")
+					(reference "R103")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R41")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -9291,7 +10543,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "843334c8-53a1-4f14-b2f5-b44a36fc03c6")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR051"
 			(at 345.44 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -9351,7 +10603,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR047")
+					(reference "#PWR051")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
@@ -9359,11 +10611,11 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0116")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR070")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -9474,7 +10726,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8578a27d-5147-4a7e-bb1d-c9c9608ec700")
-		(property "Reference" "R12"
+		(property "Reference" "R16"
 			(at 91.44 204.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9536,19 +10788,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R12")
+					(reference "R16")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R48")
+					(reference "R64")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R66")
+					(reference "R88")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R30")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -9566,7 +10818,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86aadf29-1f95-4d9e-8f66-f7e95650a9e6")
-		(property "Reference" "R13"
+		(property "Reference" "R17"
 			(at 91.44 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9628,19 +10880,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R13")
+					(reference "R17")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R49")
+					(reference "R65")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R67")
+					(reference "R89")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R31")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -9658,7 +10910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8729c60f-3458-4e10-afbd-13f5785049e0")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR049"
 			(at 289.56 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -9718,7 +10970,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR045")
+					(reference "#PWR049")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
@@ -9726,11 +10978,11 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0114")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR068")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -9748,7 +11000,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88746352-6f51-44ff-a292-ee4846e9b62a")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR052"
 			(at 345.44 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -9808,7 +11060,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR048")
+					(reference "#PWR052")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
@@ -9816,11 +11068,11 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0117")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR071")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -9828,7 +11080,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 290.83 72.39 0)
+		(at 299.72 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9836,10 +11088,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8d392abd-378e-41ed-90d7-062fc258bbe7")
 		(property "Reference" "C30"
-			(at 294.64 71.1199 0)
+			(at 302.514 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9849,8 +11100,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220nF"
-			(at 294.64 73.6599 0)
+		(property "Value" "470nF"
+			(at 302.514 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9861,7 +11112,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 291.7952 76.2 0)
+			(at 300.6852 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9872,7 +11123,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 290.83 72.39 0)
+			(at 299.72 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9883,7 +11134,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 290.83 72.39 0)
+			(at 299.72 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10224,7 +11475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98e9b497-5f18-4343-884e-bce4ffbf5d6d")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR041"
 			(at 162.56 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10284,15 +11535,15 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR039")
+					(reference "#PWR041")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR085")
+					(reference "#PWR083")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0108")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
@@ -10407,7 +11658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8805b58-aafa-463d-a82f-7e5542dc71eb")
-		(property "Reference" "R21"
+		(property "Reference" "R29"
 			(at 264.16 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10471,19 +11722,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R21")
+					(reference "R29")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R57")
+					(reference "R77")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R75")
+					(reference "R101")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R39")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -10607,7 +11858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b00805aa-5495-49fa-a978-bc6dc5500432")
-		(property "Reference" "R20"
+		(property "Reference" "R28"
 			(at 264.16 205.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10671,19 +11922,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R20")
+					(reference "R28")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R56")
+					(reference "R76")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R74")
+					(reference "R100")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R38")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -10701,7 +11952,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b43f3043-d3c9-4f2e-b1ca-e817d52eaaf3")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR046"
 			(at 259.08 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10762,7 +12013,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR042")
+					(reference "#PWR046")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
@@ -10770,11 +12021,197 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0111")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR065")
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4a8e66e-580a-4edb-991c-b57dd2119cc3")
+		(property "Reference" "R19"
+			(at 99.06 248.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 99.06 251.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 99.822 250.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f207bd71-26d1-42ed-ae34-5284875b68fd")
+		)
+		(pin "2"
+			(uuid "5c04cf2f-f864-4458-b23e-fbfc64954874")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "R19")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "R67")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "R91")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 152.4 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc2c0e4a-9dd1-4c53-8b16-3510f55f27ee")
+		(property "Reference" "R23"
+			(at 149.86 248.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 149.86 251.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 150.622 250.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 152.4 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd459ac3-bd33-41c4-851c-e284773dfb68")
+		)
+		(pin "2"
+			(uuid "0b472df2-35e6-462b-9eef-2190e8812ed1")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "R23")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "R71")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "R95")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -10792,7 +12229,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc38e471-b7f4-4c2c-8155-ff3a3b458fa8")
-		(property "Reference" "TP6"
+		(property "Reference" "TP9"
 			(at 115.57 66.5479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,19 +12290,113 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "TP6")
+					(reference "TP9")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "TP20")
+					(reference "TP17")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "TP27")
+					(reference "TP21")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
 					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 271.78 44.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c663f563-ee60-4038-9f27-0fedc2762240")
+		(property "Reference" "D7"
+			(at 274.32 43.4974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT46W"
+			(at 274.32 46.0374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 271.78 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 271.78 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "278e3262-c42e-4688-a213-9a3be9269c79")
+		)
+		(pin "2"
+			(uuid "c2300d1a-bb97-4d32-89a9-2947271bb823")
+		)
+		(instances
+			(project "Dron_ESC"
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
+					(reference "D7")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
+					(reference "D13")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
+					(reference "D16")
+					(unit 1)
+				)
+				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -10883,7 +12414,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c810c08e-ea02-4670-8ea9-d60adda340ba")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 40.64 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10945,19 +12476,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R47")
+					(reference "R61")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R65")
+					(reference "R85")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R29")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -10975,7 +12506,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8d0d0a4-be16-4f0b-a1f8-66c949db6095")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR032"
 			(at 39.37 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11036,11 +12567,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR026")
+					(reference "#PWR032")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR072")
+					(reference "#PWR074")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -11048,7 +12579,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR049")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -11159,7 +12690,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf8566a0-73cb-4f5e-87ed-685e49f690d1")
-		(property "Reference" "TP8"
+		(property "Reference" "TP11"
 			(at 116.84 93.4719 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11220,15 +12751,15 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "TP8")
+					(reference "TP11")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "TP22")
+					(reference "TP19")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "TP29")
+					(reference "TP23")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
@@ -11250,7 +12781,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfcfa6a7-59ba-417c-8821-071b0ff8ac2e")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR035"
 			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11310,11 +12841,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR029")
+					(reference "#PWR035")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR075")
+					(reference "#PWR077")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -11322,7 +12853,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR052")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -11340,7 +12871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4397edb-c8d9-4ff9-9338-861f5aeffe81")
-		(property "Reference" "R19"
+		(property "Reference" "R21"
 			(at 142.24 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11402,19 +12933,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R19")
+					(reference "R21")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R55")
+					(reference "R69")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R73")
+					(reference "R93")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R37")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -11431,7 +12962,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8440b93-45ea-43fd-9e78-f36197547331")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR033"
 			(at 59.69 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11492,11 +13023,11 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR027")
+					(reference "#PWR033")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR073")
+					(reference "#PWR075")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
@@ -11504,7 +13035,7 @@
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR050")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -11522,7 +13053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9890637-8fe9-40d9-a369-73f9004f1207")
-		(property "Reference" "R24"
+		(property "Reference" "R32"
 			(at 320.04 205.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11586,19 +13117,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R24")
+					(reference "R32")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R60")
+					(reference "R80")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R78")
+					(reference "R104")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R42")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -11700,7 +13231,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.38 22.86 90)
+		(at 160.02 62.23 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11709,8 +13240,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de70d3a1-dc37-4a6e-8fd3-d8656d758dfe")
-		(property "Reference" "R14"
-			(at 117.348 17.78 90)
+		(property "Reference" "R24"
+			(at 157.988 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11721,7 +13252,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 117.348 20.32 90)
+			(at 157.988 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11732,7 +13263,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 119.38 24.638 90)
+			(at 160.02 64.008 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11743,7 +13274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 22.86 0)
+			(at 160.02 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11754,7 +13285,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 119.38 22.86 0)
+			(at 160.02 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11773,19 +13304,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R14")
+					(reference "R24")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R50")
+					(reference "R72")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R68")
+					(reference "R96")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R32")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -11793,7 +13324,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 135.89 36.83 0)
+		(at 176.53 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11803,8 +13334,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfd0ba42-3ecc-45a4-b515-6283a234e44e")
-		(property "Reference" "R17"
-			(at 138.43 35.5599 0)
+		(property "Reference" "R27"
+			(at 179.07 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11815,7 +13346,7 @@
 			)
 		)
 		(property "Value" "1k1"
-			(at 138.43 38.0999 0)
+			(at 179.07 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11826,7 +13357,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 134.112 36.83 90)
+			(at 174.752 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11837,7 +13368,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 36.83 0)
+			(at 176.53 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11848,7 +13379,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 135.89 36.83 0)
+			(at 176.53 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11867,19 +13398,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R17")
+					(reference "R27")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R53")
+					(reference "R75")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R71")
+					(reference "R99")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R35")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -11897,7 +13428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e832e481-57f5-4e24-ae08-72b041202161")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR048"
 			(at 261.62 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -11957,19 +13488,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR043")
+					(reference "#PWR048")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR089")
+					(reference "#PWR090")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0112")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR066")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -11987,7 +13518,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee36a3a2-1296-4aad-8b3d-f4dc0151b26d")
-		(property "Reference" "R26"
+		(property "Reference" "R34"
 			(at 347.98 205.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12051,19 +13582,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R26")
+					(reference "R34")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R62")
+					(reference "R82")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R80")
+					(reference "R106")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R44")
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -12080,7 +13611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eef1cc8b-49b8-4fec-9279-7041292cf7ce")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR043"
 			(at 185.42 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -12140,19 +13671,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "#PWR040")
+					(reference "#PWR043")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "#PWR086")
+					(reference "#PWR085")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "#PWR0109")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "#PWR063")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -12170,7 +13701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef4db529-738a-496c-9323-911217f1f685")
-		(property "Reference" "R25"
+		(property "Reference" "R33"
 			(at 320.04 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12234,19 +13765,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R25")
+					(reference "R33")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R61")
+					(reference "R81")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R79")
+					(reference "R105")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R43")
+					(reference "R57")
 					(unit 1)
 				)
 			)
@@ -12264,7 +13795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f76f62f1-dbaf-49e9-9a94-250c069e7729")
-		(property "Reference" "TP7"
+		(property "Reference" "TP10"
 			(at 116.84 84.3279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12325,15 +13856,15 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "TP7")
+					(reference "TP10")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "TP21")
+					(reference "TP18")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "TP28")
+					(reference "TP22")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
@@ -12345,7 +13876,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.38 38.1 90)
+		(at 160.02 77.47 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12354,8 +13885,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbdedec2-4947-45d3-a0cc-49b926b5af9f")
-		(property "Reference" "R16"
-			(at 117.602 33.274 90)
+		(property "Reference" "R26"
+			(at 158.242 72.644 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12366,7 +13897,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 117.602 35.814 90)
+			(at 158.242 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12377,7 +13908,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 119.38 39.878 90)
+			(at 160.02 79.248 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12388,7 +13919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 38.1 0)
+			(at 160.02 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12399,7 +13930,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 119.38 38.1 0)
+			(at 160.02 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12418,19 +13949,19 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/1de71e25-eb4f-4209-a34e-1c9dffd5aef4"
-					(reference "R16")
+					(reference "R26")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/7447d4e3-f6ca-4fa3-b77c-7dd850a4c6fe"
-					(reference "R52")
+					(reference "R74")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7fb3dfa-5d6f-4e88-a446-b27ee342913e"
-					(reference "R70")
+					(reference "R98")
 					(unit 1)
 				)
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/f6ef017f-e241-4029-ad0f-f9b6922a8091"
-					(reference "R34")
+					(reference "R50")
 					(unit 1)
 				)
 			)

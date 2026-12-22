@@ -697,7 +697,7 @@
         "uuid": "d8e5c001-4e5c-4000-8000-000000000001"
       }
     ],
-    "used_designators": "TP6,TP12-13,TP16",
+    "used_designators": "L1,D1-18,#PWR1-115,MW1,J1-8,R1-107,#FLG1-4,C1-86,MU1,H1-4,MV1,Q1-24,TP1-23,U1-12,V1,W1",
     "variants": []
   },
   "sheets": [

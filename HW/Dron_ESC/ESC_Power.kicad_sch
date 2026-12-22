@@ -5055,7 +5055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05714f53-b124-4db7-9c67-a4ca4748fd4a")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 128.27 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5117,7 +5117,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -5135,7 +5135,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0657cddb-fce0-4e73-a2ff-386249f99998")
-		(property "Reference" "TP10"
+		(property "Reference" "TP7"
 			(at 259.08 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5196,7 +5196,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "TP10")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -5296,7 +5296,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b2db9f1-8a39-4236-8297-c675d96e6f9a")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR024"
 			(at 185.42 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5356,7 +5356,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR022")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -5455,7 +5455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ce190ad-4536-45e6-a059-8b3f53614f0a")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR021"
 			(at 156.21 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5515,7 +5515,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR019")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -5533,7 +5533,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0eedc8ef-f108-4668-89de-391219dc1161")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR030"
 			(at 254 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5594,7 +5594,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR060")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5612,7 +5612,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "129434a6-4387-4ab6-a678-97ea3558616f")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR029"
 			(at 222.25 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5672,7 +5672,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR037")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -5690,7 +5690,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "147dc2f6-032d-4abf-b154-4e3429a670dc")
-		(property "Reference" "D5"
+		(property "Reference" "D6"
 			(at 236.22 147.3199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,7 +5754,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "D5")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -5772,7 +5772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "182469ae-eb66-40e4-b965-bbb0fbdb6fa7")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR026"
 			(at 195.58 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5833,7 +5833,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR034")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -5851,7 +5851,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b4509da-e180-4590-8634-3b3d3bb85f1b")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR010"
 			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5911,7 +5911,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR08")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -5928,7 +5928,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21f5eb7a-c8e6-48d4-8a26-9267ece06976")
-		(property "Reference" "D6"
+		(property "Reference" "D5"
 			(at 213.36 89.916 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6001,7 +6001,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "D6")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -6270,7 +6270,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2762d466-17cd-45ba-88d4-ebb1028e7f5b")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR023"
 			(at 171.45 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6330,7 +6330,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR021")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -6348,7 +6348,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "293923f4-15fb-4505-b206-5ac08d5fc285")
-		(property "Reference" "R7"
+		(property "Reference" "R8"
 			(at 173.99 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6412,7 +6412,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R7")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -7019,7 +7019,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a6fd049-6149-4e78-936a-f4bee3dd6bd9")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR012"
 			(at 90.17 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7079,7 +7079,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR010")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -7094,7 +7094,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "3dc61410-1cab-4a02-ab56-332ffefb223a")
 		(property "Reference" "D3"
@@ -7179,7 +7179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "406bea49-9b13-493c-b5bf-86cbbdd18acc")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR031"
 			(at 250.19 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7239,7 +7239,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR057")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7257,7 +7257,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4122b10e-e952-430c-86e5-edc607355a5b")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR027"
 			(at 215.9 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7318,7 +7318,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR024")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7336,7 +7336,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44d6131a-2e8a-4d22-8edd-8b70f5e7994f")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR09"
 			(at 76.2 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7396,7 +7396,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR07")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -7598,7 +7598,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4761945b-8c01-4292-8b78-ccecbf2fe51f")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR022"
 			(at 160.02 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -7658,7 +7658,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR020")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7675,7 +7675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dfe0f71-5b59-4f24-bf65-3479dcddd1b7")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 73.66 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7745,7 +7745,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -7763,7 +7763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e2b1515-714c-4293-9d5c-b41db24bb763")
-		(property "Reference" "TP2"
+		(property "Reference" "TP4"
 			(at 142.24 97.0279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7824,7 +7824,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "TP2")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -7842,7 +7842,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4eac9ef6-6bd1-4389-86c0-4bef6fd34048")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR08"
 			(at 46.99 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7902,7 +7902,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR06")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -8001,7 +8001,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c80f9b1-25d4-444d-822c-7421ca8c43d0")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR015"
 			(at 105.41 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8061,7 +8061,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR013")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -8157,7 +8157,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "662eb58a-b6af-40f7-a832-c523c69a7695")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR025"
 			(at 186.69 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8218,7 +8218,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR023")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -8318,7 +8318,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e6cd853-5c05-4dda-92c5-4a59d3e5903e")
-		(property "Reference" "TP1"
+		(property "Reference" "TP3"
 			(at 106.68 97.0279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8379,7 +8379,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "TP1")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -8397,7 +8397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "741adbb9-74be-41a9-ab7b-1f248c4c7714")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR020"
 			(at 144.78 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8458,7 +8458,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR018")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -8476,7 +8476,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "857e4e80-79d9-4a7e-b2a4-c2b5b0440f06")
-		(property "Reference" "R82"
+		(property "Reference" "R11"
 			(at 200.66 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8538,7 +8538,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R82")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -8637,7 +8637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a1bcbca-b46b-4be8-a2c1-796599ca4309")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR028"
 			(at 215.9 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8698,7 +8698,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR025")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8716,7 +8716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b8b2616-1b0e-4bc9-9644-a0a6baac6481")
-		(property "Reference" "TP9"
+		(property "Reference" "TP6"
 			(at 259.08 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8777,7 +8777,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "TP9")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -8795,7 +8795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e01572e-970a-4ff8-8fac-f228c5b4625d")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR017"
 			(at 124.46 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8855,7 +8855,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR015")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8873,7 +8873,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9555e337-1467-4a0d-be5f-d4a8dc09030f")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR07"
 			(at 36.83 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8934,7 +8934,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR05")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -8952,7 +8952,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99e569e6-f614-4456-9fd0-0c29ec599ed8")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 69.85 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9016,7 +9016,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -9034,7 +9034,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9861769-eb21-45ee-962e-583354aaa06f")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR011"
 			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9094,7 +9094,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR09")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -9112,7 +9112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa1bc989-4821-4e04-868c-7a320993d5f6")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR018"
 			(at 139.7 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9172,7 +9172,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR016")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -9190,7 +9190,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "abd55a7a-94fb-459f-bf70-2438a48cf71a")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 69.85 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9254,7 +9254,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9353,7 +9353,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b51c7855-1ca2-4713-960a-cdea23a4c66d")
-		(property "Reference" "R6"
+		(property "Reference" "R7"
 			(at 134.62 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9417,7 +9417,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R6")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -9676,7 +9676,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbfa01af-bd51-4861-bfc0-06d248eb4874")
-		(property "Reference" "TP3"
+		(property "Reference" "TP5"
 			(at 146.05 142.7479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9737,7 +9737,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "TP3")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -9833,7 +9833,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6711fcb-749a-4950-8c65-b2d21144abd9")
-		(property "Reference" "R8"
+		(property "Reference" "R9"
 			(at 173.99 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9897,7 +9897,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R8")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9915,7 +9915,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d76e1106-7cc8-44cf-9cb6-9a7884c1f204")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR019"
 			(at 143.51 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -9975,7 +9975,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR017")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9993,7 +9993,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc55c42a-010e-47e4-b056-d5cbf4dadb08")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 115.57 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10057,7 +10057,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -10074,7 +10074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e510e9b9-bb7a-44e1-b490-6393088f59b7")
-		(property "Reference" "R9"
+		(property "Reference" "R10"
 			(at 187.706 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10138,7 +10138,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "R9")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -10235,7 +10235,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed8d2d11-76a2-445e-b9c7-9d2e8575bba8")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR013"
 			(at 90.17 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10295,7 +10295,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR011")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -10313,7 +10313,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef7eb2ba-069d-4d3c-805e-bc7bc1dd7cf4")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR016"
 			(at 113.03 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -10373,7 +10373,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR014")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -10391,7 +10391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5fe29f1-de6c-4f82-b00a-1ec2787d8a4f")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR014"
 			(at 104.14 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10452,7 +10452,7 @@
 		(instances
 			(project "Dron_ESC"
 				(path "/d8e5c001-4e5c-4000-8000-000000000001/a7574f5a-e0cc-4712-b6d0-ed715d62c56c"
-					(reference "#PWR012")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
