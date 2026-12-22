@@ -1,0 +1,54 @@
+
+**** 12/21/26 22:13:12 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TPS63021DSJR_TRANS"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_Controler\TPS630
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "TPS63021DSJR_TRANS.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 6ms 0 10ns 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.AUTOCONVERGE ITL1=1000 ITL2=1000 ITL4=1000 RELTOL=0.05 ABSTOL=1.0E-6 VNTOL=.001 PIVTOL=1.0E-10 
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPS63021DSJR
+X_U1         N01048 N00753 N00753 N00575 N00575 0 0 0 N00293 N00293 N01036
++  TPS63021_TRANS
+L_L1         N01048 N01036  2.2uH  
+C_C1         0 N00753  10u  TC=0,0 
+C_C2         0 N00753  10u  TC=0,0 
+C_C3         N00575 0  100n  TC=0,0 
+C_C4         0 N00293  22u  TC=0,0 
+C_C5         0 N00293  22u  TC=0,0 
+C_C6         0 N00293  22u  TC=0,0 
+V_V1         N00753 0 4.2Vdc
+R_R1         0 N00293  2R TC=0,0 
+R_R2         0 N00293  100k TC=0,0 
+
+**** RESUMING TPS63021DSJR_TRANS.cir ****
+.END
+
+ERROR(ORPSIM-15142): Node N00575 is floating
+

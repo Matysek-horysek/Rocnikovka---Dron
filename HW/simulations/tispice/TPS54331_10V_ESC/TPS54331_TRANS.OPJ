@@ -1,0 +1,64 @@
+(ExpressProject "TPS54331_TRANS"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "23.1-2024 S001-[12/22/26]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File ".\tps54331_trans .olb"
+        (Type "Schematic Library")))
+    (NoModify)
+    (File ".\tps54331_trans.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\tps54331_trans-pspicefiles\schematic1\schematic1.net"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (ActiveProfile ".\tps54331_trans-pspicefiles\schematic1\trans.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\tps54331_trans-pspicefiles\schematic1\trans.sim"
+        (DisplayName "SCHEMATIC1-trans")
+        (Type "PSpice Profile")))
+    (Folder "Model Libraries"
+      (Sort User)
+      (File ".\tps54331_trans.lib"
+        (Type "PSpiceLibrary")
+        (DisplayName ".\tps54331_trans.lib")))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (PartMRUSelector
+    (TPS54331_TRANS
+      (FullPartName "TPS54331_TRANS.Normal")
+      (LibraryName
+         "C:\ELABTRANS_WS\ELABTRANS_DS\PART_NUMBERS\TPS54331\RELEASE_SANKALP\PSPICE\TPS54331_PSPICE_TRANS\TPS54331_TRANS .OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_ESC\TPS54331_PSPICE_TRANS\tps54331_trans.dsn")
+      (Path "Design Resources"
+         "E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_ESC\TPS54331_PSPICE_TRANS\tps54331_trans.dsn"
+         "SCHEMATIC1")
+      (Select "Design Resources"
+         "E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_ESC\TPS54331_PSPICE_TRANS\tps54331_trans.dsn"
+         "SCHEMATIC1" "TPS54331_startup"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 0 200 0 867"))
+      (Tab 0)))
+  (MPSSessionName "user")
+  (LastUsedLibraryBrowseDirectory
+     "C:\Cadence\SPB_16.2\tools\capture\library\pspice")
+  (Folder "Logs"))

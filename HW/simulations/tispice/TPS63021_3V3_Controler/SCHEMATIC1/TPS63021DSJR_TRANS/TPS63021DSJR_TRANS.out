@@ -1,0 +1,465 @@
+
+**** 12/21/26 22:43:51 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TPS63021DSJR_TRANS"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_Controler\TPS630
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "TPS63021DSJR_TRANS.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 1ms 0 10ns 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.AUTOCONVERGE ITL1=1000 ITL2=1000 ITL4=1000 RELTOL=0.05 ABSTOL=1.0E-6 VNTOL=.001 PIVTOL=1.0E-10 
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPS63021DSJR
+X_U1         N01048 N00753 N02175 N00753 N00753 0 0 0 N00293 N00293 N01036
++  TPS63021_TRANS
+L_L1         N01048 N01036  2.2uH  
+C_C1         0 N00753  10u  TC=0,0 
+C_C2         0 N00753  10u  TC=0,0 
+C_C3         N02175 0  100n  TC=0,0 
+C_C4         0 N00293  22u  TC=0,0 
+C_C5         0 N00293  22u  TC=0,0 
+C_C6         0 N00293  22u  TC=0,0 
+V_V1         N00753 0 4.2Vdc
+R_R1         0 N00293  2R TC=0,0 
+R_R2         0 N00293  100k TC=0,0 
+
+**** RESUMING TPS63021DSJR_TRANS.cir ****
+.END
+
+**** 12/21/26 22:43:51 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TPS63021DSJR_TRANS"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_Controler\TPS630
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               D_D1            X_U1.X_U4_U2.dd X_U1.X_U4_U3.dd X_U1.X_U4_U1.dd 
+          IS    1.000000E-15    1.000000E-15    1.000000E-15    1.000000E-15 
+           N     .1              .01             .01             .01         
+          RS     .05                                                         
+          TT   10.000000E-12   10.000000E-12   10.000000E-12   10.000000E-12 
+
+
+               X_U1.X_U4_U4.dd 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+**** 12/21/26 22:43:51 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TPS63021DSJR_TRANS"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_Controler\TPS630
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U2_U31.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U2_S4._U2_S4 
+         RON    1.000000E-03 
+        ROFF   10.000000E+06 
+         VON     .5          
+        VOFF     .2          
+
+
+               X_U1.X_U2_S5._U2_S5 
+         RON    1.000000E-03 
+        ROFF    1.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U2_S6._U2_S6 
+         RON    1.000000E-03 
+        ROFF    1.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U4_S1._U4_S1 
+         RON   10.000000E+06 
+        ROFF    1            
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U4_S2._U4_S2 
+         RON   10.000000E+06 
+        ROFF    1            
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U5_S4._U5_S4 
+         RON   10.000000E+06 
+        ROFF    1.000000E-03 
+         VON     .5          
+        VOFF     .2          
+
+
+               X_U1.X_U5_S1._U5_S1 
+         RON   55.000000E+06 
+        ROFF    4.000000E+03 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U3_S2._U3_S2 
+         RON     .045        
+        ROFF    1.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U3_S4._U3_S4 
+         RON     .045        
+        ROFF    1.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U3_S1._U3_S1 
+         RON   50            
+        ROFF  100.000000E+03 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U3_S5._U3_S5 
+         RON     .07         
+        ROFF    1.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U3_S3._U3_S3 
+         RON     .07         
+        ROFF    1.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+**** 12/21/26 22:43:51 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TPS63021DSJR_TRANS"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_Controler\TPS630
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00293) 294.0E-15 (N00753)    4.2000 (N01036) 147.0E-09 (N01048) 147.0E-09     
+
+(N02175)    4.2000 (X_U1.PS)     .9998                   (X_U1.V2)    1.1200    
+
+(X_U1.V3)    1.4000                   (X_U1.V4)     .0701                       
+
+(X_U1.CLK)    0.0000                  (X_U1.VCA)     .1277                      
+
+(X_U1.VVA)     .5110                  (X_U1.IAVG)     .0110                     
+
+(X_U1.ISEN) 4.200E-06                 (X_U1.VREF)     .5000                     
+
+(X_U1.FAULT)    0.0000                (X_U1.FB_my) 44.54E-15                    
+
+(X_U1.ILIMIT)     .5900               (X_U1.U4_FB2) 44.54E-15                   
+
+(X_U1.BUCKDRV)    0.0000              (X_U1.ENLOGIC)    1.0000                  
+
+(X_U1.PSOFF_N)    1.0000              (X_U1.VIN_BUF)    4.2000                  
+
+(X_U1.BOOSTDRV)    0.0000             (X_U1.BUCKRAMP) 7.056E-06                 
+
+(X_U1.N6067255)    1.0000             (X_U1.BOOSTRAMP)    1.4300                
+
+(X_U1.N16629194)    1.0000            (X_U1.U1_N170632)    0.0000               
+
+(X_U1.U1_N171118)    0.0000           (X_U1.U1_N174794)    0.0000               
+
+(X_U1.U1_N175129)    0.0000           (X_U1.U1_N176597)     .9999               
+
+(X_U1.U1_N176948)     .9999           (X_U1.U1_N184433)    0.0000               
+
+(X_U1.U1_N185413)    0.0000           (X_U1.U1_N185976)    0.0000               
+
+(X_U1.U1_N186143)    0.0000           (X_U1.U2_N124395) 7.056E-06               
+
+(X_U1.U2_N126085)    5.0000           (X_U1.U2_N126109) 20.00E-15               
+
+(X_U1.U2_N128582)-20.00E-15           (X_U1.U2_RAMPDIS)    0.0000               
+
+(X_U1.U3_N148451) 4.200E-06           (X_U1.U3_N148856) 4.200E-06               
+
+(X_U1.U3_N149923)    4.2000           (X_U1.U3_N162195)    0.0000               
+
+(X_U1.U3_N166627)    0.0000           (X_U1.U3_N167831)    0.0000               
+
+(X_U1.U3_N176320)    0.0000           (X_U1.U3_N178130)    1.0000               
+
+(X_U1.U3_N179660)    1.0000           (X_U1.U4_N134364)     .5100               
+
+(X_U1.U4_N137240)     .5000           (X_U1.U4_N138646) 638.3E-12               
+
+(X_U1.U4_VVA_ACT)     .5000           (X_U1.U3_N1571031) 4.200E-06              
+
+(X_U1.U4_VVA_PROG)     .5110          (X_U1.U5_N6059017)    1.5000              
+
+(X_U1.U5_N6062862)    1.0000          (X_U1.U5_N6063005)    1.0000              
+
+(X_U1.U5_N6063555)    1.0000          (X_U1.U5_N6096022)     .5100              
+
+(X_U1.U5_N6097544)    1.0000          (X_U1.U5_N6100335)     .9999              
+
+(X_U1.U5_N6101882)    0.0000          (X_U1.U5_N6104039)    0.0000              
+
+(X_U1.U5_N6105639)     .5000          (X_U1.U5_N6123425)     .1000              
+
+(X_U1.U5_N6123654)    0.0000          (X_U1.U5_N6123789)    1.0000              
+
+(X_U1.U5_N6126241)     .5800          (X_U1.U5_N6144180)    0.0000              
+
+(X_U1.U5_N6144664)-19.46E-30          (X_U1.U5_N6157234)   17.3000              
+
+(X_U1.U5_N6157414)     .4000          (X_U1.U5_N6157424)     .4000              
+
+(X_U1.U5_N6157480)     .4000          (X_U1.U5_N6157516)   17.3000              
+
+(X_U1.U5_N6157610)     .4000          (X_U1.U5_N6162282)     .4000              
+
+(X_U1.U5_N6165616) 294.0E-15          (X_U1.U5_N6166485)    4.2000              
+
+(X_U1.U5_VINLIMIT)    4.0000          (X_U1.X_U2_U31.CH)    0.0000              
+
+(X_U1.PS_SYNCLOGIC)     .9999         (X_U1.U2_N16588429)    1.4000             
+
+(X_U1.U2_N16663404)    5.0000         (X_U1.U2_N16666872)    0.0000             
+
+(X_U1.U2_N16666990)    0.0000         (X_U1.U2_N16667046) 5.060E-06             
+
+(X_U1.U2_N16667112)    5.0000         (X_U1.U2_N16667136)    0.0000             
+
+(X_U1.U2_N16667168)    0.0000         (X_U1.U2_N16667346)    0.0000             
+
+(X_U1.U3_FAULT_BAR)    1.0000         (X_U1.U3_N16705010)    1.0000             
+
+(X_U1.U3_N16705153)    1.0000         (X_U1.U3_N16705859)    1.0000             
+
+(X_U1.U3_N16706290)    0.0000         (X_U1.U3_N16709141)    0.0000             
+
+(X_U1.U3_N16710232)    1.0000         (X_U1.U3_N16710240)    1.0000             
+
+(X_U1.U3_N16710738)    1.0000         (X_U1.U3_N16713177)    0.0000             
+
+(X_U1.U3_N16715337) 2.553E-30         (X_U1.U4_N16542445)     .5563             
+
+(X_U1.U4_N16544672)    1.1200         (X_U1.U5_FAULT_BAR)    1.0000             
+
+(X_U1.U5_FINALVOUT)     .4000         (X_U1.U5_N16691319)    1.0000             
+
+(X_U1.U5_N16692251)    0.0000         (X_U1.U5_N16697749)   -1.5000             
+
+(X_U1.U5_N16697981)   -1.9000         (X_U1.U5_N16699386)   -1.5000             
+
+(X_U1.U5_N16703225)-2.500E-09         (X_U1.U5_N16703504)-2.500E-09             
+
+(X_U1.U5_N16705913)    1.9000         (X_U1.U5_N16707701)    1.9000             
+
+(X_U1.U5_N16708681)    1.9000         (X_U1.U5_N16714820)     .4000             
+
+(X_U1.U5_N16727053)    1.0000         (X_U1.U5_N16754558) 1.667E-09             
+
+(X_U1.U5_N16754622)    1.1000         (X_U1.U5_N16754764) 1.667E-09             
+
+(X_U1.U5_N61617881)     .4000         (X_U1.U5_VOUTLIMIT)     .4000             
+
+(X_U1.X_U1_U37.MY5)    1.0000         (X_U1.X_U1_U37.Qbr)    1.0000             
+
+(X_U1.X_U1_U37.Qqq) 2.002E-15         (X_U1.X_U1_U38.MY5)    1.0000             
+
+(X_U1.X_U1_U38.Qbr)    1.0000         (X_U1.X_U1_U38.Qqq) 2.002E-15             
+
+(X_U1.X_U5_U38.MY5)    1.0000         (X_U1.X_U5_U38.Qbr)    1.0000             
+
+(X_U1.X_U5_U38.Qqq)     .0100         (X_U1.U4_N165153511)     .5110            
+
+(X_U1.U4_N165156330)     .5000        (X_U1.U5_GAINFACTOR) 1.667E-09            
+
+(X_U1.U5_N166917621)    0.0000        (X_U1.U5_N167226131)    4.0000            
+
+(X_U1.U5_N167473441)     .4000        (X_U1.X_U1_U33.Yint)    0.0000            
+
+(X_U1.X_U1_U34.Yint)    0.0000        (X_U1.X_U1_U35.YINT)    0.0000            
+
+(X_U1.X_U1_U36.YINT)    0.0000        (X_U1.X_U1_U37.Qint) 2.002E-15            
+
+(X_U1.X_U1_U38.Qint) 2.002E-15        (X_U1.X_U1_U39.YINT)    0.0000            
+
+(X_U1.X_U1_U40.YINT)    0.0000        (X_U1.X_U1_U41.YINT)    0.0000            
+
+(X_U1.X_U1_U42.YINT)    0.0000        (X_U1.X_U2_U21.YINT)    0.0000            
+
+(X_U1.X_U2_U26.YINT)    0.0000        (X_U1.X_U2_U27.YINT)    0.0000            
+
+(X_U1.X_U2_U29.YINT)    0.0000        (X_U1.X_U2_U31.MEAS)    0.0000            
+
+(X_U1.X_U3_U24.YINT)    1.0000        (X_U1.X_U3_U25.YINT)    1.0000            
+
+(X_U1.X_U3_U26.YINT)    0.0000        (X_U1.X_U3_U27.YINT)    1.0000            
+
+(X_U1.X_U3_U28.YINT)    0.0000        (X_U1.X_U3_U31.YINT)    1.0000            
+
+(X_U1.X_U3_U33.YINT)    0.0000        (X_U1.X_U3_U35.YINT)    0.0000            
+
+(X_U1.X_U3_U37.YINT)    1.0000        (X_U1.X_U3_U40.YINT)    0.0000            
+
+(X_U1.X_U3_U41.YINT)    1.0000        (X_U1.X_U3_U42.YINT)    1.0000            
+
+(X_U1.X_U5_U29.Yint)    1.0000        (X_U1.X_U5_U30.Yint)    1.0000            
+
+(X_U1.X_U5_U31.YINT)    1.0000        (X_U1.X_U5_U37.Yint)    0.0000            
+
+(X_U1.X_U5_U38.Qint)     .0100        (X_U1.X_U5_U39.Yint)    1.0000            
+
+(X_U1.X_U5_U43.Yint)    1.0000        (X_U1.X_U5_U44.Yint)    0.0000            
+
+(X_U1.X_U5_U47.YINT)    1.0000        (X_U1.X_U5_U48.YINT)    0.0000            
+
+(X_U1.X_U5_U49.YINT)    0.0000        (X_U1.X_U5_U50.YINT)    1.0000            
+
+(X_U1.X_U5_U51.YINT)    0.0000        (X_U1.X_U5_U52.YINT)    1.0000            
+
+(X_U1.U3_BUCKDRV_PRE)    0.0000       (X_U1.U5_DELAYENABLE)    0.0000           
+
+(X_U1.X_U1_U37.MYVSS)    0.0000       (X_U1.X_U1_U37.Qqqd1)    0.0000           
+
+(X_U1.X_U1_U38.MYVSS)    0.0000       (X_U1.X_U1_U38.Qqqd1)    0.0000           
+
+(X_U1.X_U2_U31.RESET)    1.0000       (X_U1.X_U3_U32.YINT1)    1.0000           
+
+(X_U1.X_U3_U32.YINT2)    1.0000       (X_U1.X_U3_U32.YINT3)    1.0000           
+
+(X_U1.X_U3_U34.YINT1)    0.0000       (X_U1.X_U3_U34.YINT2)    0.0000           
+
+(X_U1.X_U3_U34.YINT3)    0.0000       (X_U1.X_U3_U36.YINT1)    0.0000           
+
+(X_U1.X_U3_U36.YINT2)    0.0000       (X_U1.X_U3_U36.YINT3)    0.0000           
+
+(X_U1.X_U3_U38.YINT1)    1.0000       (X_U1.X_U3_U38.YINT2)    1.0000           
+
+(X_U1.X_U3_U38.YINT3)    1.0000       (X_U1.X_U3_U39.YINT1)    0.0000           
+
+(X_U1.X_U3_U39.YINT2)    0.0000       (X_U1.X_U3_U39.YINT3)    0.0000           
+
+(X_U1.X_U5_U38.MYVSS)    0.0000       (X_U1.X_U5_U38.Qqqd1)    0.0000           
+
+(X_U1.X_U2_U31.RESET2)    1.0000      (X_U1.X_U1_U37.X3.YINT)    0.0000         
+
+(X_U1.X_U1_U38.X3.YINT)    0.0000     (X_U1.X_U5_U38.X3.YINT)    0.0000     
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -4.200E-06
+    X_U1.V_U2_V2  -2.530E-03
+    X_U1.V_U2_V5  -3.528E-03
+    X_U1.V_U2_V8   0.000E+00
+    X_U1.V_U2_V6  -1.000E-11
+    X_U1.V_U2_V3   0.000E+00
+    X_U1.V_U4_V1   2.100E-05
+    X_U1.V_U4_V3   1.200E-14
+    X_U1.V_U4_V4  -4.525E-09
+    X_U1.V_U4_V2   0.000E+00
+    X_U1.V_U5_V10   0.000E+00
+    X_U1.V_U5_V1   0.000E+00
+    X_U1.V_U5_V9   0.000E+00
+    X_U1.V_U5_V8  -2.500E-06
+    X_U1.V_U5_V2   0.000E+00
+    X_U1.V_U5_V5   0.000E+00
+    X_U1.V_U5_V3   0.000E+00
+    X_U1.V_U5_V7   0.000E+00
+    X_U1.X_U1_U38.V1  -1.001E-12
+    X_U1.X_U1_U38.V2   2.776E-27
+    X_U1.X_U1_U37.V1  -1.001E-12
+    X_U1.X_U1_U37.V2   2.776E-27
+    X_U1.X_U5_U38.V1  -9.910E-13
+    X_U1.X_U5_U38.V2   1.098E-14
+    X_U1.X_U3_H1.VH_U3_H1   4.200E-06
+
+    TOTAL POWER DISSIPATION   3.03E-02  WATTS
+
+
+
+          JOB CONCLUDED
+ AutoConverge Simulator Options
+ ITL1 = 150
+ ITL2 = 20
+ ITL4 = 10
+ RELTOL = 0.001
+ ABSTOL = 1e-12
+ VNTOL = 1e-06
+ PIVTOL = 1e-13
+
+**** 12/21/26 22:43:51 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TPS63021DSJR_TRANS"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron_Controler\TPS630
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =      271.09
+

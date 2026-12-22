@@ -1,0 +1,783 @@
+
+**** 12/22/26 21:08:11 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "trans.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tps54331_trans.lib" 
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 10ms 0 10n 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.OPTIONS ABSTOL= 1.0u
+.OPTIONS ITL4= 1000
+.OPTIONS RELTOL= 0.002
+.OPTIONS VNTOL= 1m
+.AUTOCONVERGE ITL1=1000 ITL2=1000 ITL4=1000 RELTOL=0.05 ABSTOL=1.0E-6 VNTOL=.001 PIVTOL=1.0E-10 
+.PROBE64 N([VOUT])
+.PROBE64 N([VSENSE])
+.PROBE64 I(R_RLOAD)
+.PROBE64 I2(X_L1)
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPS54331_TRANS
+C_C1         0 VIN  4.7u  
+R_R5         VSENSE VOUT  10.2k  
+V_VIN         VIN 0  
++PULSE 0 24 0 100u 100u 10ms 20ms
+R_R3         0 N14362606  29.4k  
+D_D1         0 PH MBR340 
+C_C4         PH BOOT  100n  
+X_C8         VOUT 0 CESR PARAMS:  C=47u  ESR=27m X=1  IC=0    
+C_C5         0 SS  10n  
+R_RLOAD         0 VOUT  2.2  
+R_R1         EN VIN  332k  
+R_R2         0 EN  68.1k  
+C_C2         0 VIN  4.7u  
+C_C3         0 VIN  10n  
+R_R6         0 VSENSE  1.96k  
+X_L1         PH VOUT LDCR PARAMS:  L=6.8uH  DCR=35m IC=0   
+C_C7         0 COMP  47p  
+X_C9         VOUT 0 CESR PARAMS:  C=47u  ESR=27m X=1  IC=0    
+X_U1         BOOT COMP EN 0 PH SS VIN VSENSE TPS54331_TRANS
+C_C10         N14362606 COMP  1n  
+
+**** RESUMING trans.cir ****
+.END
+
+**** 12/22/26 21:08:11 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U40_U1.dd 
+          IS    1.000000E-15 
+           N     .16         
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U48_D9.dd 
+          IS    1.000000E-15 
+           N     .16         
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U41_U3.dd 
+          IS    1.000000E-15 
+           N    1.000000E-03 
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U41_U2.dd 
+          IS    1.000000E-15 
+           N     .16         
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U42_U7.dd 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U42_U_DFF1.d_d1 
+          IS    1.000000E-15 
+           N     .1          
+          RS     .05         
+          TT   10.000000E-12 
+
+
+**** 12/22/26 21:08:11 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U48_S6._U48_S6 
+         RON    2.000000E+03 
+        ROFF    1.000000E+09 
+         VON    3            
+        VOFF    1            
+
+
+               X_U1.X_U45_S5._U45_S5 
+         RON    1            
+        ROFF    1.000000E+06 
+         VON    3            
+        VOFF    1            
+
+
+               X_U1.X_U47_S1._U47_S1 
+         RON   10            
+        ROFF    1.000000E+09 
+         VON    1            
+        VOFF    0            
+
+
+               X_U1.X_U42_S4._U42_S4 
+         RON    1.000000E+09 
+        ROFF    9.7          
+         VON    3            
+        VOFF    1            
+
+
+               X_U1.X_U42_S3._U42_S3 
+         RON     .08         
+        ROFF    1.000000E+09 
+         VON    2            
+        VOFF     .5          
+
+
+               X_U1.X_U42_S2._U42_S2 
+         RON   12            
+        ROFF    1.000000E+09 
+         VON    3            
+        VOFF    1            
+
+
+WARNING(ORPSIM-16534): Using high values of ITL4 for Speed Level > 0 may increase total simulation job time.
+
+**** 12/22/26 21:08:11 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   EN)     .0565  (   PH)-7.846E-21  (   SS)     .0040  (  VIN)    0.0000      
+
+( BOOT)-78.46E-30  ( COMP)     .4995  ( VOUT)    0.0000  (VSENSE)    0.0000     
+
+(X_C8.1)    0.0000 (X_C9.1)    0.0000 (X_L1.1)    0.0000 (X_U1.OC) 35.44E-24    
+
+(X_U1.SD)    5.0000                   (X_U1.2P5)    0.0000                      
+
+(X_U1.CLK)    0.0000                  (X_U1.ECO)    0.0000                      
+
+(N14362606)    0.0000                 (X_U1.ENREGS)    0.0000                   
+
+(X_U1.N67875)    0.0000               (X_U1.N67893)    0.0000                   
+
+(X_U1.N67911)    0.0000               (X_U1.N67943)    0.0000                   
+
+(X_U1.N68245)    0.0000               (X_U1.N68385)    0.0000                   
+
+(X_U1.U42_QN)    5.0000               (X_U1.U42_IN1)    0.0000                  
+
+(X_U1.U45_IN2)    0.0000              (X_U1.U45_IN3)    0.0000                  
+
+(X_U1.U45_IN4)    0.0000              (X_U1.U45_IN5)    0.0000                  
+
+(X_U1.VREF_GM)    0.0000              (X_U1.U40_N14704)    0.0000               
+
+(X_U1.U41_N00409)    0.0000           (X_U1.U41_N02173)    1.6000               
+
+(X_U1.U41_N03360)    0.0000           (X_U1.U41_N14122)     .5000               
+
+(X_U1.U42_N00618)    0.0000           (X_U1.U42_N00718)    0.0000               
+
+(X_U1.U42_N00836)    0.0000           (X_U1.U42_N01108)-7.846E-21               
+
+(X_U1.U42_N01674)    0.0000           (X_U1.U42_N04959)    5.0000               
+
+(X_U1.U43_N00392)    0.0000           (X_U1.U43_N01530)    0.0000               
+
+(X_U1.U43_N01763)    0.0000           (X_U1.U43_N02091)    0.0000               
+
+(X_U1.U43_N02780)    0.0000           (X_U1.U45_N00466)     .0075               
+
+(X_U1.U45_N00859)    0.0000           (X_U1.U45_N05307)    5.0000               
+
+(X_U1.U47_N00154)    5.0000           (X_U1.U48_N19630)    5.0000               
+
+(X_U1.X_U46.YINT)    0.0000           (X_U1.U42_N14330309)    0.0000            
+
+(X_U1.U42_N14330317)    5.0000        (X_U1.U42_N14330321)    0.0000            
+
+(X_U1.U42_N14330333)-17.73E-15        (X_U1.U42_N14374249)    0.0000            
+
+(X_U1.U42_N14378229)     .8000        (X_U1.U42_N14379753)    0.0000            
+
+(X_U1.X_U42_U4.YINT)    0.0000        (X_U1.X_U42_U6.YINT)    0.0000            
+
+(X_U1.X_U42_U8.YINT)    0.0000        (X_U1.X_U42_U5.YINT1)    0.0000           
+
+(X_U1.X_U42_U5.YINT2)    0.0000       (X_U1.X_U42_U5.YINT3)    5.0000           
+
+(X_U1.X_U43_U3.YINT1)    0.0000       (X_U1.X_U43_U3.YINT2)    0.0000           
+
+(X_U1.X_U43_U3.YINT3)    0.0000       (X_U1.X_U42_U_DFF1.my5)    5.0000         
+
+(X_U1.X_U42_U_DFF1.qbr)    5.0000     (X_U1.X_U42_U_DFF1.qqq)    -.0100         
+
+(X_U1.X_U42_U_DFF1.qint)    -.0100    (X_U1.X_U45_U_INV1.YINT)    5.0000        
+
+(X_U1.X_U42_U_DFF1.qqqd1)    0.0000   (X_U1.X_U42_U_DFF1.clkdel)    5.0000      
+
+(X_U1.X_U42_U_DFF1.clkint)    0.0000  (X_U1.X_U42_U_DFF1.x2.YINT)    0.0000     
+
+(X_U1.X_U42_U_DFF1.x1.YINT1)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT2)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT3)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT1)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT2)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT3)    0.0000                   
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_VIN       -8.291E-07
+    X_U1.V_U41_V1   0.000E+00
+    X_U1.V_U41_V3  -5.744E-08
+    X_U1.V_U41_V2  -1.101E-12
+    X_U1.V_U45_V13   0.000E+00
+    X_U1.V_U45_V14   0.000E+00
+    X_U1.V_U45_V15   0.000E+00
+    X_U1.V_U45_V16   0.000E+00
+    X_U1.V_U43_V7   0.000E+00
+    X_U1.V_U43_V5  -1.381E-04
+    X_U1.V_U43_V9   0.000E+00
+    X_U1.V_U43_V8  -1.587E-07
+    X_U1.V_U43_V6  -6.666E-03
+    X_U1.V_U42_V12   0.000E+00
+    X_U1.V_U42_V10   0.000E+00
+    X_U1.V_U42_V11   3.544E-23
+    X_U1.X_U43_F1.VF_U43_F1   1.587E-07
+    X_U1.X_U42_H1.VH_U42_H1   3.544E-23
+    X_U1.X_U42_U_DFF1.v1  -5.011E-12
+    X_U1.X_U42_F2.VF_U42_F2   3.544E-23
+
+    TOTAL POWER DISSIPATION   2.87E-08  WATTS
+
+Convergence problem in transient analysis at Time =  31.52E-06
+         Time step =  3.815E-15, minimum allowable step size =  5.000E-15
+
+  These supply currents failed to converge:
+
+    I(V_VIN)                  =   -140.02A  \     1.129A
+    I(X_U1.V_U42_V11)         =   209.04uA  \   207.53uA
+    I(X_U1.X_U42_H1.VH_U42_H1) =   209.04uA  \   207.53uA
+    I(X_U1.X_U42_F2.VF_U42_F2) =   209.04uA  \   207.53uA
+
+
+
+  Last node voltages tried were:
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   EN)    1.5546  (   PH)     .0485  (   SS)     .0049  (  VIN)    7.5657      
+
+( BOOT)    6.0485  ( COMP)     .5010  ( VOUT)     .0059  (VSENSE) 950.1E-06     
+
+(X_C8.1)-26.45E-06 (X_C9.1)-26.45E-06 (X_L1.1)     .0059 (X_U1.OC) 209.0E-06    
+
+(X_U1.SD)    0.0000                   (X_U1.2P5)    2.5000                      
+
+(X_U1.CLK)    5.0000                  (X_U1.ECO)    0.0000                      
+
+(N14362606)     .0013                 (X_U1.ENREGS)    5.0000                   
+
+(X_U1.N67875)    0.0000               (X_U1.N67893)    0.0000                   
+
+(X_U1.N67911)    0.0000               (X_U1.N67943)    0.0000                   
+
+(X_U1.N68245)     .8000               (X_U1.N68385)    5.0000                   
+
+(X_U1.U42_QN)    5.0000               (X_U1.U42_IN1)    0.0000                  
+
+(X_U1.U45_IN2)    5.0000              (X_U1.U45_IN3)    5.0000                  
+
+(X_U1.U45_IN4)    0.0000              (X_U1.U45_IN5)    5.0000                  
+
+(X_U1.VREF_GM)     .0049              (X_U1.U40_N14704)    5.0000               
+
+(X_U1.U41_N00409)    0.0000           (X_U1.U41_N02173)    1.6000               
+
+(X_U1.U41_N03360) 208.9E-06           (X_U1.U41_N14122)     .5000               
+
+(X_U1.U42_N00618)    7.5657           (X_U1.U42_N00718)    0.0000               
+
+(X_U1.U42_N00836)    7.5657           (X_U1.U42_N01108)     .0485               
+
+(X_U1.U42_N01674)    0.0000           (X_U1.U42_N04959)    5.0000               
+
+(X_U1.U43_N00392)    0.0000           (X_U1.U43_N01530)    0.0000               
+
+(X_U1.U43_N01763)    0.0000           (X_U1.U43_N02091)    0.0000               
+
+(X_U1.U43_N02780)    0.0000           (X_U1.U45_N00466)    2.9594               
+
+(X_U1.U45_N00859)    1.9594           (X_U1.U45_N05307)    0.0000               
+
+(X_U1.U47_N00154)    0.0000           (X_U1.U48_N19630)    0.0000               
+
+(X_U1.X_U46.YINT)    0.0000           (X_U1.U42_N14330309) 10.28E-27            
+
+(X_U1.U42_N14330317)    5.0000        (X_U1.U42_N14330321)    0.0000            
+
+(X_U1.U42_N14330333)-24.76E-27        (X_U1.U42_N14374249)    0.0000            
+
+(X_U1.U42_N14378229)     .8000        (X_U1.U42_N14379753)    0.0000            
+
+(X_U1.X_U42_U4.YINT)    0.0000        (X_U1.X_U42_U6.YINT)    0.0000            
+
+(X_U1.X_U42_U8.YINT)    0.0000        (X_U1.X_U42_U5.YINT1)    0.0000           
+
+(X_U1.X_U42_U5.YINT2)    0.0000       (X_U1.X_U42_U5.YINT3)    5.0000           
+
+(X_U1.X_U43_U3.YINT1)    0.0000       (X_U1.X_U43_U3.YINT2) 197.6E-27           
+
+(X_U1.X_U43_U3.YINT3)    0.0000       (X_U1.X_U42_U_DFF1.my5)    5.0000         
+
+(X_U1.X_U42_U_DFF1.qbr)    5.0000     (X_U1.X_U42_U_DFF1.qqq)    -.3435         
+
+(X_U1.X_U42_U_DFF1.qint)    -.3435    (X_U1.X_U45_U_INV1.YINT)    0.0000        
+
+(X_U1.X_U42_U_DFF1.qqqd1)    0.0000   (X_U1.X_U42_U_DFF1.clkdel)    0.0000      
+
+(X_U1.X_U42_U_DFF1.clkint)    0.0000  (X_U1.X_U42_U_DFF1.x2.YINT)    0.0000     
+
+(X_U1.X_U42_U_DFF1.x1.YINT1)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT2)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT3)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT1)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT2)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT3)    0.0000                   
+
+Resuming Simulation with the following settings
+ITL4 = 100
+RELTOL = 0.0117
+
+Convergence problem in transient analysis at Time =  31.52E-06
+         Time step =  3.815E-15, minimum allowable step size =  5.000E-15
+
+  These supply currents failed to converge:
+
+    I(V_VIN)                  =    -2.259A  \    -67.75A
+
+  These devices failed to converge:
+    X_U1.E_U47_ABM1 
+
+
+
+  Last node voltages tried were:
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   EN)    1.5546  (   PH)     .0485  (   SS)     .0049  (  VIN)    7.5657      
+
+( BOOT)    6.0485  ( COMP)     .5010  ( VOUT)     .0059  (VSENSE) 950.1E-06     
+
+(X_C8.1)-26.45E-06 (X_C9.1)-26.45E-06 (X_L1.1)     .0059 (X_U1.OC) 209.0E-06    
+
+(X_U1.SD)    0.0000                   (X_U1.2P5)    2.5000                      
+
+(X_U1.CLK)    5.0000                  (X_U1.ECO)    0.0000                      
+
+(N14362606)     .0013                 (X_U1.ENREGS)    5.0000                   
+
+(X_U1.N67875)    0.0000               (X_U1.N67893)    0.0000                   
+
+(X_U1.N67911)    0.0000               (X_U1.N67943)    0.0000                   
+
+(X_U1.N68245)     .8000               (X_U1.N68385)    5.0000                   
+
+(X_U1.U42_QN)    5.0000               (X_U1.U42_IN1)    0.0000                  
+
+(X_U1.U45_IN2)    5.0000              (X_U1.U45_IN3)    5.0000                  
+
+(X_U1.U45_IN4)    0.0000              (X_U1.U45_IN5)    5.0000                  
+
+(X_U1.VREF_GM)     .0049              (X_U1.U40_N14704)    5.0000               
+
+(X_U1.U41_N00409)    0.0000           (X_U1.U41_N02173)    1.6000               
+
+(X_U1.U41_N03360) 208.8E-06           (X_U1.U41_N14122)     .5000               
+
+(X_U1.U42_N00618)    7.5657           (X_U1.U42_N00718)    0.0000               
+
+(X_U1.U42_N00836)    7.5657           (X_U1.U42_N01108)     .0485               
+
+(X_U1.U42_N01674)    0.0000           (X_U1.U42_N04959)    5.0000               
+
+(X_U1.U43_N00392)    0.0000           (X_U1.U43_N01530)    0.0000               
+
+(X_U1.U43_N01763)    0.0000           (X_U1.U43_N02091)    0.0000               
+
+(X_U1.U43_N02780)    0.0000           (X_U1.U45_N00466)    2.9594               
+
+(X_U1.U45_N00859)    1.9594           (X_U1.U45_N05307)    0.0000               
+
+(X_U1.U47_N00154)    0.0000           (X_U1.U48_N19630)    0.0000               
+
+(X_U1.X_U46.YINT)    0.0000           (X_U1.U42_N14330309) 10.78E-27            
+
+(X_U1.U42_N14330317)    5.0000        (X_U1.U42_N14330321)    0.0000            
+
+(X_U1.U42_N14330333)-25.27E-27        (X_U1.U42_N14374249)    0.0000            
+
+(X_U1.U42_N14378229)     .8000        (X_U1.U42_N14379753)    0.0000            
+
+(X_U1.X_U42_U4.YINT)    0.0000        (X_U1.X_U42_U6.YINT)    0.0000            
+
+(X_U1.X_U42_U8.YINT)    0.0000        (X_U1.X_U42_U5.YINT1)    0.0000           
+
+(X_U1.X_U42_U5.YINT2)    0.0000       (X_U1.X_U42_U5.YINT3)    5.0000           
+
+(X_U1.X_U43_U3.YINT1)    0.0000       (X_U1.X_U43_U3.YINT2) 197.6E-27           
+
+(X_U1.X_U43_U3.YINT3)    0.0000       (X_U1.X_U42_U_DFF1.my5)    5.0000         
+
+(X_U1.X_U42_U_DFF1.qbr)    5.0000     (X_U1.X_U42_U_DFF1.qqq)    -.3435         
+
+(X_U1.X_U42_U_DFF1.qint)    -.3435    (X_U1.X_U45_U_INV1.YINT)    0.0000        
+
+(X_U1.X_U42_U_DFF1.qqqd1)    0.0000   (X_U1.X_U42_U_DFF1.clkdel)    0.0000      
+
+(X_U1.X_U42_U_DFF1.clkint)    0.0000  (X_U1.X_U42_U_DFF1.x2.YINT)    0.0000     
+
+(X_U1.X_U42_U_DFF1.x1.YINT1)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT2)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT3)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT1)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT2)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT3)    0.0000                   
+
+Resuming Simulation with the following settings
+RELTOL = 0.05
+
+Convergence problem in transient analysis at Time =  31.52E-06
+         Time step =  3.815E-15, minimum allowable step size =  5.000E-15
+
+  These supply currents failed to converge:
+
+    I(V_VIN)                  =    -2.259A  \    -67.75A
+
+  These devices failed to converge:
+    X_U1.E_U47_ABM1 
+
+
+
+  Last node voltages tried were:
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   EN)    1.5546  (   PH)     .0485  (   SS)     .0049  (  VIN)    7.5657      
+
+( BOOT)    6.0485  ( COMP)     .5010  ( VOUT)     .0059  (VSENSE) 950.1E-06     
+
+(X_C8.1)-26.45E-06 (X_C9.1)-26.45E-06 (X_L1.1)     .0059 (X_U1.OC) 209.0E-06    
+
+(X_U1.SD)    0.0000                   (X_U1.2P5)    2.5000                      
+
+(X_U1.CLK)    5.0000                  (X_U1.ECO)    0.0000                      
+
+(N14362606)     .0013                 (X_U1.ENREGS)    5.0000                   
+
+(X_U1.N67875)    0.0000               (X_U1.N67893)    0.0000                   
+
+(X_U1.N67911)    0.0000               (X_U1.N67943)    0.0000                   
+
+(X_U1.N68245)     .8000               (X_U1.N68385)    5.0000                   
+
+(X_U1.U42_QN)    5.0000               (X_U1.U42_IN1)    0.0000                  
+
+(X_U1.U45_IN2)    5.0000              (X_U1.U45_IN3)    5.0000                  
+
+(X_U1.U45_IN4)    0.0000              (X_U1.U45_IN5)    5.0000                  
+
+(X_U1.VREF_GM)     .0049              (X_U1.U40_N14704)    5.0000               
+
+(X_U1.U41_N00409)    0.0000           (X_U1.U41_N02173)    1.6000               
+
+(X_U1.U41_N03360) 208.8E-06           (X_U1.U41_N14122)     .5000               
+
+(X_U1.U42_N00618)    7.5657           (X_U1.U42_N00718)    0.0000               
+
+(X_U1.U42_N00836)    7.5657           (X_U1.U42_N01108)     .0485               
+
+(X_U1.U42_N01674)    0.0000           (X_U1.U42_N04959)    5.0000               
+
+(X_U1.U43_N00392)    0.0000           (X_U1.U43_N01530)    0.0000               
+
+(X_U1.U43_N01763)    0.0000           (X_U1.U43_N02091)    0.0000               
+
+(X_U1.U43_N02780)    0.0000           (X_U1.U45_N00466)    2.9594               
+
+(X_U1.U45_N00859)    1.9594           (X_U1.U45_N05307)    0.0000               
+
+(X_U1.U47_N00154)    0.0000           (X_U1.U48_N19630)    0.0000               
+
+(X_U1.X_U46.YINT)    0.0000           (X_U1.U42_N14330309) 10.78E-27            
+
+(X_U1.U42_N14330317)    5.0000        (X_U1.U42_N14330321)    0.0000            
+
+(X_U1.U42_N14330333)-25.27E-27        (X_U1.U42_N14374249)    0.0000            
+
+(X_U1.U42_N14378229)     .8000        (X_U1.U42_N14379753)    0.0000            
+
+(X_U1.X_U42_U4.YINT)    0.0000        (X_U1.X_U42_U6.YINT)    0.0000            
+
+(X_U1.X_U42_U8.YINT)    0.0000        (X_U1.X_U42_U5.YINT1)    0.0000           
+
+(X_U1.X_U42_U5.YINT2)    0.0000       (X_U1.X_U42_U5.YINT3)    5.0000           
+
+(X_U1.X_U43_U3.YINT1)    0.0000       (X_U1.X_U43_U3.YINT2) 197.6E-27           
+
+(X_U1.X_U43_U3.YINT3)    0.0000       (X_U1.X_U42_U_DFF1.my5)    5.0000         
+
+(X_U1.X_U42_U_DFF1.qbr)    5.0000     (X_U1.X_U42_U_DFF1.qqq)    -.3435         
+
+(X_U1.X_U42_U_DFF1.qint)    -.3435    (X_U1.X_U45_U_INV1.YINT)    0.0000        
+
+(X_U1.X_U42_U_DFF1.qqqd1)    0.0000   (X_U1.X_U42_U_DFF1.clkdel)    0.0000      
+
+(X_U1.X_U42_U_DFF1.clkint)    0.0000  (X_U1.X_U42_U_DFF1.x2.YINT)    0.0000     
+
+(X_U1.X_U42_U_DFF1.x1.YINT1)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT2)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT3)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT1)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT2)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT3)    0.0000                   
+
+Resuming could not converge the circuit, restarting it now
+
+  These voltages failed to converge:
+
+    V(X_U1.U47_N00154)        =     5.001V  \         0V
+
+  These devices failed to converge:
+    X_U1.E_U47_ABM1 
+Restarting Simulation with the following settings
+RELTOL = 0.0117
+
+
+**** 12/22/26 21:08:11 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   EN)     .0565  (   PH)-7.846E-21  (   SS)     .0040  (  VIN)    0.0000      
+
+( BOOT)-78.46E-30  ( COMP)    1.6720  ( VOUT)    0.0000  (VSENSE)    0.0000     
+
+(X_C8.1)    0.0000 (X_C9.1)    0.0000 (X_L1.1)    0.0000 (X_U1.OC) 35.44E-24    
+
+(X_U1.SD)    5.0000                   (X_U1.2P5)    0.0000                      
+
+(X_U1.CLK)    0.0000                  (X_U1.ECO)    5.0000                      
+
+(N14362606)    0.0000                 (X_U1.ENREGS)    0.0000                   
+
+(X_U1.N67875)    0.0000               (X_U1.N67893)    0.0000                   
+
+(X_U1.N67911)    5.0000               (X_U1.N67943)    0.0000                   
+
+(X_U1.N68245)    0.0000               (X_U1.N68385)    0.0000                   
+
+(X_U1.U42_QN)    5.0000               (X_U1.U42_IN1)    0.0000                  
+
+(X_U1.U45_IN2)    0.0000              (X_U1.U45_IN3)    0.0000                  
+
+(X_U1.U45_IN4)    0.0000              (X_U1.U45_IN5)    0.0000                  
+
+(X_U1.VREF_GM)    0.0000              (X_U1.U40_N14704)    0.0000               
+
+(X_U1.U41_N00409)    0.0000           (X_U1.U41_N02173)    1.6000               
+
+(X_U1.U41_N03360)    0.0000           (X_U1.U41_N14122)     .5000               
+
+(X_U1.U42_N00618)    0.0000           (X_U1.U42_N00718)    0.0000               
+
+(X_U1.U42_N00836)    0.0000           (X_U1.U42_N01108)-7.846E-21               
+
+(X_U1.U42_N01674)    0.0000           (X_U1.U42_N04959)    5.0000               
+
+(X_U1.U43_N00392)    0.0000           (X_U1.U43_N01530)    0.0000               
+
+(X_U1.U43_N01763)    0.0000           (X_U1.U43_N02091)    0.0000               
+
+(X_U1.U43_N02780)    5.0000           (X_U1.U45_N00466)     .0075               
+
+(X_U1.U45_N00859)    0.0000           (X_U1.U45_N05307)    5.0000               
+
+(X_U1.U47_N00154)    5.0000           (X_U1.U48_N19630)    5.0000               
+
+(X_U1.X_U46.YINT)    0.0000           (X_U1.U42_N14330309)    0.0000            
+
+(X_U1.U42_N14330317)    5.0000        (X_U1.U42_N14330321)    0.0000            
+
+(X_U1.U42_N14330333)-17.73E-15        (X_U1.U42_N14374249)    0.0000            
+
+(X_U1.U42_N14378229)     .8000        (X_U1.U42_N14379753)    0.0000            
+
+(X_U1.X_U42_U4.YINT)    0.0000        (X_U1.X_U42_U6.YINT)    0.0000            
+
+(X_U1.X_U42_U8.YINT)    0.0000        (X_U1.X_U42_U5.YINT1)    0.0000           
+
+(X_U1.X_U42_U5.YINT2)    0.0000       (X_U1.X_U42_U5.YINT3)    5.0000           
+
+(X_U1.X_U43_U3.YINT1)    5.0000       (X_U1.X_U43_U3.YINT2)    5.0000           
+
+(X_U1.X_U43_U3.YINT3)    5.0000       (X_U1.X_U42_U_DFF1.my5)    5.0000         
+
+(X_U1.X_U42_U_DFF1.qbr)    5.0000     (X_U1.X_U42_U_DFF1.qqq)    -.0100         
+
+(X_U1.X_U42_U_DFF1.qint)    -.0100    (X_U1.X_U45_U_INV1.YINT)    5.0000        
+
+(X_U1.X_U42_U_DFF1.qqqd1)    0.0000   (X_U1.X_U42_U_DFF1.clkdel)    5.0000      
+
+(X_U1.X_U42_U_DFF1.clkint)    0.0000  (X_U1.X_U42_U_DFF1.x2.YINT)    0.0000     
+
+(X_U1.X_U42_U_DFF1.x1.YINT1)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT2)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x1.YINT3)    5.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT1)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT2)    0.0000                                          
+
+(X_U1.X_U42_U_DFF1.x3.YINT3)    0.0000                   
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_VIN       -8.291E-07
+    X_U1.V_U41_V1   0.000E+00
+    X_U1.V_U41_V3   1.173E-12
+    X_U1.V_U41_V2  -1.923E-07
+    X_U1.V_U45_V13   0.000E+00
+    X_U1.V_U45_V14   0.000E+00
+    X_U1.V_U45_V15   0.000E+00
+    X_U1.V_U45_V16   0.000E+00
+    X_U1.V_U43_V7   0.000E+00
+    X_U1.V_U43_V5  -1.381E-04
+    X_U1.V_U43_V9   0.000E+00
+    X_U1.V_U43_V8   4.018E-04
+    X_U1.V_U43_V6   5.800E+00
+    X_U1.V_U42_V12   0.000E+00
+    X_U1.V_U42_V10   0.000E+00
+    X_U1.V_U42_V11   3.544E-23
+    X_U1.X_U43_F1.VF_U43_F1  -1.381E-04
+    X_U1.X_U42_H1.VH_U42_H1   3.544E-23
+    X_U1.X_U42_U_DFF1.v1  -5.011E-12
+    X_U1.X_U42_F2.VF_U42_F2   3.544E-23
+
+    TOTAL POWER DISSIPATION   3.08E-07  WATTS
+
+
+
+          JOB CONCLUDED
+ AutoConverge Simulator Options
+ ITL1 = 150
+ ITL2 = 20
+ ITL4 = 1000
+ RELTOL = 0.0117462
+ ABSTOL = 1e-06
+ VNTOL = 0.001
+ PIVTOL = 1e-13
+
+**** 12/22/26 21:08:11 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =      217.84
+

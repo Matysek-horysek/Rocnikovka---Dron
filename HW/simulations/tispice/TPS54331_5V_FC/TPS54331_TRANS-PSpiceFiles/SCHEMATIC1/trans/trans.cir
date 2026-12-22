@@ -1,0 +1,30 @@
+** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps54331_trans-pspicefiles\schematic1\trans.sim ] 
+
+** Creating circuit file "trans.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tps54331_trans.lib" 
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 10ms 0 10n 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.OPTIONS ABSTOL= 1.0u
+.OPTIONS ITL4= 1000
+.OPTIONS RELTOL= 0.002
+.OPTIONS VNTOL= 1m
+.AUTOCONVERGE ITL1=1000 ITL2=1000 ITL4=1000 RELTOL=0.05 ABSTOL=1.0E-6 VNTOL=.001 PIVTOL=1.0E-10 
+.PROBE64 N([VOUT])
+.PROBE64 N([VSENSE])
+.PROBE64 I(R_RLOAD)
+.PROBE64 I2(X_L1)
+.INC "..\SCHEMATIC1.net" 
+
+
+.END

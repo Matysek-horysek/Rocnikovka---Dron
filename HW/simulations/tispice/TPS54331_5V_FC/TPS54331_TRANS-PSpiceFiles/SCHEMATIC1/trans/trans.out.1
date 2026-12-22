@@ -1,0 +1,243 @@
+
+**** 12/22/26 21:07:56 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "trans.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tps54331_trans.lib" 
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 10ms 0 10n 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.OPTIONS ABSTOL= 1.0u
+.OPTIONS ITL4= 1000
+.OPTIONS RELTOL= 0.002
+.OPTIONS VNTOL= 1m
+.AUTOCONVERGE ITL1=1000 ITL2=1000 ITL4=1000 RELTOL=0.05 ABSTOL=1.0E-6 VNTOL=.001 PIVTOL=1.0E-10 
+.PROBE64 V(alias(*)) I(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPS54331_TRANS
+C_C1         0 VIN  4.7u  
+R_R5         VSENSE VOUT  10.2k  
+V_VIN         VIN 0  
++PULSE 0 24 0 100u 100u 10ms 20ms
+R_R3         0 N14362606  29.4k  
+D_D1         0 PH MBR340 
+C_C4         PH BOOT  100n  
+X_C8         VOUT 0 CESR PARAMS:  C=47u  ESR=27m X=1  IC=0    
+C_C5         0 SS  10n  
+R_RLOAD         0 VOUT  2.2  
+R_R1         EN VIN  332k  
+R_R2         0 EN  68.1k  
+C_C2         0 VIN  4.7u  
+C_C3         0 VIN  10n  
+R_R6         0 VSENSE  1.96k  
+X_L1         PH VOUT LDCR PARAMS:  L=6.8uH  DCR=35m IC=0   
+C_C7         0 COMP  47p  
+X_C9         VOUT 0 CESR PARAMS:  C=47u  ESR=27m X=1  IC=0    
+X_U1         BOOT COMP EN 0 PH SS VIN VSENSE TPS54331_TRANS
+C_C10         N14362606 COMP  1n  
+
+**** RESUMING trans.cir ****
+.END
+
+**** 12/22/26 21:07:56 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U40_U1.dd 
+          IS    1.000000E-15 
+           N     .16         
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U48_D9.dd 
+          IS    1.000000E-15 
+           N     .16         
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U41_U3.dd 
+          IS    1.000000E-15 
+           N    1.000000E-03 
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U41_U2.dd 
+          IS    1.000000E-15 
+           N     .16         
+          TT   10.000000E-12 
+         CJO    1.000000E-12 
+
+
+               X_U1.X_U42_U7.dd 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U42_U_DFF1.d_d1 
+          IS    1.000000E-15 
+           N     .1          
+          RS     .05         
+          TT   10.000000E-12 
+
+
+**** 12/22/26 21:07:56 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U48_S6._U48_S6 
+         RON    2.000000E+03 
+        ROFF    1.000000E+09 
+         VON    3            
+        VOFF    1            
+
+
+               X_U1.X_U45_S5._U45_S5 
+         RON    1            
+        ROFF    1.000000E+06 
+         VON    3            
+        VOFF    1            
+
+
+               X_U1.X_U47_S1._U47_S1 
+         RON   10            
+        ROFF    1.000000E+09 
+         VON    1            
+        VOFF    0            
+
+
+               X_U1.X_U42_S4._U42_S4 
+         RON    1.000000E+09 
+        ROFF    9.7          
+         VON    3            
+        VOFF    1            
+
+
+               X_U1.X_U42_S3._U42_S3 
+         RON     .08         
+        ROFF    1.000000E+09 
+         VON    2            
+        VOFF     .5          
+
+
+               X_U1.X_U42_S2._U42_S2 
+         RON   12            
+        ROFF    1.000000E+09 
+         VON    3            
+        VOFF    1            
+
+
+INFO(ORPSIM-16627): The following imported models were detected in the design: X_U1.X_U40_U1.dd(tps54331_trans.lib), X_U1.X_U41_U2.dd(tps54331_trans.lib), X_U1.X_U41_U3.dd(tps54331_trans.lib), X_U1.X_U42_U7.dd(tps54331_trans.lib), X_U1.X_U42_U_DFF1.d_d1(tps54331_trans.lib), X_U1.X_U48_D9.dd(tps54331_trans.lib)
+
+ERROR(ORPSIM-16583): More than one imported model containing transistors or diodes is detected. To simulate this circuit, a minimum of 1 and a maximum of 4 traces are required. Reduce the number of traces and simulate again.
+
+
+ABORTING SIMULATION
+**** 12/22/26 21:07:56 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-trans"  [ E:\SPSE\matyáš\Rocnikovka---Dron-main\Rocnikovka---Dron-main\HW\Dron\TPS54331_PSPICE_TRANS\tps5433
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+Node counts:
+  Top level (NUNODS)                =          10
+  External (NCNODS)                 =          85
+  Total (NUMNOD)                    =          89
+
+Total device count (NUMEL)          =         151
+  Capacitors (C)                    =          31
+  Diodes (D)                        =           9
+  VCVS (E)                          =          30
+  CCCS (F)                          =           2
+  VCCS (G)                          =           9
+  CCVS (H)                          =           1
+  Current Sources (I)               =           3
+  Inductors (L)                     =           1
+  Resistors (R)                     =          38
+  VSwitches (S)                     =           6
+  Voltage Sources (V)               =          20
+
+Number of subcircuits (X)           =          29
+
+Matrix statistics:
+  Matrix size (NSTOP)               =         141
+  Initial no. elements (NTTAR)      =         351
+  No. elements w/ fillin (NTTBR)    =         351
+  No. fillins (IFILL)               =           0
+  No. overflows (NTTOV)             =           0
+  No. LU operations (IOPS)          =           0
+  Percent sparsity (PERSPA)         =      98.235
+
+Analysis statistics:
+  No. total time points (NUMTTP)    =           0
+  No. rejected time points (NUMRTP) =           0
+  No. iterations (NUMNIT)           =           0
+
+Load Threads                        =           1
+
+Runtime statistics:                       Seconds      Iterations
+  Matrix load                       =        0.00
+  Matrix solution                   =        0.00               1
+  Readin                            =        1.55
+  General setup                     =         .50
+  CMI setup                     =        0.00
+  Setup                             =        0.00
+  DC sweep                          =        0.00               0
+  Bias point                        =        0.00               0
+  AC and noise                      =        0.00               0
+  Total transient analysis          =        0.00
+  Output                            =        0.00
+  Overhead                          =         .08
+  Total job time (using Solver 1)   =        2.47
+
