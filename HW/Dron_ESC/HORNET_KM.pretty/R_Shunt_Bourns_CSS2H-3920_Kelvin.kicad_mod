@@ -1,0 +1,148 @@
+(footprint "R_Shunt_Bourns_CSS2H-3920_Kelvin"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "4-Pad Kelvin Shunt Footprint for Bourns CSS2H-3920 (10.0x5.2mm, 12W, 0.2mOhm CSS2H-3920R-L200FE), 80% solder paste")
+	(tags "kelvin-connection shunt 3920 bourns css2h")
+	(property "Reference" "REF**"
+		(at 0 -3.9 0)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-3920-4001-8001-000000000001")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_Shunt_Bourns_CSS2H-3920_Kelvin"
+		(at 0 3.9 0)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-3920-4001-8001-000000000002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/css2h-3920.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-3920-4001-8001-000000000003")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Bourns CSS2H-3920 3920 Metal Strip Shunt (Kelvin 4-pad, 80% paste)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-3920-4001-8001-000000000004")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.4 -2.95)
+		(end 2.4 -2.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-3920-4001-8001-000000000010")
+	)
+	(fp_line
+		(start -2.4 2.95)
+		(end 2.4 2.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-3920-4001-8001-000000000011")
+	)
+	(fp_rect
+		(start -5.75 -3.05)
+		(end 5.75 3.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a1b2c3d4-3920-4001-8001-000000000012")
+	)
+	(fp_rect
+		(start -5.0 -2.6)
+		(end 5.0 2.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-3920-4001-8001-000000000013")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-3920-4001-8001-000000000014")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -4.15 -0.7)
+		(size 2.7 4.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.08)
+		(solder_paste_margin_ratio -0.105)
+		(thermal_bridge_angle 45)
+		(uuid "a1b2c3d4-3920-4001-8001-000000000021")
+	)
+	(pad "2" smd roundrect
+		(at -4.15 2.3)
+		(size 2.7 1.0)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_paste_margin_ratio -0.105)
+		(thermal_bridge_angle 45)
+		(uuid "a1b2c3d4-3920-4001-8001-000000000022")
+	)
+	(pad "3" smd roundrect
+		(at 4.15 2.3)
+		(size 2.7 1.0)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_paste_margin_ratio -0.105)
+		(thermal_bridge_angle 45)
+		(uuid "a1b2c3d4-3920-4001-8001-000000000023")
+	)
+	(pad "4" smd roundrect
+		(at 4.15 -0.7)
+		(size 2.7 4.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.08)
+		(solder_paste_margin_ratio -0.105)
+		(thermal_bridge_angle 45)
+		(uuid "a1b2c3d4-3920-4001-8001-000000000024")
+	)
+	(embedded_fonts no)
+)

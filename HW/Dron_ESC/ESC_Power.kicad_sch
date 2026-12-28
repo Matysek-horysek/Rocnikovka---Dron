@@ -7686,7 +7686,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.25m"
+		(property "Value" "0.2m"
 			(at 73.66 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7697,7 +7697,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_Shunt_Isabellenhuette_BVR4026"
+		(property "Footprint" "HORNET_KM:R_Shunt_Bourns_CSS2H-3920_Kelvin"
 			(at 76.2 147.32 0)
 			(hide yes)
 			(show_name no)
