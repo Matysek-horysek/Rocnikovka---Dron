@@ -3411,10 +3411,6 @@
 		(uuid "6ba0dda6-68c0-4ec8-91d2-50752fad6ad5")
 	)
 	(no_connect
-		(at 49.53 86.36)
-		(uuid "6e8ef960-3f31-47e7-b357-c8a6e56b4d84")
-	)
-	(no_connect
 		(at 49.53 76.2)
 		(uuid "84af15df-1975-4e97-b508-0bb4a8feb3be")
 	)
@@ -3425,6 +3421,10 @@
 	(no_connect
 		(at 49.53 68.58)
 		(uuid "a9f8bed6-8c3b-4f45-99cf-5385a24b5194")
+	)
+	(no_connect
+		(at 49.53 99.06)
+		(uuid "bacd6f07-9eb7-4262-b51d-92ee5423209e")
 	)
 	(no_connect
 		(at 100.33 66.04)
@@ -4214,16 +4214,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 99.06) (xy 49.53 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56cda1bb-19bf-44cf-867d-60f2921ffe28")
-	)
-	(wire
-		(pts
 			(xy 185.42 190.5) (xy 194.31 190.5)
 		)
 		(stroke
@@ -4711,6 +4701,16 @@
 			(type default)
 		)
 		(uuid "94201ae8-6782-4d73-92ad-c89f05f2eb34")
+	)
+	(wire
+		(pts
+			(xy 41.91 86.36) (xy 49.53 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94edce2a-fcad-480e-a343-22975bb187d3")
 	)
 	(wire
 		(pts
@@ -6073,14 +6073,14 @@
 		(uuid "c50d36bd-449d-47ad-a62b-8eca38d36187")
 	)
 	(label "IN_WL"
-		(at 41.91 99.06 0)
+		(at 41.91 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c5380f00-2df6-414b-ac35-a601fa8c262a")
+		(uuid "d0df5283-2c06-4776-9a65-3da376bb9a5c")
 	)
 	(label "MOTOR_W"
 		(at 146.05 77.47 0)
@@ -7411,7 +7411,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32G071KBUxN"
+		(property "Value" "STM32G071KBU6"
 			(at 77.0733 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
