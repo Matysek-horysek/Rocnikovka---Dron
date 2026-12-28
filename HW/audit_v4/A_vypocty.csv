@@ -1,0 +1,67 @@
+﻿id,oblast,velicina,vzorec,vstupy,vysledek,jednotka,limit,stav,zdroj
+V01,U2,Vout,Vref*(1+R8/R9),"0,8 V; 115k; 10k",10.0,V,5-20 V pro FD6288Q; <24 V pro U3,PASS,TPS54331 6.5
+V02,U2,"Vout rozsah (Vref 0,772-0,828)","Vref*(12,5)",,9.65-10.35,V,,PASS,TPS54331 6.5
+V03,U2,UVLO start,Ven+R2*(Ven/R3-1uA),"332k;68,1k;1,25V",7.01,V,"> 3,5 V",PASS (nechrani 4S proti podvybiti),TPS54331 r.1-2
+V04,U2,UVLO stop,Vstart-3uA*R2,,6.02,V,">3,5 V",PASS,TPS54331 r.1
+V05,U2,"V(EN) pri clampu 29,2 V",V*R3/(R2+R3)+4uA*(R2||R3),"29,2 V",5.2,V,6 V abs max,PASS,TPS54331 6.1
+V06,U2,soft-start 10-90 %,C5*Vref/Iss,"10 nF;0,8 V;2 uA",4.0,ms,1-10 ms,PASS,TPS54331 r.3
+V07,U2,zvlneni civky pp,Vout*(1-D)/(L*f),"22uH;570kHz;16,8V",0.323,A,"Isat 3,5 A; Irms 2 A",PASS,SRP7028A katalog
+V08-94,U2,fc / fazova rezerva,R7*gm*gps*Vref/(2pi*C*Vo),68k;92uS;12A/V;Cout 94 uF,10.2 / 70,kHz / deg,<=25 kHz; >45 deg,PASS,TPS54331 8.2.2.7
+V08-60,U2,fc / fazova rezerva,R7*gm*gps*Vref/(2pi*C*Vo),68k;92uS;12A/V;Cout 60 uF,15.9 / 67,kHz / deg,<=25 kHz; >45 deg,PASS,TPS54331 8.2.2.7
+V08-40,U2,fc / fazova rezerva,R7*gm*gps*Vref/(2pi*C*Vo),68k;92uS;12A/V;Cout 40 uF,23.9 / 61,kHz / deg,<=25 kHz; >45 deg,PASS,TPS54331 8.2.2.7
+V09,+10V_DRV,proud hradel,4 motory*2 FET*Qg*f,132 nC;48 kHz,50.7,mA,,,BSC028 str.3
+V10,+10V_DRV,celkovy odber,hradla+U3+LED+budice,51+42+2+3,98,mA,3 A (U2)/2 A (L1),PASS,
+V11,U3,ztrata,(Vin-Vout)*I,4x~10 mA MCU + LED/TLM = 42 mA (odhad),0.28,W,,,"STM32G071 tab.25: 6,3-7,7 mA jadro"
+V12,U3,Tj pri mistnim okoli 60 C,Ta+P*235,RthJA 235 C/W,126,C,125 C,NA HRANE (P2),NCP718 tab.3 a s. Power Dissipation
+V13,ochrany,clamp D6/D1,katalog,SMCJ18A/SMF18A,29.2,V,TPS54331 VIN 30 V abs / 28 V prac.; FET 60 V; MLCC 50 V; INA139 40 V prac.,"PASS, rezerva u U2 jen 0,8 V",LCSC C374030; TPS54331 6.1
+M50,mereni,Vsense / Vout / ztrata R4,I*R; I*R*1mA/V*100k; I^2*R,"50 A;0,2 mOhm",10 mV / 1.00 V / 0.50 W,,"Vout<3,3 V ADC; R4 12 W pri 70 C svorky",PASS,INA139 str.6
+M100,mereni,Vsense / Vout / ztrata R4,I*R; I*R*1mA/V*100k; I^2*R,"100 A;0,2 mOhm",20 mV / 2.00 V / 2.00 W,,"Vout<3,3 V ADC; R4 12 W pri 70 C svorky",PASS,INA139 str.6
+M120,mereni,Vsense / Vout / ztrata R4,I*R; I*R*1mA/V*100k; I^2*R,"120 A;0,2 mOhm",24 mV / 2.40 V / 2.88 W,,"Vout<3,3 V ADC; R4 12 W pri 70 C svorky",PASS,INA139 str.6
+M01,mereni,plny rozsah FC,"3,3 V/(20 mV/A)",,165,A,,PASS,
+M02,mereni,chyba offsetu,Vos/R4,"0,2 mV typ; 1,5 mV max","1,0 typ / 7,5 max",A,,P2: kalibrace offsetu,INA139 str.6
+M03,mereni,filtr C10,1/(2pi*(R5+R6)*C10),101k;100nF,15.8,Hz,,PASS,
+G01,gate,pokles C_BS na sepnuti,Qg/C,"132/175 nC; 0,47 uF","0,28 / 0,37",V,,PASS,
+G02,gate,V_BS po nabiti,10-VF,"VF~0,5 V","9,5",V,"UVLO 4,7 V max",PASS,FD6288 tab.3-3
+G03,gate,vybijeni C_BS pri 100 %,(IQBS+VBS/10k)/C,"270uA+950uA;0,4uF",3.05,V/ms,"~1,5 ms do UVLO","PASS pri behu, ne pro trvale 100 % ve stoje",
+G04,gate,doba HS sepnuti pri 100 k eRPM,60/eRPM/3,100000,0.2,ms,"1,5 ms",PASS,
+G05,gate,prechod zapnuti/vypnuti,Qsw/Ig,"24 nC;0,40 A / 0,22 A",60 / 111,ns,,,BSC028 str.3; FD6288 VOH/VOL
+G06,gate,vypnuti celkem (zpozdeni+prechod),"R*C*ln(10/3,1)+Qsw/Ig","14,3 Ohm;13,2 nF",332,ns,DT budice 100 min/200 typ ns,SW dead-time nutny,
+G07,gate,AM32 dead-time AORC_PD_G071,60/64 MHz,DEAD_TIME 60,938,ns,> cca 330-450 ns,PASS s timto targetem,github am32 targets.h
+C01,med,+BATT_IN J2->R4 odpor,"FDM 0,2 mm",35 um;20 C,368,uOhm,,,"H=0,1 mm: 381"
+C01-100,med,+BATT_IN J2->R4 ubytek/ztrata 100 A,I*R;I^2R,,37 mV / 3.7 W,,,,
+C01-120,med,+BATT_IN J2->R4 ubytek/ztrata 120 A,I*R;I^2R,,44 mV / 5.3 W,,,,
+C02,med,+BATT R4->HS ztrata 120 A (stavy U/V/W),FDM,30 A na ESC,"8,1 / 5,1 / 5,4",W,,,
+C03,med,GND LS->J2 ztrata 120 A (stavy U/V/W),FDM,30 A na ESC,"9,0 / 8,4 / 7,9",W,,,
+C04,med,uzke misto R4.1->prokovy,"120 A/(8,0 mm*35 um)",jen B.Cu,429,A/mm2,,P2,"rez x=200,7 mm"
+C05,med,nejvyssi proud prokovu +BATT u R4.4,FDM,120 A,13.4,A,"ohrev valce B->In4 <0,1 K (konce chlazene)",,"x=188,82 y=55,90"
+C06,med,uzke misto Q7: F.Cu,,"2,0 mm*35 um; 35 A",500,A/mm2,,P2,"rez y=48,2"
+C07,med,uzke misto Q19: F.Cu,,"2,2 mm*35 um; 35 A",455,A/mm2,,P2,"rez y=66,1"
+F /ESC1/MOTOR_U,faze,R Q1->pad / Q2->pad; prokovy 24,FDM,35 A,161.0 / 340.4 uOhm; 0.197 / 0.417 W; max prokov 4.25 A,,,PASS,
+F /ESC1/MOTOR_V,faze,R Q3->pad / Q4->pad; prokovy 25,FDM,35 A,160.1 / 311.9 uOhm; 0.196 / 0.382 W; max prokov 4.56 A,,,PASS,
+F /ESC1/MOTOR_W,faze,R Q5->pad / Q6->pad; prokovy 24,FDM,35 A,171.4 / 340.5 uOhm; 0.21 / 0.417 W; max prokov 4.28 A,,,PASS,
+F /ESC2/MOTOR_U,faze,R Q7->pad / Q8->pad; prokovy 24,FDM,35 A,158.9 / 341.4 uOhm; 0.195 / 0.418 W; max prokov 4.02 A,,,PASS,
+F /ESC2/MOTOR_V,faze,R Q9->pad / Q10->pad; prokovy 23,FDM,35 A,160.1 / 352.5 uOhm; 0.196 / 0.432 W; max prokov 4.06 A,,,PASS,
+F /ESC2/MOTOR_W,faze,R Q11->pad / Q12->pad; prokovy 25,FDM,35 A,167.8 / 344.5 uOhm; 0.206 / 0.422 W; max prokov 4.0 A,,,PASS,
+F /ESC3/MOTOR_U,faze,R Q13->pad / Q14->pad; prokovy 24,FDM,35 A,253.1 / 386.6 uOhm; 0.31 / 0.474 W; max prokov 4.45 A,,,PASS,
+F /ESC3/MOTOR_V,faze,R Q15->pad / Q16->pad; prokovy 25,FDM,35 A,191.5 / 328.4 uOhm; 0.235 / 0.402 W; max prokov 4.13 A,,,PASS,
+F /ESC3/MOTOR_W,faze,R Q17->pad / Q18->pad; prokovy 24,FDM,35 A,156.5 / 339.7 uOhm; 0.192 / 0.416 W; max prokov 3.87 A,,,PASS,
+F /ESC4/MOTOR_U,faze,R Q19->pad / Q20->pad; prokovy 24,FDM,35 A,244.4 / 314.9 uOhm; 0.299 / 0.386 W; max prokov 4.61 A,,,PASS,
+F /ESC4/MOTOR_V,faze,R Q21->pad / Q22->pad; prokovy 25,FDM,35 A,197.7 / 330.5 uOhm; 0.242 / 0.405 W; max prokov 3.91 A,,,PASS,
+F /ESC4/MOTOR_W,faze,R Q23->pad / Q24->pad; prokovy 23,FDM,35 A,158.3 / 347.1 uOhm; 0.194 / 0.425 W; max prokov 3.98 A,,,PASS,
+T-25-2.3,FET,vodive ztraty motoru 35 A,2*I^2*Rds,Rds 2.3 mOhm pri 25 C,5.63,W/motor,,,BSC028 obr.9
+T-100-3.05,FET,vodive ztraty motoru 35 A,2*I^2*Rds,Rds 3.05 mOhm pri 100 C,7.47,W/motor,,,BSC028 obr.9
+T-100-3.75,FET,vodive ztraty motoru 35 A,2*I^2*Rds,Rds 3.75 mOhm pri 100 C,9.19,W/motor,,,BSC028 obr.9
+S-15-24,FET,spinaci+dead-time ztraty,f*(V*I*(ton+toff)/2+Qrr*V+2*DT*Vsd*I),15 A;24 kHz,1.08,W/motor,,,
+S-15-48,FET,spinaci+dead-time ztraty,f*(V*I*(ton+toff)/2+Qrr*V+2*DT*Vsd*I),15 A;48 kHz,2.16,W/motor,,,
+S-35-24,FET,spinaci+dead-time ztraty,f*(V*I*(ton+toff)/2+Qrr*V+2*DT*Vsd*I),35 A;24 kHz,2.49,W/motor,,,
+S-35-48,FET,spinaci+dead-time ztraty,f*(V*I*(ton+toff)/2+Qrr*V+2*DT*Vsd*I),35 A;48 kHz,4.99,W/motor,,,
+TH-10,teplo,"trvaly proud na motor (4 motory) pro FET/R4 <=~100 C, okoli 25 C, plny plyn","FDM tepelny, h obou stran",h=10 W/m2K,~8 A (32 A celkem),A,,model +-30 %,
+TH-25,teplo,"trvaly proud na motor (4 motory) pro FET/R4 <=~100 C, okoli 25 C, plny plyn","FDM tepelny, h obou stran",h=25 W/m2K,~13 A (52 A),A,,model +-30 %,
+TH-50,teplo,"trvaly proud na motor (4 motory) pro FET/R4 <=~100 C, okoli 25 C, plny plyn","FDM tepelny, h obou stran",h=50 W/m2K,~18 A (72 A),A,,model +-30 %,
+TP-100,teplo,doba do 130 C u R4 pri 100 A,"prechodny FDM, start 40 C, h=25",,18,s,Tg/letovani,model +-30 %,
+TP-120,teplo,doba do 130 C u R4 pri 120 A,"prechodny FDM, start 40 C, h=25",,8,s,Tg/letovani,model +-30 %,
+TP-140,teplo,doba do 130 C u R4 pri 140 A,"prechodny FDM, start 40 C, h=25",,4,s,Tg/letovani,model +-30 %,
+R-10-24,bus,"C14 Irms / MLCC Irms / Vpp, 1 motor",harmonicka analyza,"10 A;D=0.4;24 kHz;C14 ESR 25 mOhm;baterie 15 mOhm+400 nH;MLCC 4,3 uF/ks (odhad)",4.2 A / 2.8 A / 0.27 V,,typ. low-ESR 1000 uF/35 V ~2-3 A rms,P2,
+R-15-24,bus,"C14 Irms / MLCC Irms / Vpp, 1 motor",harmonicka analyza,"15 A;D=0.5;24 kHz;C14 ESR 25 mOhm;baterie 15 mOhm+400 nH;MLCC 4,3 uF/ks (odhad)",6.4 A / 4.2 A / 0.41 V,,typ. low-ESR 1000 uF/35 V ~2-3 A rms,P2,
+R-35-24,bus,"C14 Irms / MLCC Irms / Vpp, 1 motor",harmonicka analyza,"35 A;D=0.5;24 kHz;C14 ESR 25 mOhm;baterie 15 mOhm+400 nH;MLCC 4,3 uF/ks (odhad)",15.0 A / 9.8 A / 0.95 V,,typ. low-ESR 1000 uF/35 V ~2-3 A rms,P2,
+R-35-48,bus,"C14 Irms / MLCC Irms / Vpp, 1 motor",harmonicka analyza,"35 A;D=0.5;48 kHz;C14 ESR 25 mOhm;baterie 15 mOhm+400 nH;MLCC 4,3 uF/ks (odhad)",13.6 A / 14.0 A / 0.88 V,,typ. low-ESR 1000 uF/35 V ~2-3 A rms,P2,
