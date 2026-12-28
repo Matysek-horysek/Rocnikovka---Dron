@@ -131,11 +131,15 @@
 #define MOTOR3_PIN          PC9             // TIM8_CH4 -> J1.6 -> ESC4 (vzadu vlevo)
 #define MOTOR4_PIN          PC8             // TIM8_CH3 -> J1.5 -> ESC3 (vpredu vlevo)
 
+// DShot pres burst (TIM8_UP, DMA2 Stream1). Bez nej by CH1-CH3 na volbe 0 sdilely
+// DMA2 Stream2 a neinicializoval by se zadny motor. Volby nize jsou proto bez kolize.
+#define DEFAULT_DSHOT_BURST DSHOT_DMAR_ON
+
 #define TIMER_PIN_MAPPING \
-    TIMER_PIN_MAP( 0, MOTOR1_PIN, 2, 0) \
-    TIMER_PIN_MAP( 1, MOTOR2_PIN, 2, 0) \
+    TIMER_PIN_MAP( 0, MOTOR1_PIN, 2, 1) \
+    TIMER_PIN_MAP( 1, MOTOR2_PIN, 2, 1) \
     TIMER_PIN_MAP( 2, MOTOR3_PIN, 2, 0) \
-    TIMER_PIN_MAP( 3, MOTOR4_PIN, 2, 0)
+    TIMER_PIN_MAP( 3, MOTOR4_PIN, 2, 1)
 
 /* ---------------- Mereni baterie ---------------- */
 

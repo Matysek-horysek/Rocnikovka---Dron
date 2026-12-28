@@ -1,0 +1,37 @@
+﻿id,oblast,velicina,vstupy,v4,v5,jednotka,limit,stav
+C01,med,J2->R4 odpor,"FDM 0,2 mm; 35 um; 20 C",368,349,uOhm,,PASS
+C02,med,J2->R4 ubytek / ztrata,120 A,"44,2 / 5,30","41,9 / 5,03",mV / W,,PASS
+C03,med,"hustota u R4.1, B.Cu, okno 1 mm",120 A,"20,6","17,9",A/mm,cil 10,CASTECNE A-01
+C04,med,"hustota u R4.4, B.Cu, okno 1 mm","120 A, stav U","18,4","15,6",A/mm,cil 10,CASTECNE A-01
+C05,med,nejvyssi proud prokovu u R4.1,120 A,"7,7","7,2",A,,PASS
+C06,med,nejvyssi proud prokovu u R4.4,"120 A, vsech 12 HS","13,4","9,8",A,,PASS
+C07,med,R4->Q7 sam,30 A,"44,5","12,2",mV,,OPRAVENO A-02
+C08,med,R4->Q19 sam,30 A,"54,6","22,5",mV,,OPRAVENO A-02
+C09,med,"+BATT ztrata, stavy U/V/W",4x30 A,"8,13 / 5,09 / 5,44","6,03 / 4,79 / 5,12",W,,PASS
+C10,med,"GND ztrata, stavy U/V/W",4x30 A,"8,99 / 8,40 / 7,94","9,06 / 8,44 / 7,99",W,,PASS
+C11,med,Q19 proudy 4 prokovu v padu,35 A,-,"10,0 / 8,9 / 8,6 / 7,4",A,,P3 A-16
+C12,med,Q7 proudy 6 prokovu v padu,35 A,-,"6,0 az 4,4",A,,PASS
+C13,med,Q6 source->J2,"35 A, sit 0,1 mm",stejna med,"64,2",mV,"Q4 47,4; Q2 46,2",P2 A-14
+C14,med,Q6 mustek: sirka / proud / hustota,"rez y=45,55-45,75 mm, B.Cu",stejna med,"0,5 / 35 / 2000",mm / A / A/mm2,,P2 A-14
+C15,med,Q6 ohrev mustku I^2*rho*L^2/(8*k*A^2),"L 0,35-0,6 mm; 35 A / 100 A",-,"2,7-8,0 / 22-66",K,,proto ne P1
+C16,med,"MOTOR_U ESC4, Q20->MU4",35 A,"314,9","320,2",uOhm,,PASS
+C17,med,"MOTOR_U ESC2, Q8->MU2",35 A,"341,4","341,4",uOhm,,PASS
+T01,teplo,"h=10, 8 A/motor: FET / R4",okoli 25 C,84 / 87,83 / 85,C,,model +-30 %
+T02,teplo,"h=25, 13 A/motor: FET / R4",okoli 25 C,87 / 95,86 / 92,C,,model +-30 %
+T03,teplo,"h=50, 18 A/motor: FET / R4",okoli 25 C,90 / 103,88 / 99,C,,model +-30 %
+T04,teplo,"h=25, 12 A/motor + spinaci ztraty 24 / 48 kHz: FET",okoli 25 C,110 / 143,92 / 111,C,,24 kHz
+T05,teplo,doba do 130 C u R4 pri 100 / 120 / 140 A,"start 40 C, h=25, Rds stareho typu",18 / 8 / 4,21 / 10 / 5,s,,model +-30 %
+T06,teplo,"pad U3.2 pri 13 A/motor, h=25","0,3 W do U3.2",116,111,C,,CASTECNE A-05
+U01,U3,"Tj = 60 + 6,7 V*42 mA*235 C/W",odber je odhad,126,126,C,125,NA HRANE A-05
+U02,U2,"Vout = 0,8*(1+115/10)",,"10,0","10,0",V,,PASS
+U03,U2,UVLO start / stop,"332k / 68,1k","7,0 / 6,0","7,0 / 6,0",V,,PASS
+U04,U2,prechod / fazova rezerva,Cout 60 uF; 40 uF,"15,9/67; 23,9/61","15,9/67; 23,9/61",kHz / deg,25 kHz,PASS
+U05,U2,nejnizsi vstup pro 10 V,"10/0,91 (TPS54331 8.2.2.10)",-,asi 11,V,,PASS
+G01,gate,proud hradel 24 / 48 kHz,8*Qg*f; Qg 37 nC typ,"- / 50,7 (Qg 132 nC)","7,1 / 14,2",mA,,PASS
+G02,gate,pokles C_BS,Qg/470 nF; 37 / 49 nC,"0,28 / 0,37","0,08 / 0,10",V,,PASS
+G03,gate,vypnuti FETu typ / max,"Roff 14,3 / 16,4 Ohm; Qsw 12 / 17 nC",332 / 440,84 / 154,ns,"budic 100 min, 200 typ; AM32 938",OPRAVENO A-06
+G04,gate,"spinaci + dead-time ztraty 15 A, 24 / 48 kHz","16,8 V; DT 0,94 us","1,08 / 2,16","0,78 / 1,56",W/motor,,PASS
+G05,gate,napeti fazi bez MCU,"IQBS 180 / 270 uA * 17,6 kOhm",-,"3,2 / 4,8",V,,ocekavane
+R01,C14,zvlneni 1 motor: 8 / 15 / 35 A,24 kHz; ESR 18-40 mOhm; bat. 15 mOhm + 400 nH,"- / 6,4 / 15,0","3,1-3,5 / 6,0-6,7 / 13,9-15,7",A rms,typ. 2-3,P2 A-04
+M01,mereni,offset INA139 / R4,"0,2 / 1,5 mV","1,0 / 7,5","1,0 / 7,5",A,,P2 A-08
+V01,prokovy,objem 6 der vs pajka na drainu,"0,3 mm x 1,6 mm; pasta 10,5 mm2 x 0,12 mm x 50 %",-,"0,68 / 0,63",mm3,,P2 A-15
