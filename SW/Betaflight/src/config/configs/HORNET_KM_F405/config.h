@@ -47,9 +47,9 @@
 #define GYRO_1_SPI_INSTANCE SPI1
 #define GYRO_1_CS_PIN       PA4
 #define GYRO_1_EXTI_PIN     PC1
-// U5 je na horni strane, rotace 0 deg, pin 1 vlevo nahore, FWD = nahoru.
-// Osy cipu: +X doprava, +Y dopredu -> CW90. OVERIT v konfiguratoru (3D model)!
-#define GYRO_1_ALIGN        CW90_DEG
+// U5 je na horni strane, rotace 0 deg, pin 1 vlevo nahore, FWD = doleva (uzsi stranou vpred podle ESC).
+// Osy cipu: +X dozadu, +Y doprava -> CW180. OVERIT v konfiguratoru (3D model)!
+#define GYRO_1_ALIGN        CW180_DEG
 
 // Barometr BMP280 na I2C1 (SDO = GND -> 0x76)
 #define USE_BARO
@@ -122,13 +122,14 @@
 #define ESC_SENSOR_UART     SERIAL_PORT_USART3
 
 /* ---------------- Motory (DShot) ---------------- */
-// DSH1..DSH4 -> konektor J1 -> ESC1..ESC4.
-// Betaflight Quad X: 1 = vzadu vpravo, 2 = vpredu vpravo, 3 = vzadu vlevo, 4 = vpredu vlevo.
-// Zapojit motory na ramu podle toho, pripadne preradit prikazem "resource".
-#define MOTOR1_PIN          PC6             // TIM8_CH1
-#define MOTOR2_PIN          PC7             // TIM8_CH2
-#define MOTOR3_PIN          PC8             // TIM8_CH3
-#define MOTOR4_PIN          PC9             // TIM8_CH4
+// DSH1..DSH4 -> konektor J1 (1:1; na ESC jsou DSH1/DSH2 prohozene: J1.3=ESC2, J1.4=ESC1).
+// FWD = doleva (uzsi stranou vpred podle sipky na ESC, F.Cu nahoru):
+// Betaflight Quad X: 1 = vzadu vpravo (ESC2), 2 = vpredu vpravo (ESC1),
+//                    3 = vzadu vlevo (ESC4), 4 = vpredu vlevo (ESC3).
+#define MOTOR1_PIN          PC6             // TIM8_CH1 -> J1.3 -> ESC2 (vzadu vpravo)
+#define MOTOR2_PIN          PC7             // TIM8_CH2 -> J1.4 -> ESC1 (vpredu vpravo)
+#define MOTOR3_PIN          PC9             // TIM8_CH4 -> J1.6 -> ESC4 (vzadu vlevo)
+#define MOTOR4_PIN          PC8             // TIM8_CH3 -> J1.5 -> ESC3 (vpredu vlevo)
 
 #define TIMER_PIN_MAPPING \
     TIMER_PIN_MAP( 0, MOTOR1_PIN, 2, 0) \
@@ -139,12 +140,12 @@
 /* ---------------- Mereni baterie ---------------- */
 
 #define ADC_VBAT_PIN        PC0             // delic R6 56k / R7 10k -> x6,6
-#define ADC_CURR_PIN        PA0             // INA139 na ESC desce, 25 mV/A
+#define ADC_CURR_PIN        PA0             // INA139 na ESC desce, 20 mV/A (R4 0,20 mOhm + R5 100k)
 #define ADC1_DMA_OPT        0
 #define DEFAULT_VOLTAGE_METER_SOURCE VOLTAGE_METER_ADC
 #define DEFAULT_CURRENT_METER_SOURCE CURRENT_METER_ADC
 #define DEFAULT_VOLTAGE_METER_SCALE  66
-#define DEFAULT_CURRENT_METER_SCALE  250    // potvrdit po objednani bocniku (ESC)
+#define DEFAULT_CURRENT_METER_SCALE  200    // R4 Bourns CSS2H-3920R-L200FE (0,20 mOhm) + INA139 + 100k = 20 mV/A
 
 /* ---------------- LED a bzucak ---------------- */
 // Vsechno aktivni v 1 -> v Betaflightu "INVERTED" (vychozi je aktivni v 0)

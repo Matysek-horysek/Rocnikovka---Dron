@@ -6186,28 +6186,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "26d918c0-6b11-4d28-842d-9b5bfe0620de")
 		(property "Reference" "C14"
-			(at 224.79 146.4309 0)
+			(at 218.186 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "1000uF"
-			(at 224.79 148.9709 0)
+		(property "Value" "1000uF 35V Low-ESR"
+			(at 218.186 149.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"

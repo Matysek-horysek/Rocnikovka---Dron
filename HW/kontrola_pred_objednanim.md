@@ -49,7 +49,7 @@ Teplotu jsem jen odhadl výpočtem. Na skutečném hardwaru zatím nic neběžel
 - **Blokovací kondenzátory VCC budičů** (`C26, C44, C62, C80`) 10 µF místo 4,7 µF.
 - **Potisk:** `+`/`-` u `J2`, označení `M1–M4` u plošek motorů, reference `U8/V1/W1` (ESC2) přejmenovat (koliduje s `U` = čip).
 
-Ověřeno a v pořádku: piny STM32G071KBU6N (varianta N) odpovídají skupině `G0_G` v AM32 (fáze, komparátory, vstup DShot PA6, telemetrie PB6, napětí PA5). Logika FD6288 je neinvertovaná. Bočník `R3` má měřicí piny zapojené správně (VIN+ na straně baterie). Převod proudu je 0,25 mΩ × 1 mA/V × 100 kΩ = **25 mV/A** (`ibata_scale = 250`), takže #7 je vyřešené. Dělič baterie je 33k/3,3k. Kompenzace zdroje 10 V je stabilní (přechod asi 19 kHz, fázová rezerva asi 65°). DRC hlásí 0 chyb.
+Ověřeno a v pořádku: piny STM32G071KBU6N (varianta N) odpovídají skupině `G0_G` v AM32 (fáze, komparátory, vstup DShot PA6, telemetrie PB6, napětí PA5). Logika FD6288 je neinvertovaná. Bočník `R4` (Bourns `CSS2H-3920R-L200FE`, 0,20 mΩ) má měřicí piny zapojené správně (VIN+ na straně baterie). Převod proudu je 0,20 mΩ × 1 mA/V × 100 kΩ = **20 mV/A** (`ibata_scale = 200`), takže #7 je vyřešené. Dělič baterie je 33k/3,3k. Kompenzace zdroje 10 V je stabilní (přechod asi 19 kHz, fázová rezerva asi 65°). DRC hlásí 0 chyb.
 
 ## 3. `Dron` (FC): v pořádku
 
@@ -79,11 +79,11 @@ Ověřeno a v pořádku: piny STM32G071KBU6N (varianta N) odpovídají skupině 
 
 ## 6. Mezi deskami
 
-- **FC `J1` ↔ ESC `J1`:** pinout sedí. Kabel musí být **1:1**. Na ESC jsou `DSH1/DSH2` prohozené (pin 3 = ESC2, pin 4 = ESC1). **Betaflight je na to už upravený** (motor 2 = PC6, motor 4 = PC7), na GitHub ho nahraju zvlášť.
+- **FC `J1` ↔ ESC `J1`:** pinout sedí. Kabel musí být **1:1** (propípat pin 1 na pin 1 až 8 na 8). Na ESC jsou `DSH1/DSH2` prohozené (pin 3 = ESC2, pin 4 = ESC1). **Betaflight `config.h` je nastavený pro FWD doleva (užší stranou vpřed podle ESC):** `M1 = PC6 (ESC2)`, `M2 = PC7 (ESC1)`, `M3 = PC9 (ESC4)`, `M4 = PC8 (ESC3)` a `GYRO_1_ALIGN CW180_DEG`.
 - **FC `J2` ↔ GPS `J1`:** sedí 1:1.
 - Montážní otvory 56 × 42 mm jsou na FC i ESC stejné.
-- **Šipky FWD na FC a ESC se liší o 90°** (FC ukazuje „nahoru“, ESC „doleva“ v KiCadu). Domluvit, který směr je předek, a jednu šipku opravit.
-- ESC procesory jdou programovat přes SWD body: ESC1 `TP7/TP8` a ESC2 `TP14/TP15` nahoře, ESC3 `TP21/TP22` a ESC4 `TP28/TP29` dole. Napájení z baterie přes smoke stopper, nebo 10–12 V do `AUX_+10V` (`TP9`).
+- **Směr letu FWD:** rozhodnuto letět **užší stranou vpřed (doleva podle šipky na ESC)** — šipku na FC otočit při úpravě FC.
+- ESC procesory jdou programovat přes SWD body: ESC1 `TP10/TP11` (NRST `TP8`) a ESC2 `TP14/TP15` (NRST `TP12`) nahoře, ESC3 `TP18/TP19` (NRST `TP16`) a ESC4 `TP22/TP23` (NRST `TP20`) dole. Napájení přes `J2` s proudovým limitem (0,2–0,5 A) a osazeným `C14`, případně 10 V do `AUX_+10V` na **`TP6`** (shora) / **`TP3`** (zdola) — **NIKDY ne na `TP9` (to je `/DSH1`)**!
 
 ## Co je potřeba doplnit
 

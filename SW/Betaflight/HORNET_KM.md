@@ -32,7 +32,7 @@ Výsledek: `obj/betaflight_2027.6.0_STM32F405_HORNET_KM_F405.hex`
 
 | Část | Nastavení |
 |---|---|
-| IMU ICM-42688-P | SPI1 (PA4 CS, PA5–7), INT PC1, `GYRO_1_ALIGN CW90_DEG` |
+| IMU ICM-42688-P | SPI1 (PA4 CS, PA5–7), INT PC1, `GYRO_1_ALIGN CW180_DEG` (FWD doleva) |
 | Barometr BMP280 | I2C1 (PB6/PB7), adresa 0x76 |
 | Kompas QMC5883L (+ záloha HMC5883L) | I2C1, na GPS desce |
 | Flash W25Q128JV (blackbox) | SPI3 (PC10–12), CS PA15, ovladač `m25p16` |
@@ -41,18 +41,18 @@ Výsledek: `obj/betaflight_2027.6.0_STM32F405_HORNET_KM_F405.hex`
 | Záložní UART | USART2 (PA2/PA3) – pájecí body TX2/RX2 |
 | Telemetrie ESC (AM32) | USART3 RX (PB11) |
 | Motory DShot | PC6–PC9 (TIM8 CH1–4) |
-| Napětí / proud | PC0 (`vbat_scale 66`), PA0 (`ibata_scale 250`) |
+| Napětí / proud | PC0 (`vbat_scale 66`), PA0 (`ibata_scale 200`) |
 | LED / bzučák | PB5, PB8 / PC13 (vše aktivní v 1) |
 
 ## Co je potřeba ověřit na hotovém dronu
 
 1. **Natočení IMU** (`align_gyro`): v konfigurátoru na záložce *Setup* naklonit dron
-   a zkontrolovat 3D model. `CW90_DEG` je odvozené z desky a datasheetu, není vyzkoušené.
-2. **Pořadí motorů:** Betaflight Quad X = 1 vzadu vpravo, 2 vpředu vpravo, 3 vzadu vlevo,
-   4 vpředu vlevo. Ověřit na záložce *Motors* (bez vrtulí!), případně přeřadit `resource`.
+   a zkontrolovat 3D model. `CW180_DEG` je odvozené pro směr letu FWD doleva (podle ESC), ověřit na HW.
+2. **Pořadí motorů:** Betaflight Quad X = 1 vzadu vpravo (`PC6` / ESC2), 2 vpředu vpravo (`PC7` / ESC1), 3 vzadu vlevo (`PC9` / ESC4),
+   4 vpředu vlevo (`PC8` / ESC3). Ověřit na záložce *Motors* (bez vrtulí!), případně přeřadit `resource`.
    Směr otáčení se nastaví v AM32.
-3. **Napětí a proud:** porovnat s multimetrem, doladit `vbat_scale` a `ibata_scale`
-   (250 platí pro bočník 0,25 mΩ + R4 100k na ESC).
+3. **Napětí a proud:** porovnat s multimetrem, doladit `vbat_scale`, `ibata_scale` a `ibata_offset`
+   (200 platí pro bočník `R4` 0,20 mΩ + `R5` 100k na ESC = 20 mV/A).
 4. **DMA:** v CLI `dma show` a `timer show` – zkontrolovat, že DShot, SPI a ADC nekolidují.
 5. **Rádio:** protokol zatím není rozhodnutý (GitHub issue #5). Teď je zapnutý ExpressLRS 2,4 GHz.
 6. **Kompas:** kalibrace a natočení (`align_mag`) podle toho, jak bude GPS deska na stožáru.

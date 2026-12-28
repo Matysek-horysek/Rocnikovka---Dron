@@ -6,32 +6,26 @@ Sloučený výstup dvou nezávislých HW auditů (Helium + Claude Opus) — obsa
 
 ## 1. `Dron_ESC` (6-vrstvá 4-in-1 ESC)
 
-### Schéma (stav: téměř hotovo)
+### Schéma (stav: HOTOVO ✅)
 - [x] **Doplnit `12×` bootstrap diodu (`D_BS`) k budičům `FD6288Q` (`U5`, `U7`, `U10`, `U12`):** `D7–D18` (`BAT46W`, `SOD-323`) zapojeny v `ESC.kicad_sch` (`A → +10V_DRV`, `K → VB1/VB2/VB3`).
-- [x] **Doplnit `24×` `G–S` pull-down rezistor (`10k`, `0603`) k MOSFETům:** `R83–R106` zapojeny v `ESC.kicad_sch` (`HS` mezi `G` a `MOTOR_U/V/W`, `LS` mezi `G` a `GND`).
-- [x] **Pull-up na sdílené telemetrii `/ESC_TLM_ALL`:** zapojeno v `ESC.kicad_sch` jako `4× 18k` (`R107–R110`, paralelně `4,5 kΩ`, `0603`) — *případně lze zítra zjednodušit na `1× 4.7k` v `Dron_ESC.kicad_sch`*.
-- [x] **Zvětšit bootstrap kondenzátory `C_BS` (`12×`):** přepsáno z `220nF` na **`470nF`** (`0603`, `25–50 V X7R` do BOMu).
-- [x] **Zvětšit blokovací kondenzátory `VCC` u driverů (`C26, C44, C62, C80`):** přepsáno z `4.7uF` na **`10uF`** (`0805`, `25 V` do BOMu).
+- [x] **Doplnit `24×` `G–S` pull-down rezistor (`10k`, `0603`) k MOSFETům:** zapojeny v `ESC.kicad_sch` (`HS` mezi `G` a `MOTOR_U/V/W`, `LS` mezi `G` a `GND`).
+- [x] **Pull-up na sdílené telemetrii `/ESC_TLM_ALL`:** zjednodušeno na `1× 4.7k` (`R1`, `0603`) v `Dron_ESC.kicad_sch`.
+- [x] **Zvětšit bootstrap kondenzátory `C_BS` (`12×`):** přepsáno z `220nF` na **`470nF`** (`0603`, `50 V X7R`).
+- [x] **Zvětšit blokovací kondenzátory `VCC` u driverů (`C26, C44, C62, C80`):** přepsáno z `4.7uF` na **`10uF`** (`0805`, `25 V`).
 - [x] **Opravit hromadně přepsané footprinty ve schématech:** 100 % srovnáno s `Dron_ESC.kicad_pcb`, `ERC = 0`.
-- [ ] **Označit `D3` (`SMF5V0A` na `/CURR_SENSE` v `ESC_Power.kicad_sch`) jako DNP** (neosazovat, aby svod nekazil `100 kΩ` výstup `INA139`; FC má vlastní `1 kΩ + BAT54S`).
-- [ ] *(Volitelně)* Sjednotit matoucí reference motorových padů `ESC2` (`U8/V1/W1` → `MU2/MV2/MW2`).
+- [x] **Označit `D3` (`SMF5V0A` na `/CURR_SENSE` v `ESC_Power.kicad_sch`) jako DNP** + potlačena pasta u všech 17 DNP SMD dílů.
+- [x] Sjednotit matoucí reference motorových padů `ESC2` (`U8/V1/W1` → `MU2/MV2/MW2`).
+- [x] Doplnit `C14` hodnotu **`1000uF 35V Low-ESR`** a sjednotit MOSFETy `Q1–Q24` na **`BSC028N06NS`** (`C148250`, nižší `Qg = 49 nC`).
 
-### PCB (zítra ráno po `F8` Update PCB from Schematic)
-- [ ] **Umístit a doroutovat nové součástky z `F8`:**
-  - `12×` bootstrap dioda (`D7–D18`, `SOD-323`) — co nejblíž `FD6288Q` / `C_BS` (`VB1/2/3` ↔ `+10V_DRV`).
-  - `24×` `G–S` pull-down (`R83–R106`, `10k 0603`) — u gate rezistorů / MOSFETů (`Q1–Q24`).
-  - TLM pull-up (`R107–R110` `18k`, nebo `1× 4.7k`) — u `/ESC_TLM_ALL` + `+3V3_ESC`.
-- [ ] **Posílit proudovou cestu a zemění (pro zátěžový test `30–35 A` / větev):**
-  - Přidat **silové `GND` prokovy hned za vstupem** (`J2` / `C14` / `R3`).
-  - Přidat **fázové prokovy (`≥ 25–30` na fázi)** mezi `B.Cu` (LS MOSFET Drain) a `F.Cu` (motorové pady) a k Drain/Source padům MOSFETů.
-  - Doplnit **`+BATT` a `GND` měděné zóny** do volných ploch na **`In2.Cu`** a **`In3.Cu`**.
-  - Aktualizovat `.kicad_dru` pro **6 vrstev** (u JLCPCB objednat vnitřní vrstvy minimálně **`1 oz`**).
-  - Ověřit výkonovou zatížitelnost a MPN bočníku `R3` (`0,25 mΩ` BVR4026) + tepelný odvod jeho plošek.
-- [ ] **Silkscreen & finální kontrola:**
-  - Doplnit výrazné **`+` / `-`** z obou stran u `J2` (`XT60`) a označení **`M1–M4`** (`U/V/W`) u motorových padů.
-  - Finální optimalizace popisků + `ERC / DRC / Parity = 0`.
-  - Vygenerovat `production/` (6-vrstvé JLCPCB Gerbery, Excellon vrtačky, `Dron_ESC_JLCPCB.zip`, `Dron_ESC_BOM.csv`/`.xlsx`, 3D `.glb`/`.stl` a rendery).
-- [ ] **Simulace / přetížení na `30–35 A`:** otestovat proudovou hustotu po doplnění prokovů a zón.
+### PCB (stav: HOTOVO ✅, `ERC = 0 / DRC = 0 / Unconnected = 0`)
+- [x] **Umístit a doroutovat nové součástky z `F8`:** `12×` bootstrap diody (`D7–D18`), `24×` `G–S` pull-downy (`10k`), `R1` (`4.7k`) TLM pull-up.
+- [x] **Posílit proudovou cestu a zemění (915 prokovů celkem):**
+  - `60×` GND prokovů za vstupem (`J2`/`C14`/`D6`) + `1.5 mm` lokální thermal spokes + `Solid` na `In1–In4`.
+  - `21×` POFV prokovů (`0.60/0.30 mm`) na každém ze 12 motorových padů (`MU1–MW4`), `6×` drain prokovů na `Q3/Q7/Q9/Q15/Q21` + `4×` na `Q19`.
+  - `+BATT` zóna na `In3.Cu` (`733,7 mm²`), bočník `R4` Bourns **`CSS2H-3920R-L200FE`** (`0,20 mΩ`, `12 W`, `C4126121`) + `14`/`17` prokovů kolem `R4.1`/`R4.4`, `4×` GND prokov u `U3.2`.
+  - `.kicad_dru` aktualizováno pro **6 vrstev / 1 oz** (u JLCPCB objednat vnitřní vrstvy **`1 oz`** + **Epoxy Filled & Capped** + zelenou masku).
+- [x] **Silkscreen & finální kontrola:** `+`/`-` z obou stran u `J2`, `M1–M4` (`U/V/W`), `1` u `J1`, `v2.0`, `6×` asymetrické fiducialy `FID1–FID6`.
+- [x] **Export `production/` & BOM (audit v4):** 6-vrstvé JLCPCB Gerbery, split `PTH/NPTH`, `Dron_ESC_JLCPCB.zip`, `Dron_ESC_CPL.csv` (`230` dílů), opravený `Dron_ESC_BOM.csv` (`38/39` skladem; zbývá zajistit **`STM32G071KBU6N` `C529351`** + v JLCPCB náhledu zkontrolovat rotace podle `HW/audit_v4/C_rotace_checklist.csv`).
 
 ---
 
@@ -68,9 +62,9 @@ Sloučený výstup dvou nezávislých HW auditů (Helium + Claude Opus) — obsa
 - [ ] **AM32 firmware (`Dron_ESC`):**
   - Pinout `STM32G071KBU6N` odpovídá **`HARDWARE_GROUP_G0_G`** (nikoliv `G0_L` — stejně jako `IFLIGHT_BLITZ_N_G071`).
   - Nastavit `TARGET_VOLTAGE_DIVIDER 110`, vypnout `USE_LED_STRIP`, vypnout proudové ADC na ESC (`PA4` volný), vypnout „30ms Telemetry“ (polling z FC), konzervativní dead-time pro `BSC028N06LS3` (`Q_g = 132 nC`) a ověřit osciloskopem před zátěží.
-- [ ] **Betaflight firmware (`Dron`):**
-  - `/DSH1` ↔ `/DSH2` na konektoru `J1` jsou prohozené → nastavit `resource MOTOR 1 C07`, `resource MOTOR 2 C06` (nebo přehodit na `ESC J1`).
-  - Nastavit `ibata_scale = 250` (kalibrovat `ibata_offset`), `vbat_scale = 66` (4S dělič `56k/10k`), `BEEPER_INVERTED`, a `mag_align` pro `QMC5883L` na `B.Cu`.
+- [x] **Betaflight firmware (`Dron`):**
+  - Nastaveno v `SW/Betaflight/src/config/configs/HORNET_KM_F405/config.h` pro směr letu **FWD doleva (podle ESC)**: `M1 = PC6 (ESC2)`, `M2 = PC7 (ESC1)`, `M3 = PC9 (ESC4)`, `M4 = PC8 (ESC3)` a `GYRO_1_ALIGN CW180_DEG`.
+  - Nastaveno `ibata_scale = 200` (bočník `R4` `0,20 mΩ` + `R5` `100k` = `20 mV/A`; po oživení zkalibrovat `ibata_offset`), `vbat_scale = 66` (4S dělič `56k/10k`), `BEEPER_INVERTED`.
 - [ ] **První zapnutí:**
   - Kabely `FC J1 ↔ ESC J1` a `FC J2 ↔ GPS J1` **musí být přímé 1:1 (`Pin 1 → Pin 1`)** — před zapnutím propípat multimetrem a zapínat přes **smoke stopper**.
   - U `Dron_Controler` (`J3` JST-SH) před připojením LiPo ověřit polaritu baterie multimetrem.

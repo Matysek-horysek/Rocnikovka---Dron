@@ -6370,7 +6370,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC028N06LS3"
+		(property "Value" "BSC028N06NS"
 			(at 166.37 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6569,7 +6569,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC028N06LS3"
+		(property "Value" "BSC028N06NS"
 			(at 115.57 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8146,7 +8146,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC028N06LS3"
+		(property "Value" "BSC028N06NS"
 			(at 64.77 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,7 +8252,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC028N06LS3"
+		(property "Value" "BSC028N06NS"
 			(at 64.77 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11381,7 +11381,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC028N06LS3"
+		(property "Value" "BSC028N06NS"
 			(at 115.57 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11763,7 +11763,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC028N06LS3"
+		(property "Value" "BSC028N06NS"
 			(at 166.37 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)

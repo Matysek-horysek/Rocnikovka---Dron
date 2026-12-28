@@ -30,7 +30,7 @@ Přehled toho, co je potřeba vědět k softwaru. HW problémy a rozdíly mezi d
 | DShot (TIM8, PC6–PC9) | `TIMER_PIN_MAPPING`, DShot 300/600, obousměrný DShot | ✅ Pozor na DMA, viz HW dokument |
 | ESC telemetrie (USART3 RX, PB11) | `USE_ESC_SENSOR` | ✅ KISS telemetrie z AM32 |
 | Napětí baterie (PC0) | `ADC_VBAT_PIN PC0`, `vbat_scale = 66` | ✅ Dělič 56k/10k |
-| Proud (PA0) | `ADC_CURR_PIN PA0`, `ibata_scale = 250` | ✅ INA139 + bočník 0,25 mΩ + R4 100k = 25 mV/A, offset doladit |
+| Proud (PA0) | `ADC_CURR_PIN PA0`, `ibata_scale = 200` | ✅ INA139 + bočník R4 0,20 mΩ + R5 100k = 20 mV/A, offset doladit |
 | Bzučák (PC13) | `BEEPER_PIN PC13` + `BEEPER_INVERTED` (v Betaflightu to znamená spínání log. 1) | ✅ Aktivní bzučák |
 | LED (PB5, PB8) | `LED0_PIN PB5`, `LED1_PIN PB8` | ✅ |
 | USB (PA11/PA12) | VCP | ✅ Konfigurátor, MSC pro stažení blackboxu |

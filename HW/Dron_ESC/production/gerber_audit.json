@@ -11,11 +11,11 @@
     "source": "gbrjob"
   },
   "statistics": {
-    "gerber_files": 14,
-    "drill_files": 1,
-    "total_holes": 900,
-    "total_flashes": 8943,
-    "total_draws": 115248
+    "gerber_files": 13,
+    "drill_files": 2,
+    "total_holes": 923,
+    "total_flashes": 9047,
+    "total_draws": 113235
   },
   "completeness": {
     "found_layers": [
@@ -65,15 +65,15 @@
       },
       "B.Mask": {
         "width": 96.575,
-        "height": 44.5
+        "height": 44.639
       },
       "B.Paste": {
         "width": 75.05,
-        "height": 40.505
+        "height": 40.644
       },
       "B.SilkS": {
-        "width": 97.465,
-        "height": 45.1
+        "width": 98.151,
+        "height": 47.317
       },
       "Edge.Cuts": {
         "width": 103.0,
@@ -92,7 +92,7 @@
         "height": 44.362
       },
       "F.SilkS": {
-        "width": 97.025,
+        "width": 97.177,
         "height": 48.1
       },
       "In1.Cu": {
@@ -111,19 +111,23 @@
         "width": 101.999,
         "height": 48.997
       },
-      "drill_mixed": {
-        "width": 97.2,
+      "drill_NPTH": {
+        "width": 56.0,
+        "height": 42.0
+      },
+      "drill_PTH": {
+        "width": 97.25,
         "height": 47.9
       }
     }
   },
   "drill_classification": {
     "vias": {
-      "count": 892,
+      "count": 915,
       "tools": [
         {
           "diameter_mm": 0.3,
-          "count": 832
+          "count": 855
         },
         {
           "diameter_mm": 0.4,
@@ -158,7 +162,7 @@
   },
   "pad_summary": {
     "smd_apertures": 841,
-    "via_apertures": 5352,
+    "via_apertures": 5490,
     "heatsink_apertures": 4,
     "tht_holes": 4,
     "smd_source": "x2_aperture_function",
@@ -898,12 +902,12 @@
       "layer_type": "B.Cu",
       "units": "mm",
       "aperture_count": 54,
-      "flash_count": 1331,
-      "draw_count": 24333,
-      "region_count": 79,
+      "flash_count": 1354,
+      "draw_count": 24203,
+      "region_count": 80,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L6,Bot",
@@ -921,7 +925,7 @@
           "ComponentPad": 4,
           "SMDPad": 433,
           "HeatsinkPad": 2,
-          "ViaPad": 892,
+          "ViaPad": 915,
           "Conductor": 0
         },
         "conductor_widths_mm": [
@@ -951,7 +955,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Soldermask,Bot",
@@ -968,13 +972,13 @@
       "filename": "Dron_ESC-B_Paste.gbp",
       "layer_type": "B.Paste",
       "units": "mm",
-      "aperture_count": 41,
-      "flash_count": 520,
+      "aperture_count": 40,
+      "flash_count": 502,
       "draw_count": 32,
       "region_count": 8,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Paste,Bot",
@@ -983,7 +987,7 @@
       "aperture_analysis": {
         "min_feature_mm": 0.125
       },
-      "x2_component_count": 132,
+      "x2_component_count": 123,
       "x2_net_count": 0,
       "x2_pin_count": 0
     },
@@ -991,13 +995,13 @@
       "filename": "Dron_ESC-B_Silkscreen.gbo",
       "layer_type": "B.SilkS",
       "units": "mm",
-      "aperture_count": 51,
+      "aperture_count": 52,
       "flash_count": 443,
-      "draw_count": 4047,
+      "draw_count": 4157,
       "region_count": 16,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Legend,Bot",
@@ -1011,26 +1015,6 @@
       "x2_pin_count": 0
     },
     {
-      "filename": "Dron_ESC-drl_map.gbr",
-      "layer_type": "unknown",
-      "units": "mm",
-      "aperture_count": 6,
-      "flash_count": 0,
-      "draw_count": 3344,
-      "region_count": 0,
-      "x2_attributes": {
-        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:07+01:00",
-        "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
-        "SameCoordinates": "Original",
-        "FileFunction": "Drillmap",
-        "FilePolarity": "Positive"
-      },
-      "aperture_analysis": {
-        "min_feature_mm": 0.05
-      }
-    },
-    {
       "filename": "Dron_ESC-Edge_Cuts.gm1",
       "layer_type": "Edge.Cuts",
       "units": "mm",
@@ -1040,7 +1024,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:29+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Profile,NP"
@@ -1060,12 +1044,12 @@
       "layer_type": "F.Cu",
       "units": "mm",
       "aperture_count": 48,
-      "flash_count": 1306,
-      "draw_count": 21013,
-      "region_count": 80,
+      "flash_count": 1329,
+      "draw_count": 20891,
+      "region_count": 79,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L1,Top",
@@ -1083,7 +1067,7 @@
           "SMDPad": 408,
           "ComponentPad": 4,
           "HeatsinkPad": 2,
-          "ViaPad": 892,
+          "ViaPad": 915,
           "Conductor": 0
         },
         "conductor_widths_mm": [
@@ -1099,7 +1083,7 @@
         "min_feature_mm": 0.125
       },
       "x2_component_count": 145,
-      "x2_net_count": 128,
+      "x2_net_count": 129,
       "x2_pin_count": 413
     },
     {
@@ -1112,7 +1096,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Soldermask,Top",
@@ -1130,12 +1114,12 @@
       "layer_type": "F.Paste",
       "units": "mm",
       "aperture_count": 34,
-      "flash_count": 480,
+      "flash_count": 464,
       "draw_count": 32,
       "region_count": 8,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Paste,Top",
@@ -1144,7 +1128,7 @@
       "aperture_analysis": {
         "min_feature_mm": 0.125
       },
-      "x2_component_count": 115,
+      "x2_component_count": 107,
       "x2_net_count": 0,
       "x2_pin_count": 0
     },
@@ -1152,13 +1136,13 @@
       "filename": "Dron_ESC-F_Silkscreen.gto",
       "layer_type": "F.SilkS",
       "units": "mm",
-      "aperture_count": 46,
+      "aperture_count": 47,
       "flash_count": 418,
-      "draw_count": 7081,
+      "draw_count": 7095,
       "region_count": 867,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Legend,Top",
@@ -1176,12 +1160,12 @@
       "layer_type": "In1.Cu",
       "units": "mm",
       "aperture_count": 6,
-      "flash_count": 896,
-      "draw_count": 11487,
+      "flash_count": 919,
+      "draw_count": 11815,
       "region_count": 1,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L2,Inr",
@@ -1194,12 +1178,12 @@
         },
         "by_function_flashes": {
           "ComponentPad": 4,
-          "ViaPad": 892
+          "ViaPad": 915
         },
         "min_feature_mm": 0.5
       },
       "x2_component_count": 2,
-      "x2_net_count": 52,
+      "x2_net_count": 53,
       "x2_pin_count": 0
     },
     {
@@ -1207,12 +1191,12 @@
       "layer_type": "In2.Cu",
       "units": "mm",
       "aperture_count": 8,
-      "flash_count": 896,
-      "draw_count": 13670,
+      "flash_count": 919,
+      "draw_count": 14205,
       "region_count": 18,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L3,Inr",
@@ -1226,7 +1210,7 @@
         },
         "by_function_flashes": {
           "ComponentPad": 4,
-          "ViaPad": 892,
+          "ViaPad": 915,
           "Conductor": 0
         },
         "conductor_widths_mm": [
@@ -1236,7 +1220,7 @@
         "min_feature_mm": 0.2
       },
       "x2_component_count": 2,
-      "x2_net_count": 52,
+      "x2_net_count": 53,
       "x2_pin_count": 0
     },
     {
@@ -1244,12 +1228,12 @@
       "layer_type": "In3.Cu",
       "units": "mm",
       "aperture_count": 9,
-      "flash_count": 896,
-      "draw_count": 16241,
-      "region_count": 36,
+      "flash_count": 919,
+      "draw_count": 16671,
+      "region_count": 39,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L4,Inr",
@@ -1263,7 +1247,7 @@
         },
         "by_function_flashes": {
           "ComponentPad": 4,
-          "ViaPad": 892,
+          "ViaPad": 915,
           "Conductor": 0
         },
         "conductor_widths_mm": [
@@ -1274,7 +1258,7 @@
         "min_feature_mm": 0.2
       },
       "x2_component_count": 2,
-      "x2_net_count": 52,
+      "x2_net_count": 53,
       "x2_pin_count": 0
     },
     {
@@ -1282,12 +1266,12 @@
       "layer_type": "In4.Cu",
       "units": "mm",
       "aperture_count": 6,
-      "flash_count": 896,
-      "draw_count": 13944,
+      "flash_count": 919,
+      "draw_count": 14110,
       "region_count": 1,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T18:45:28+01:00",
+        "CreationDate": "2026-12-28T21:36:34+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L5,Inr",
@@ -1300,25 +1284,47 @@
         },
         "by_function_flashes": {
           "ComponentPad": 4,
-          "ViaPad": 892
+          "ViaPad": 915
         },
         "min_feature_mm": 0.5
       },
       "x2_component_count": 2,
-      "x2_net_count": 52,
+      "x2_net_count": 53,
       "x2_pin_count": 0
     }
   ],
   "drills": [
     {
-      "filename": "Dron_ESC.drl",
-      "type": "mixed",
+      "filename": "Dron_ESC-NPTH.drl",
+      "type": "NPTH",
       "units": "mm",
-      "hole_count": 900,
+      "hole_count": 4,
+      "tools": {
+        "T1": {
+          "diameter_mm": 3.2,
+          "hole_count": 4,
+          "aper_function": "NonPlated,NPTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        6
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-28T21:36:35+01:00",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
+        "FileFunction": "NonPlated,1,6,NPTH"
+      }
+    },
+    {
+      "filename": "Dron_ESC-PTH.drl",
+      "type": "PTH",
+      "units": "mm",
+      "hole_count": 919,
       "tools": {
         "T1": {
           "diameter_mm": 0.3,
-          "hole_count": 832,
+          "hole_count": 855,
           "aper_function": "Plated,PTH,ViaDrill"
         },
         "T2": {
@@ -1335,11 +1341,6 @@
           "diameter_mm": 3.75,
           "hole_count": 2,
           "aper_function": "Plated,PTH,ComponentDrill"
-        },
-        "T5": {
-          "diameter_mm": 3.2,
-          "hole_count": 4,
-          "aper_function": "NonPlated,NPTH,ComponentDrill"
         }
       },
       "layer_span": [
@@ -1347,43 +1348,43 @@
         6
       ],
       "x2_attributes": {
-        "CreationDate": "2026-12-28T18:45:07+01:00",
+        "CreationDate": "2026-12-28T21:36:35+01:00",
         "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
-        "FileFunction": "MixedPlating,1,6"
+        "FileFunction": "Plated,1,6,PTH"
       }
     }
   ],
   "drill_tools": {
+    "3.2mm": {
+      "diameter_mm": 3.2,
+      "count": 4,
+      "type": "NPTH"
+    },
     "0.3mm": {
       "diameter_mm": 0.3,
-      "count": 832,
-      "type": "mixed"
+      "count": 855,
+      "type": "PTH"
     },
     "0.4mm": {
       "diameter_mm": 0.4,
       "count": 60,
-      "type": "mixed"
+      "type": "PTH"
     },
     "1.2mm": {
       "diameter_mm": 1.2,
       "count": 2,
-      "type": "mixed"
+      "type": "PTH"
     },
     "3.75mm": {
       "diameter_mm": 3.75,
       "count": 2,
-      "type": "mixed"
-    },
-    "3.2mm": {
-      "diameter_mm": 3.2,
-      "count": 4,
-      "type": "mixed"
+      "type": "PTH"
     }
   },
   "job_file": {
     "generator": "Pcbnew 10.0.1",
     "vendor": "KiCad",
-    "creation_date": "2026-12-28T18:45:29+01:00",
+    "creation_date": "2026-12-28T21:36:34+01:00",
     "board_width_mm": 103.05,
     "board_height_mm": 50.0477,
     "layer_count": 6,
@@ -1574,8 +1575,8 @@
       "severity": "warning",
       "confidence": "heuristic",
       "evidence_source": "topology",
-      "summary": "B paste layer: 520 flashes vs 1331 copper (39%)",
-      "description": "B-side paste layer has significantly fewer flashes (520) than copper layer (1331). This may indicate missing solder paste apertures.",
+      "summary": "B paste layer: 502 flashes vs 1354 copper (37%)",
+      "description": "B-side paste layer has significantly fewer flashes (502) than copper layer (1354). This may indicate missing solder paste apertures.",
       "components": [],
       "nets": [],
       "pins": [],
@@ -1588,7 +1589,7 @@
       "stages": [
         "pre_fab"
       ],
-      "finding_id": "gerber:GR-004:18252e0bd581"
+      "finding_id": "gerber:GR-004:ed78808b7756"
     },
     {
       "detector": "analyze_gerbers",
@@ -1597,8 +1598,8 @@
       "severity": "warning",
       "confidence": "heuristic",
       "evidence_source": "topology",
-      "summary": "F paste layer: 480 flashes vs 1306 copper (37%)",
-      "description": "F-side paste layer has significantly fewer flashes (480) than copper layer (1306). This may indicate missing solder paste apertures.",
+      "summary": "F paste layer: 464 flashes vs 1329 copper (35%)",
+      "description": "F-side paste layer has significantly fewer flashes (464) than copper layer (1329). This may indicate missing solder paste apertures.",
       "components": [],
       "nets": [],
       "pins": [],
@@ -1611,7 +1612,7 @@
       "stages": [
         "pre_fab"
       ],
-      "finding_id": "gerber:GR-004:b0e5667269ff"
+      "finding_id": "gerber:GR-004:c091ee02523d"
     }
   ],
   "assessments": [],
@@ -1648,7 +1649,6 @@
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Mask.gbs",
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Paste.gbp",
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Silkscreen.gbo",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-drl_map.gbr",
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-Edge_Cuts.gm1",
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Cu.gtl",
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Mask.gts",
@@ -1659,25 +1659,26 @@
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In3_Cu.g3",
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In4_Cu.g4",
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-job.gbrjob",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC.drl"
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-NPTH.drl",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-PTH.drl"
     ],
     "source_hashes": {
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Cu.gbl": "865e756eeab554d823843208e6edd253a31b0a7f952320288eed591b93020501",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Mask.gbs": "8136e2801d558c363d7844ec8550d35c7619f5e1694e3ac67ea3676e6d0fb502",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Paste.gbp": "3629079ece2675c8e5eb3ca70eb11f303bbad3097b55df0f0992aedccf73cb08",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Silkscreen.gbo": "e51d82a83e4d120f0d31506e61e62a0cb44163b5773ff238e6bb65756d73d105",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-drl_map.gbr": "9da0d5f8264714af70bd71cfacaa9cfa2cfcf17a7a4ad4b1a22b56e091b204b8",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-Edge_Cuts.gm1": "d8e45622c6115df5ae663c92c9d45512664f41a0e9eb760f714493cbbcf88e78",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Cu.gtl": "b30073798be335c7776c43fa7add027121c1697c7fc6a39f45bf5ed4d9c10076",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Mask.gts": "9bb528ef599d7d5d928aedf6f36c1f49e243beb2d4f05e54fed7fb1d31be4580",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Paste.gtp": "8c5968b786ddee4a9046139e39b528a3b622176a557ddd7d4d4b95527f30ad00",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Silkscreen.gto": "e71d0b213baaf0f4151d6656489706ef0b6315180b1fba2c818b64c50b2ec992",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In1_Cu.g1": "e33b1ba08a91113a7ce758a7bb4f79e05865f255a6a3f581b900eb11c84f1f52",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In2_Cu.g2": "1c800b2d6bdb09e6583b746b414f29f25071e2fcf57199f2b3cb86a036d92a66",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In3_Cu.g3": "446614e439f0ae965ef6fd22ee9797673c901230987037fbf36e569748901ba5",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In4_Cu.g4": "e9b4faaefda84c3de507efd5729050f2b97359ebb1f8894ce931480298294d68",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-job.gbrjob": "5fa3a7cc34c039a38fd9a3a71c8d0ddc7f38348c2f330f8ac6a4442ee7eaf3bf",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC.drl": "0278d8a2700b73a38d7f1dcf4314092190fd3dd9d83fd2e0348dd119f728b8f5"
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Cu.gbl": "791d9a51849566d75f5786ce77a22fd8188bd733ee6c1756fafa818d905acbf6",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Mask.gbs": "35506921c44157bf74efb7cb765b5fff71cdebc18f2685b8d022203313e9fdd2",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Paste.gbp": "5d350720ee45b022e9b6680ad0017a77d1c56b850a09451ab48f74e80b34f4eb",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Silkscreen.gbo": "3bbac0cd18bc50ab17bd091a4795355252c6f23fd85c9c7dc8d657c3a345821c",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-Edge_Cuts.gm1": "ad93f54a9617d99b1818fe5ea6133ec7301291c71d5e110da7654ef72c6e11c5",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Cu.gtl": "43c09192f3ab75d59fc7936c9480eed8b44a4ec8dc8b32d22f5ab02b6dc37670",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Mask.gts": "2abda7e4800fe499ae4920c64946b887ed7e4a16b0b529d52ef26f400e41b147",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Paste.gtp": "f28dff4caad13acbaccd8fccf5aae3a7af2eb50e0baa1aa717e785b09dc02c46",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Silkscreen.gto": "4702f49e34a1e71c884fcf7ac95197f2528049d2b72403b7d15497aabbf81ed8",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In1_Cu.g1": "d7478d09ef361e4a47ee1c6a967b33e5d13afe348db22df93849702280d81d71",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In2_Cu.g2": "f6c7662cebf15f042f6061e48ca2f8530c6b6c7cc7466d5b84397ba6e2289d0c",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In3_Cu.g3": "730f35db95e0f10e1a97bdcf5fff208a7deab552b93cc5c9dcc45dcc3f47c486",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In4_Cu.g4": "f0af98ea61e67a7b0af3762c0f5e4c0045bb1aa0728bbf15bc5dc4e9e9b4e867",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-job.gbrjob": "e56c7046c35dfdf4022f4fe57f87e64c2c49b47109104e3dd1b3cd2e8d79bdb5",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-NPTH.drl": "084781825da736f8207dc0a23b85be53ad153518934b6202787cb7724e157fba",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-PTH.drl": "7363081d53e960c33e96fdf48e151c552dff86fac6b436a12be019e46497ea4d"
     },
     "run_id": "20261228T174530Z-dedec5",
     "config_hash": null,
@@ -1708,8 +1709,8 @@
           "severity": "warning",
           "confidence": "heuristic",
           "evidence_source": "topology",
-          "summary": "B paste layer: 520 flashes vs 1331 copper (39%)",
-          "description": "B-side paste layer has significantly fewer flashes (520) than copper layer (1331). This may indicate missing solder paste apertures.",
+          "summary": "B paste layer: 502 flashes vs 1354 copper (37%)",
+          "description": "B-side paste layer has significantly fewer flashes (502) than copper layer (1354). This may indicate missing solder paste apertures.",
           "components": [],
           "nets": [],
           "pins": [],
@@ -1722,7 +1723,7 @@
           "stages": [
             "pre_fab"
           ],
-          "finding_id": "gerber:GR-004:18252e0bd581"
+          "finding_id": "gerber:GR-004:ed78808b7756"
         },
         {
           "detector": "analyze_gerbers",
@@ -1731,8 +1732,8 @@
           "severity": "warning",
           "confidence": "heuristic",
           "evidence_source": "topology",
-          "summary": "F paste layer: 480 flashes vs 1306 copper (37%)",
-          "description": "F-side paste layer has significantly fewer flashes (480) than copper layer (1306). This may indicate missing solder paste apertures.",
+          "summary": "F paste layer: 464 flashes vs 1329 copper (35%)",
+          "description": "F-side paste layer has significantly fewer flashes (464) than copper layer (1329). This may indicate missing solder paste apertures.",
           "components": [],
           "nets": [],
           "pins": [],
@@ -1745,7 +1746,7 @@
           "stages": [
             "pre_fab"
           ],
-          "finding_id": "gerber:GR-004:b0e5667269ff"
+          "finding_id": "gerber:GR-004:c091ee02523d"
         }
       ]
     },
@@ -1758,14 +1759,14 @@
         {
           "rule_id": "GR-004",
           "severity": "warning",
-          "summary": "B paste layer: 520 flashes vs 1331 copper (39%)",
+          "summary": "B paste layer: 502 flashes vs 1354 copper (37%)",
           "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
           "category": "gerber_completeness"
         },
         {
           "rule_id": "GR-004",
           "severity": "warning",
-          "summary": "F paste layer: 480 flashes vs 1306 copper (37%)",
+          "summary": "F paste layer: 464 flashes vs 1329 copper (35%)",
           "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
           "category": "gerber_completeness"
         }
