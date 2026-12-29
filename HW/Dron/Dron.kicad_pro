@@ -196,7 +196,7 @@
       "track_widths": [
         0.0,
         0.127,
-        0.254,
+        0.3,
         0.508,
         0.762
       ],
@@ -657,7 +657,7 @@
         "uuid": "acf3df1c-0bec-4266-9e2e-55ff732f2438"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR58",
     "variants": []
   },
   "sheets": [
