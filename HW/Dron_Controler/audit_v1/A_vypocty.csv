@@ -1,0 +1,51 @@
+﻿oblast;polozka;hodnota;jednotka;poznamka
+U1 nabijeni;ICHG min;292;mA;KISET/RISET, R2 2k7 1 % (DS 8.5 str. 13)
+U1 nabijeni;ICHG typ;330;mA;KISET/RISET, R2 2k7 1 % (DS 8.5 str. 13)
+U1 nabijeni;ICHG max;365;mA;KISET/RISET, R2 2k7 1 % (DS 8.5 str. 13)
+U1 vstup;IIN max min;399;mA;KILIM/RILIM pro 200-500 mA, R1 3k3 1 % (DS 8.5 str. 12)
+U1 vstup;IIN max typ;462;mA;KILIM/RILIM pro 200-500 mA, R1 3k3 1 % (DS 8.5 str. 12)
+U1 vstup;IIN max max;526;mA;KILIM/RILIM pro 200-500 mA, R1 3k3 1 % (DS 8.5 str. 12)
+U1 nabijeni;predrazbiti typ (70/88/106 AOhm);26/33/40;mA;pod VLOWV 3,0 V
+U1 nabijeni;ukonceni typ;33;mA;0,1 x ICHG
+U1 casovac;doba nabijeni typ;3.5 h proti 5 h;h;ODHAD: 90 % v CC, 10 % v CV s exp. poklesem; TMR volny
+U1 casovac;doba nabijeni nejhorsi;4.0 h proti 4 h;h;ODHAD: 90 % v CC, 10 % v CV s exp. poklesem; TMR volny
+U1 TS;V(TS) = 75 uA x 10k;0.75;V;okno 0,30-2,10 V, teplota clanku se nemeri
+U1 teplo;typ: 5,0 V, clanek 3,7 V, ovladac zapnuty;0.51 W / +23 K;;RthJA 44,5 K/W (JEDEC), regulace tepla od TJ 125 C
+U1 teplo;nejhorsi: 5,25 V, clanek 3,1 V;1.07 W / +48 K;;RthJA 44,5 K/W (JEDEC), regulace tepla od TJ 125 C
+U1 EN2;abs. max EN2 / IN / svorka D2;7,0 / 28 / 6,40-7,1 (9,2 pri 21,7 A);V;TI SLUS810N 8.1, Vishay 85881
+proud;klid (MCU 24 MHz, radio RX), clanek 3.0 V;19 mA z 3V3 -> 32;mA z baterie;ucinnost 67 % (obr. 11, PWM)
+proud;klid (MCU 24 MHz, radio RX), clanek 3.7 V;19 mA z 3V3 -> 26;mA z baterie;ucinnost 67 % (obr. 11, PWM)
+vydrz ODHAD;klid (MCU 24 MHz, radio RX);33;h;1000 mAh x 0,85 pri 3,7 V; firmware neexistuje
+proud;typicky (MCU 170 MHz, radio TX 50 %), clanek 3.0 V;64 mA z 3V3 -> 82;mA z baterie;ucinnost 86 % (obr. 11, PWM)
+proud;typicky (MCU 170 MHz, radio TX 50 %), clanek 3.7 V;64 mA z 3V3 -> 67;mA z baterie;ucinnost 86 % (obr. 11, PWM)
+vydrz ODHAD;typicky (MCU 170 MHz, radio TX 50 %);13;h;1000 mAh x 0,85 pri 3,7 V; firmware neexistuje
+proud;spicka (MCU max 85C, radio TX trvale), clanek 3.0 V;97 mA z 3V3 -> 119;mA z baterie;ucinnost 90 % (obr. 11, PWM)
+proud;spicka (MCU max 85C, radio TX trvale), clanek 3.7 V;97 mA z 3V3 -> 97;mA z baterie;ucinnost 90 % (obr. 11, PWM)
+vydrz ODHAD;spicka (MCU max 85C, radio TX trvale);9;h;1000 mAh x 0,85 pri 3,7 V; firmware neexistuje
+ubytek;baterie -> U4 pri spicce;200 mOhm x 119 mA = 24;mV;{'J3 kontakty 2x': 40, 'J3.1-U1.2 cesta': 33.8, 'U1 Q2': 50, 'U1.11-U3.COM cesta': 25.5, 'U3 kontakt (odhad)': 30, 'U3.1-U4.10 cesta': 20.8}
+U3;vyuziti jmenovitych 0,3 A;40;%;spicka pri 3,0 V
+L1;zvlneni VIN 4,425 V, L nom;159;mA pp;buck
+L1;zvlneni VIN 3,0 V, L nom;52;mA pp;boost
+L1;zvlneni VIN 4,425 V, L -30 %;227;mA pp;buck
+L1;zvlneni VIN 3,0 V, L -30 %;74;mA pp;boost
+L1;spickovy proud pri 0,2 A z 3V3, VIN 3,0 V;0.28;A;TI rov. 2, L -30 %; Isat 3 A (katalogove kopie)
++3V3;zvlneni Cout pri Cef 44 uF;0.19;mV pp;bez ESR/ESL; 4x22 uF -50 % (TI tab. 1)
+U4 teplo;ztrata ve spicce;37 mW / +2 K;;RthJA 41,8 K/W
+FB1;rezonance pro L=0.5 uH;222 kHz, Q 1.8;;L feritu je ODHAD, R 0,38 Ohm (Murata, neovereno), C19+C20+C23+C24
+FB1;rezonance pro L=1.0 uH;157 kHz, Q 2.5;;L feritu je ODHAD, R 0,38 Ohm (Murata, neovereno), C19+C20+C23+C24
+FB1;rezonance pro L=2.0 uH;111 kHz, Q 3.6;;L feritu je ODHAD, R 0,38 Ohm (Murata, neovereno), C19+C20+C23+C24
+VBUS_SENSE;PB5 pri VBUS 4.4 V;2.64;V;VIH min 2,31 V; abs. max pri VDD=0 je 4,0 V
+VBUS_SENSE;PB5 pri VBUS 5.0 V;3.00;V;VIH min 2,31 V; abs. max pri VDD=0 je 4,0 V
+VBUS_SENSE;PB5 pri VBUS 5.5 V;3.30;V;VIH min 2,31 V; abs. max pri VDD=0 je 4,0 V
+VBUS_SENSE;PB5 bez kabelu, zapnuty pull-up D+, Vf 0.4 V;1.73;V;pres diodu I/O->VBUS v U2; VIL max 0,99 V, VIH min 2,31 V
+VBUS_SENSE;PB5 bez kabelu, zapnuty pull-up D+, Vf 0.6 V;1.61;V;pres diodu I/O->VBUS v U2; VIL max 0,99 V, VIH min 2,31 V
+VBAT_SENSE;PF1 pri 3,0 / 4,2 / 4,47 V;1.50 / 2.10 / 2.24;V;R18/R19 100k; proud delice 21 uA, jen pri zapnutem U3
+cesta;0,508 mm, 35 um, +10 K;1.46;A;IPC-2221, vlastni skript (pcb-toolkit neni)
+odpor cesty;J2.B9 -> U1.13;15.1;mOhm;raster 0,1 mm, 35 um, 20 C, odhad +-15 %
+odpor cesty;J2.B4 -> U1.13;16.0;mOhm;raster 0,1 mm, 35 um, 20 C, odhad +-15 %
+odpor cesty;J3.1 -> U1.2;33.8;mOhm;raster 0,1 mm, 35 um, 20 C, odhad +-15 %
+odpor cesty;U1.11 -> U3.COM;25.5;mOhm;raster 0,1 mm, 35 um, 20 C, odhad +-15 %
+odpor cesty;U3.1 -> U4.10;20.8;mOhm;raster 0,1 mm, 35 um, 20 C, odhad +-15 %
+V_BUS;podil proudu v jednom prokovu;60;%;(169,1; 74,1), dvojice prokovu
+odber vypnuto;U1 z baterie typ/max;4.3 / 6.5;uA;IBAT(PDWN), DS 8.5
+odpor cesty;U4.4 -> U6.1;9.27;mOhm;raster 0,1 mm

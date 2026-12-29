@@ -1,0 +1,38 @@
+﻿Refs,Value (BOM),Qty,Stav,Overeni,Nahradni zdroj JLCPCB/LCSC (sklad 29.12.2026),Odkaz v BOM,Stranka obchodu prectena
+"C1,C19",1uF,2,OK s poznamkou,"MPN CL10A105KB8NNNC = 1uF 50V X5R 0603. Text ""C11 je na V_BUS"" je spatne, na V_BUS je C1 (OB-07)",C15849 (11275444 ks),https://www.tme.eu/cz/details/cl10a105kb8nnnc/kondenzatory-mlcc-smd/samsung/,"ne (TME 403), dil overen z MPN v odkazu"
+"C2,C3,C14",4.7uF,3,OK,"ZRB18AR6YA475KE05L = 4,7uF 35V X5R 0603",C2167235 (3157 ks),https://www.tme.eu/cz/details/zrb18ar6ya475ke05l/kondenzatory-mlcc-smd/murata/,"ne (TME 403), dil overen z MPN v odkazu"
+"C4,C5",2.2nF 2kV (puv. 47nF),2,NESHODA HODNOTY,"Schema a PCB maji 47nF 2kV, BOM 2.2nF 2kV; dil 1206GC222KAT1A = 2,2nF 2kV X7R 1206 sedi s BOM (OB-04)",C2181967 (0 ks),https://www.tme.eu/cz/details/1206gc222kat1a/kondenzatory-mlcc-smd/kyocera-avx/,"ne (TME 403), dil overen z MPN v odkazu"
+"C6,C7,C22",10uF,3,OK,CL10A106MO8NQNC = 10uF 16V X5R 20% 0603; krivka DC bias NEOVERENA,C92487 (3095010 ks),https://www.tme.eu/cz/details/cl10a106mo8nqnc/kondenzatory-mlcc-smd/samsung/,"ne (TME 403), dil overen z MPN v odkazu"
+"C8,C9,C11,C12,C15,C16,C21,C23-C28",100nF,13,OK,0603B104K500CT = 100nF 50V X7R 0603; 13 ks sedi,C314282 (914219 ks),https://www.tme.eu/cz/details/0603b104k500ct/kondenzatory-mlcc-smd/walsin/,"ne (TME 403), dil overen z MPN v odkazu"
+"C10,C13,C17,C18",22uF,4,NEOVERENO,"Dil z domacich zasob bez MPN; overit 22uF, 25V, X5R, 0805",napr. C784585 (35964 ks),,bez odkazu
+C20,10nF,1,OK,CC0603KRX7R9BB103 = 10nF 50V X7R 0603,C100042 (3961223 ks),https://www.tme.eu/cz/details/cc0603krx7r9103/kondenzatory-mlcc-smd/yageo/cc0603krx7r9bb103/,"ne (TME 403), dil overen z MPN v odkazu"
+D1,LED_R,1,NEOVERENO,Z domacich zasob bez MPN; pad 1 = katoda,-,,bez odkazu
+D2,SMF5V0A,1,OK,"SMF5V0A-E3-08, jednosmerna, VRWM 5V, VC 9,2V pri 21,7A; pad 1 = katoda = V_BUS; plosky = doporuceni Vishay",C1972946 (32675 ks),https://www.tme.eu/cz/details/smf5v0a-e3-08/diody-transil-smd-jednosmerne/vishay/,"ne (TME 403), dil overen z MPN v odkazu"
+D3,LED_G,1,NEOVERENO,Z domacich zasob bez MPN; pad 1 = katoda,-,,bez odkazu
+FB1,BLM18AG601SN1D,1,OK,"600R pri 100MHz, 500mA, 0603",C19330 (783623 ks),https://www.tme.eu/cz/details/blm18ag601sn1d/koralky-s-feritem/murata/,"ne (TME 403), dil overen z MPN v odkazu"
+"J1,J2",USB_C_Receptacle_USB2.0_16P,2,OK,USB4105-GF-A; plosky = vykres GCT rev. B4,C3020560 (3873 ks JLC / 2010 ks LCSC),https://www.tme.eu/cz/details/usb4105-gf-a/konektory-usb-a-ieee1394/gct/,"ne (TME 403), dil overen z MPN v odkazu"
+J3,Conn_01x02_Pin,1,OK s poznamkou,SM02B-SRSS-TB(LF)(SN); footprint = KiCad stock. Polaritu baterie zmerit (OB-03),C160402 (146784 ks),https://www.tme.eu/cz/details/sm02b-srss-tb/signalove-konektory-raster-1-00mm/jst/sm02b-srss-tb-lf-sn/,"ne (TME 403), dil overen z MPN v odkazu"
+J4,Conn_01x05,1,NEOVERENO,"Lista z domacich zasob; roztec 2,54 a dira 1,0 v poradku; popisky na desce posunute o pin (OB-11)",-,,bez odkazu
+L1,2.2uH,1,OK,"NRS4018T2R2MDGJ = 2,2uH 20%, Isat 3,0A, 42mOhm (udaje LCSC)",C92959 (3327 ks),https://www.tme.eu/cz/details/nrs4018t2r2mdgj/tlumivky/taiyo-yuden/,"ne (TME 403), dil overen z MPN v odkazu"
+R1,3k3,1,OK,"RC0603FR-073K3L 3,3k 1%",C108078 (7412667 ks),https://www.tme.eu/cz/details/rc0603fr-073k3/rezistory-smd/yageo/rc0603fr-073k3l/,"ne (TME 403), dil overen z MPN v odkazu"
+R2,2k7,1,OK,"WR06X2701FTL 2,7k 1%",C163876 (9516 ks),https://www.tme.eu/cz/details/wr06x2701ftl/rezistory-smd/walsin/,"ne (TME 403), dil overen z MPN v odkazu"
+R3-R6,5k1,4,OK,"AC0603FR-075K1L 5,1k 1%",C125891 (659108 ks),https://www.tme.eu/cz/details/ac0603fr-075k1l/rezistory-smd/yageo/,"ne (TME 403), dil overen z MPN v odkazu"
+"R7,R8",1k5,2,OK,"RC0603FR-071K5L 1,5k 1%",C114668 (1529286 ks),https://www.tme.eu/cz/details/rc0603fr-071k5/rezistory-smd/yageo/rc0603fr-071k5l/,"ne (TME 403), dil overen z MPN v odkazu"
+"R9,R20-R28",10k,10,OK,RC0603FR-0710KL 10k 1%; 10 ks sedi,C98220 (9646021 ks),https://www.tme.eu/cz/details/rc0603fr-0710k/rezistory-smd/yageo/rc0603fr-0710kl/,"ne (TME 403), dil overen z MPN v odkazu"
+"R10,R12-R14",0R,4,CHYBNY POPIS,"RC0603FR-070RL sedi, ale R10 a R14 nejsou v USB D+/D-, spojuji stineni s GND (OB-05)",C100044 (8537189 ks),https://www.tme.eu/cz/details/rc0603fr-070rl/rezistory-smd/yageo/,"ne (TME 403), dil overen z MPN v odkazu"
+"R11,R15",1M,2,OK,WR06X1004FTL 1M 1% 75V,C163869 (43244 ks),https://www.tme.eu/cz/details/wr06x1004ftl/rezistory-smd/walsin/,"ne (TME 403), dil overen z MPN v odkazu"
+"R16,R18,R19",100k,3,OK,RC0603FR-07100KL 100k 1%,C14675 (9059342 ks),https://www.tme.eu/cz/details/rc0603fr-07100k/rezistory-smd/yageo/rc0603fr-07100kl/,"ne (TME 403), dil overen z MPN v odkazu"
+R17,150k,1,OK s poznamkou,RC0603FR-07150KL 150k 1%; PB5 neni ADC vstup (OB-06),C114660 (920403 ks),https://www.tme.eu/cz/details/rc0603fr-07150kl/rezistory-smd/yageo/,"ne (TME 403), dil overen z MPN v odkazu"
+SW1-SW4,SW_Push_Dual,4,OK podle footprintu,"Z domacich zasob bez MPN; overit roztec 6,5 x 4,5 mm",-,,bez odkazu
+U1,BQ24072RGT,1,OK,"BQ24072RGTT, VQFN-16 3x3",C140288 RGTR (4828 ks); RGTT C131944 0 ks,https://www.tme.eu/cz/details/bq24072rgtt/kontrolery-baterii-a-akumulat-obvody/texas-instruments/,"ne (TME 403), dil overen z MPN v odkazu"
+U2,USBLC6-2SC6,1,OK s poznamkou,"Odkaz vede na nahradu Akyga: stejny pinout i pouzdro, slabsi ochrana (OB-08)",C7519 originalni ST (32851 ks),https://www.tme.eu/cz/details/usblc6-2sc6-aks/ochranne-diody-site/akyga-semi/aks1201/,"ne (TME 403), dil overen z MPN v odkazu"
+U3,SK12D07VG4,1,OK podle footprintu,"Z domacich zasob; overit roztec 2,0 mm a uchyty 8,3 mm",C393937 (158251 ks),,bez odkazu
+U4,TPS63021DSJR,1,OK,"TPS63021DSJR, VSON-14",C202140 0 ks; C2070616 DSJT (325 ks),https://www.tme.eu/cz/details/tps63021dsjr/stabilizator-napeti-obvody-dc-dc/texas-instruments/,"ne (TME 403), dil overen z MPN v odkazu"
+U5,STM32G431KBTx,1,OK,"STM32G431KBT6, LQFP-32",C529357 (143 ks),https://www.tme.eu/cz/details/stm32g431kbt6/mikroprocesory-st/stmicroelectronics/,"ne (TME 403), dil overen z MPN v odkazu"
+U6,E28-2G4M12SX,1,"OK, prodejce NEOVEREN",Pinout a footprint sedi s Ebyte; inzerat AliExpress neotevren,C17916848 (210 ks),https://www.aliexpress.com/item/1005010288386483.html,ne
+"U7,U8",COM-09032 (FJ08K-S),2,SPATNY DIL,FJ08K-S z LaskaKit se nevejde do footprintu COM-09032 (OB-01),C146170 RKJXV1224005 NEPASUJE,https://www.laskakit.cz/fj08k-s-joystick-s-tlacitkem-10k/,ano
+ANT_OVL,Antena 2.4GHz SMA (z nRF24L01p+ PA+LNA),1,OK podle fotky,Fotka: prevlecna matice a kolik = SMA male,-,https://www.laskakit.cz/bezdratovy-modul-nrf24l01p--pa--lna-2-4ghz/,ano
+PIGTAIL_OVL,Pigtail U.FL/IPEX1 - SMA Female 15cm,1,OK s poznamkou,"Nazev a jedna fotka SMA female, dalsi fotka ukazuje RP-SMA; vyprodano (OB-09)",-,https://www.laskakit.cz/pigtail-u-fl-sma-female--kabel-1-13mm--15cm/,ano
+BAT_OVL,1S Li-Po 1000mAh 3.7V (JST-SH 1.0),1,OK s poznamkou,"1000mAh, ochranny obvod, max. nabijeni 1A, vybijeni 0,5A; polarita podle fotky sedi, zmerit (OB-03)",-,https://www.laskakit.cz/laskakit-lipol-baterie-902545-1000mah-3-7v-jst-sh-1-0/,ano
+DOPRAVA_TME,Doprava TME,1,nehodnoceno,postovne,-,,bez odkazu
+DOPRAVA_LASKAKIT,Doprava LaskaKit,1,nehodnoceno,postovne,-,,bez odkazu

@@ -1,0 +1,21 @@
+﻿RefDes;Hodnota;Strana;X [mm];Y [mm];Rotace KiCad [°];Co hledat;Poloha při pohledu na danou stranu (B = zrcadleně);Pad 1 X [mm];Pad 1 Y [mm];Síť padu 1;Značka na desce;Co zkontrolovat;Hotovo
+U1;BQ24072RGT;B;168.05;70.85;180.0;pin 1 (TS);vlevo nahoře;169.4875;70.1;Net-(U1-TS);ANO, trojúhelník;"jen pasta a horká deska nebo horký vzduch; po zapájení změřit zkraty V_BUS-GND, OUT-GND, BAT-GND";
+U4;TPS63021DSJR;B;149.3;71.9;0.0;pin 1 (VINA);vpravo dole;147.9;73.4;Net-(U4-EN);ANO, bílá tečka;"jen pasta a horká deska nebo horký vzduch; střední plocha je jediná výkonová zem; změřit zkraty V_BAT-GND a +3V3-GND";
+U2;USBLC6-2SC6;B;140.025;84.2875;-90.0;pin 1 (D+);vpravo nahoře;139.075;83.15;/D+;ANO, trojúhelník;"jde osadit i otočený o 180° (pin 2 GND a pin 5 VBUS_DATA by se prohodily); popisek U2 leží u R3, neplést";
+D1;LED_R;B;163.825;73.0;180.0;katoda (pad 1);vlevo;164.7;73.0;Net-(D1-K);ANO, uzavřený konec rámečku;"červená, svítí při nabíjení (U1 pin 9); katodu LED ověřit multimetrem";
+D3;LED_G;B;163.775;76.0;180.0;katoda (pad 1);vlevo;164.65;76.0;Net-(D3-K);ANO, uzavřený konec rámečku;"zelená, signalizuje napájení na J2 (U1 pin 7); katodu LED ověřit multimetrem";
+D2;SMF5V0A;B;161.95;85.7;180.0;katoda, proužek (pad 1);vlevo;163.4;85.7;V_BUS;ANO, uzavřený konec rámečku;"proužek na V_BUS; obráceně zkratuje 5 V z J2 v propustném směru";
+J3;Conn_01x02_Pin;B;204.425;66.9;-90.0;pin 1 = PLUS baterie;horní pad;202.425;66.4;Net-(J3-Pin_1);jen krátká čára, znaky + a - chybí;"před připojením baterie změřit polaritu na kabelu: + musí jít na pad 1 (202,4; 66,4), GND je pad 2";
+J1;USB_C_Receptacle_USB2.0_16P;B;141.13;92.275;180.0;pad A1 (GND);vlevo;144.33;88.595;GND;není potřeba;"ústí k dolní hraně; DATA, nenabíjí; prohlédnout mostíky mezi pady (mezera 0,2 mm); zapájet 4 kotvy";
+J2;USB_C_Receptacle_USB2.0_16P;B;167.7;92.305;180.0;pad A1 (GND);vlevo;170.9;88.625;GND;není potřeba;"ústí k dolní hraně; NABÍJENÍ; prohlédnout mostíky mezi pady; zapájet 4 kotvy";
+L1;2.2uH;B;149.3;65.25;180.0;bez polarity;-;151.2;65.25;Net-(U4-L1_8);není potřeba;velké pady na plné mědi, větší hrot;
+U5;STM32G431KBTx;F;121.185;75.97;180.0;pin 1 (VDD);vpravo dole;125.36;78.77;+3V3;ANO, trojúhelník u rohu;"tečka na pouzdře do rohu s trojúhelníkem; mostíky mezi vývody (rozteč 0,8 mm)";
+U6;E28-2G4M12SX;F;135.0;40.88;0.0;pin 1 (VCC);vlevo nahoře;135.0;40.88;+3V3;"NE, značka chybí; vodítkem je obrys";"konektor IPEX musí být vpravo dole; otočený modul by horní hranou přečníval přes obrys; nezapínat bez antény";
+U3;SK12D07VG4;F;154.725;91.6635;0.0;pin 1 (V_BAT);vlevo (páčka k dolní hraně);152.725;91.6635;V_BAT;NE, ON/OFF chybí;"páčka ven přes hranu; vlevo = zapnuto podle výkresu, ověřit multimetrem pady COM a 1";
+J4;Conn_01x05;F;112.225;82.92;0.0;pin 1 (+3V3), čtvercový pad;nahoře;112.225;82.92;+3V3;ANO, čtvercový pad a roh rámečku;"POTISK JE POSUNUTÝ O JEDEN PIN; správně 1 = +3V3, 2 = SWCLK, 3 = GND, 4 = SWDIO, 5 = NRST";
+U7;COM-09032;F;97.5;48.1325;0.0;pad B1A (tlačítko);vlevo nahoře;94.325;35.4325;/SEL_L;ANO, tečka;"musí být typ COM-09032; koupený FJ08K-S do děr nesedí";
+U8;COM-09032;F;187.5;48.1325;0.0;pad B1A (tlačítko);vlevo nahoře;184.325;35.4325;/SEL_R;ANO, tečka;"musí být typ COM-09032; koupený FJ08K-S do děr nesedí";
+SW1;SW_Push_Dual;F;100.759323;77.554386;180.0;bez polarity;-;100.759323;77.554386;Net-(R21-Pad1);není potřeba;"spínat mezi padem 1 a 4 (úhlopříčka); vývody nedotáhnout k baterii na spodku";
+SW2;SW_Push_Dual;F;100.775;92.525;180.0;bez polarity;-;100.775;92.525;Net-(R22-Pad1);není potřeba;jako SW1;
+SW3;SW_Push_Dual;F;184.245214;73.057102;0.0;bez polarity;-;184.245214;73.057102;Net-(R23-Pad1);není potřeba;jako SW1;
+SW4;SW_Push_Dual;F;184.241606;88.041606;0.0;bez polarity;-;184.241606;88.041606;Net-(R24-Pad1);není potřeba;jako SW1;
