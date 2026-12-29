@@ -15,7 +15,7 @@
     "drill_files": 2,
     "total_holes": 198,
     "total_flashes": 2098,
-    "total_draws": 50853
+    "total_draws": 54283
   },
   "completeness": {
     "found_layers": [
@@ -68,7 +68,7 @@
         "height": 46.2
       },
       "B.SilkS": {
-        "width": 56.0,
+        "width": 56.091,
         "height": 48.62
       },
       "Edge.Cuts": {
@@ -172,9 +172,9 @@
     "min_feature_mm": 0.127
   },
   "component_analysis": {
-    "total_unique": 104,
+    "total_unique": 105,
     "front_side": 66,
-    "back_side": 38,
+    "back_side": 39,
     "component_refs": [
       "BZ1",
       "C1",
@@ -223,6 +223,7 @@
       "D9",
       "FB1",
       "FB2",
+      "G***",
       "H1",
       "H2",
       "H3",
@@ -456,11 +457,11 @@
       "units": "mm",
       "aperture_count": 36,
       "flash_count": 296,
-      "draw_count": 14512,
+      "draw_count": 14472,
       "region_count": 16,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L4,Bot",
@@ -501,7 +502,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Soldermask,Bot",
@@ -524,7 +525,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Paste,Bot",
@@ -543,11 +544,11 @@
       "units": "mm",
       "aperture_count": 38,
       "flash_count": 121,
-      "draw_count": 1134,
-      "region_count": 3,
+      "draw_count": 4546,
+      "region_count": 856,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Legend,Bot",
@@ -556,7 +557,7 @@
       "aperture_analysis": {
         "min_feature_mm": 0.1
       },
-      "x2_component_count": 45,
+      "x2_component_count": 46,
       "x2_net_count": 0,
       "x2_pin_count": 0
     },
@@ -570,7 +571,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Profile,NP"
@@ -591,11 +592,11 @@
       "units": "mm",
       "aperture_count": 40,
       "flash_count": 413,
-      "draw_count": 15212,
+      "draw_count": 15224,
       "region_count": 16,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L1,Top",
@@ -637,7 +638,7 @@
       "region_count": 15,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Soldermask,Top",
@@ -660,7 +661,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Paste,Top",
@@ -683,7 +684,7 @@
       "region_count": 18,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Legend,Top",
@@ -702,11 +703,11 @@
       "units": "mm",
       "aperture_count": 7,
       "flash_count": 192,
-      "draw_count": 4405,
+      "draw_count": 4402,
       "region_count": 1,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L2,Inr",
@@ -733,11 +734,11 @@
       "units": "mm",
       "aperture_count": 10,
       "flash_count": 192,
-      "draw_count": 10044,
+      "draw_count": 10093,
       "region_count": 2,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-29T18:55:28+01:00",
+        "CreationDate": "2026-12-29T20:46:42+01:00",
         "ProjectId": "Dron,44726f6e-2e6b-4696-9361-645f70636258,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L3,Inr",
@@ -789,7 +790,7 @@
         4
       ],
       "x2_attributes": {
-        "CreationDate": "2026-12-29T18:55:29+01:00",
+        "CreationDate": "2026-12-29T20:46:43+01:00",
         "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
         "FileFunction": "NonPlated,1,4,NPTH"
       }
@@ -821,7 +822,7 @@
         4
       ],
       "x2_attributes": {
-        "CreationDate": "2026-12-29T18:55:29+01:00",
+        "CreationDate": "2026-12-29T20:46:43+01:00",
         "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
         "FileFunction": "Plated,1,4,PTH"
       }
@@ -857,7 +858,7 @@
   "job_file": {
     "generator": "Pcbnew 10.0.1",
     "vendor": "KiCad",
-    "creation_date": "2026-12-29T18:55:28+01:00",
+    "creation_date": "2026-12-29T20:46:42+01:00",
     "board_width_mm": 65.05,
     "board_height_mm": 50.05,
     "layer_count": 4,
@@ -1079,20 +1080,20 @@
       "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-PTH.drl"
     ],
     "source_hashes": {
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Cu.gbl": "9272bade496da5cf2c072736d33343e8ceb8502bec9f3b1bf8f33fd290049e49",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Mask.gbs": "c95b96af5aa38501951423cc62f823b2397b0cf093eae37705e698f465b9cfa8",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Paste.gbp": "c5b759fac6ea7b792642ae9d51c095f8a955df55140c56f23c0b78e05f406a67",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Silkscreen.gbo": "3f7ffb1873e6427d29ce0fe90ee8db90cebf397f8466151b1e46f10bc2489721",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-Edge_Cuts.gm1": "8df3dc1e99d1b255f4701c031fa11f454b92cda175fea6deee418779f5ed5ccf",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Cu.gtl": "0c2b4a432d5ec5050ea7a0772f22d542dd7f3789ed0cd3d23f6f57512f54b30c",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Mask.gts": "3681a119c348df02735eff2de9c4c5123a3135ae96429b27f90fb31474ec3bc9",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Paste.gtp": "2d54579a3e3fd24f994a7039e67d2e0f8429d7b442f2c90965987b431d703b19",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Silkscreen.gto": "908946822bb79745a81b1c473523db62acf5a7afad2d16de09b49ceb6fa47c3b",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-In1_Cu.g1": "b066cf56d6a89730415eb4b685f7e719754520a29ecdf6e5e36e69f8eef432a6",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-In2_Cu.g2": "5973330a016f7067eca549c3dcf138623f6f5af4f87963a62f58843345a525d3",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-job.gbrjob": "2f7f2489eb419712327698f8f9115e00012586c8778a5a542f1efdb7db04b585",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-NPTH.drl": "a06dd7d2e017cb50a81c82b6d037e8652447f8fd913b54b8d3951e2eabe50160",
-      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-PTH.drl": "f460a7b7c03cd2b19bba2aa41a65ff27fd062788161bfce8f385845d7a4dc23c"
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Cu.gbl": "81bfd3b13c4d6503e8f6362f2afdae46ed10c1a8d27d72bc9d8df7c9b67391e9",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Mask.gbs": "d1d14af2c1b0e19a1b3fc76247f832815a1e7bad2e9623f00e9ebbbf6c6e39ad",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Paste.gbp": "98dbd420b7763e33f0f7b678f8de71c132a07ad6c817c2a2eed76cdeb0275d0d",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-B_Silkscreen.gbo": "638c549ad65227e6a9e0250acabb94f8a9563c538c3117547f90f84967c6e6f5",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-Edge_Cuts.gm1": "570a9ea55de922dccc3670c3ae70fba6fa619ec5a4e2f54443b3445a78332eaf",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Cu.gtl": "bb5417985d91be998b86e8a58f0c8278012e9b29b6cd6ef952e2704b6c3fbd1f",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Mask.gts": "29ce90541b8c9babbdffccc7862a9543a5c8597e7ed4872b80e804950cba2e9a",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Paste.gtp": "9764ba35d08652147e2e4740ff26322de4fcb31684da4169822d75aa7c145097",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-F_Silkscreen.gto": "730fee73935aecb116ca3143f154b72e672fe8566eb45ad2cbf0b537ae9a0c9b",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-In1_Cu.g1": "4d21a0dcf6daabc8bbc5ad885c06c8f4037b98d7f1aa23a5fb56104f35010ca4",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-In2_Cu.g2": "3726680fceb5a404f0973a12dbdc4c36e9c8b4f203ea0378ee9079b295b8e2fe",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-job.gbrjob": "82f64ad4854447691c1a4a19aac682a97c67da6b1c78e6ed1e8aa40aecc7288e",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-NPTH.drl": "97a1d867afc23a76e3cafdd18216bc4d89512631f5f3c69475e63006d7b4058c",
+      "C:\\Users\\matya\\Desktop\\Dron\\production\\gerbers\\Dron-PTH.drl": "fc10ca14fef68b8bb2c7e7a28e64cbc068e5a2a9bef0e2e18225df77ce8138c1"
     },
     "run_id": "20261229T175530Z-9fa20a",
     "config_hash": null,
