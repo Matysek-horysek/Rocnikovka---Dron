@@ -88,6 +88,7 @@
 
 #define I2C1_SCL_PIN        PB6             // pull-upy 2k2 na desce (R13/R14)
 #define I2C1_SDA_PIN        PB7
+#define I2C1_CLOCKSPEED     400             // QMC5883L max 400 kHz (vychozi Betaflight je 800 kHz)
 
 /* ---------------- Radio SX1280 (E28-2G4M12SX) na SPI2 ---------------- */
 // Betaflight ho umi jako prijimac ExpressLRS 2,4 GHz.
@@ -99,8 +100,8 @@
 #define RX_SPI_INSTANCE     SPI2
 #define RX_SPI_CS_PIN       PB12
 #define RX_SPI_EXTI_PIN     PC3             // DIO1
-#define RX_SPI_EXPRESSLRS_BUSY_PIN  PC2
-#define RX_SPI_EXPRESSLRS_RESET_PIN PC4
+#define RX_EXPRESSLRS_SPI_BUSY_PIN  PC2
+#define RX_EXPRESSLRS_SPI_RESET_PIN PC4
 #define RX_EXPRESSLRS_TIMER_INSTANCE TIM5   // volny casovac pro casovani ELRS
 #define RX_SPI_DEFAULT_PROTOCOL RX_SPI_EXPRESSLRS
 #define DEFAULT_RX_FEATURE  FEATURE_RX_SPI
@@ -108,7 +109,8 @@
 
 /* ---------------- UART ---------------- */
 
-// USART1 = GPS SAM-M10Q (J2)
+// USART1 = GPS SAM-M10Q (J2) - FWD doleva -> J1 na GPS miri dozadu -> align_mag = CW90FLIP
+#define USE_GPS
 #define UART1_TX_PIN        PA9
 #define UART1_RX_PIN        PA10
 #define GPS_UART            SERIAL_PORT_USART1
