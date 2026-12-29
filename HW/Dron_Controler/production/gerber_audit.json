@@ -1,0 +1,1268 @@
+{
+  "analyzer_type": "gerber",
+  "schema_version": "1.4.0",
+  "directory": "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers",
+  "generator": "Pcbnew 10.0.1",
+  "layer_count": 4,
+  "board_dimensions": {
+    "width_mm": 131.05,
+    "height_mm": 66.05,
+    "area_mm2": 8655.9,
+    "source": "gbrjob"
+  },
+  "statistics": {
+    "gerber_files": 11,
+    "drill_files": 2,
+    "total_holes": 277,
+    "total_flashes": 1571,
+    "total_draws": 91866
+  },
+  "completeness": {
+    "found_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS",
+      "In1.Cu",
+      "In2.Cu"
+    ],
+    "expected_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS",
+      "In1.Cu",
+      "In2.Cu"
+    ],
+    "missing": [],
+    "extra": [],
+    "has_pth_drill": true,
+    "has_npth_drill": true,
+    "complete": true,
+    "source": "gbrjob"
+  },
+  "alignment": {
+    "aligned": true,
+    "issues": [],
+    "layer_extents": {
+      "B.Mask": {
+        "width": 129.396,
+        "height": 64.392
+      },
+      "B.Paste": {
+        "width": 69.925,
+        "height": 28.28
+      },
+      "B.SilkS": {
+        "width": 129.396,
+        "height": 64.392
+      },
+      "B.Cu": {
+        "width": 129.999,
+        "height": 64.999
+      },
+      "Edge.Cuts": {
+        "width": 131.0,
+        "height": 66.0
+      },
+      "F.Mask": {
+        "width": 129.392,
+        "height": 64.392
+      },
+      "F.Paste": {
+        "width": 103.731,
+        "height": 56.893
+      },
+      "F.SilkS": {
+        "width": 129.392,
+        "height": 65.06
+      },
+      "F.Cu": {
+        "width": 129.999,
+        "height": 64.999
+      },
+      "In1.Cu": {
+        "width": 129.999,
+        "height": 64.999
+      },
+      "In2.Cu": {
+        "width": 129.999,
+        "height": 64.999
+      },
+      "drill_NPTH": {
+        "width": 103.5,
+        "height": 48.1
+      },
+      "drill_PTH": {
+        "width": 128.0,
+        "height": 63.0
+      }
+    }
+  },
+  "drill_classification": {
+    "vias": {
+      "count": 173,
+      "tools": [
+        {
+          "diameter_mm": 0.3,
+          "count": 58
+        },
+        {
+          "diameter_mm": 0.33,
+          "count": 115
+        }
+      ]
+    },
+    "component_holes": {
+      "count": 104,
+      "tools": [
+        {
+          "diameter_mm": 0.3,
+          "count": 10
+        },
+        {
+          "diameter_mm": 0.5,
+          "count": 32
+        },
+        {
+          "diameter_mm": 0.6,
+          "count": 8
+        },
+        {
+          "diameter_mm": 0.65,
+          "count": 4,
+          "type": "NPTH"
+        },
+        {
+          "diameter_mm": 0.8,
+          "count": 3
+        },
+        {
+          "diameter_mm": 1.0,
+          "count": 5
+        },
+        {
+          "diameter_mm": 1.05,
+          "count": 16
+        },
+        {
+          "diameter_mm": 1.1,
+          "count": 16
+        },
+        {
+          "diameter_mm": 1.4,
+          "count": 2
+        },
+        {
+          "diameter_mm": 1.55,
+          "count": 4,
+          "type": "NPTH"
+        },
+        {
+          "diameter_mm": 3.2,
+          "count": 4
+        }
+      ]
+    },
+    "mounting_holes": {
+      "count": 0,
+      "tools": []
+    },
+    "classification_method": "x2_attributes"
+  },
+  "pad_summary": {
+    "smd_apertures": 241,
+    "via_apertures": 692,
+    "heatsink_apertures": 18,
+    "tht_holes": 104,
+    "smd_source": "x2_aperture_function",
+    "smd_ratio": 0.7
+  },
+  "trace_widths": {
+    "unique_widths_mm": [
+      0.2,
+      0.254,
+      0.3,
+      0.4,
+      0.5,
+      0.508,
+      0.6
+    ],
+    "min_trace_mm": 0.2,
+    "max_trace_mm": 0.6,
+    "width_count": 7,
+    "min_feature_mm": 0.125
+  },
+  "component_analysis": {
+    "total_unique": 82,
+    "front_side": 46,
+    "back_side": 32,
+    "component_refs": [
+      "C1",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "D1",
+      "D2",
+      "D3",
+      "FB1",
+      "G***",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "L1",
+      "R1",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R2",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
+      "R28",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "SW1",
+      "SW2",
+      "SW3",
+      "SW4",
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6",
+      "U7",
+      "U8"
+    ],
+    "has_x2_data": true,
+    "pads_per_component": {
+      "C1": 2,
+      "C10": 2,
+      "C11": 2,
+      "C12": 2,
+      "C13": 2,
+      "C14": 2,
+      "C15": 2,
+      "C16": 2,
+      "C17": 2,
+      "C18": 2,
+      "C19": 2,
+      "C2": 2,
+      "C20": 2,
+      "C21": 2,
+      "C22": 2,
+      "C23": 2,
+      "C24": 2,
+      "C25": 2,
+      "C26": 2,
+      "C27": 2,
+      "C28": 2,
+      "C3": 2,
+      "C4": 2,
+      "C5": 2,
+      "C6": 2,
+      "C7": 2,
+      "C8": 2,
+      "C9": 2,
+      "D1": 2,
+      "D2": 2,
+      "D3": 2,
+      "FB1": 2,
+      "H1": 9,
+      "H2": 9,
+      "H3": 9,
+      "H4": 9,
+      "J1": 20,
+      "J2": 20,
+      "J3": 4,
+      "J4": 5,
+      "L1": 2,
+      "R1": 2,
+      "R10": 2,
+      "R11": 2,
+      "R12": 2,
+      "R13": 2,
+      "R14": 2,
+      "R15": 2,
+      "R16": 2,
+      "R17": 2,
+      "R18": 2,
+      "R19": 2,
+      "R2": 2,
+      "R20": 2,
+      "R21": 2,
+      "R22": 2,
+      "R23": 2,
+      "R24": 2,
+      "R25": 2,
+      "R26": 2,
+      "R27": 2,
+      "R28": 2,
+      "R3": 2,
+      "R4": 2,
+      "R5": 2,
+      "R6": 2,
+      "R7": 2,
+      "R8": 2,
+      "R9": 2,
+      "SW1": 4,
+      "SW2": 4,
+      "SW3": 4,
+      "SW4": 4,
+      "U1": 21,
+      "U2": 6,
+      "U3": 5,
+      "U4": 21,
+      "U5": 32,
+      "U6": 14,
+      "U7": 8,
+      "U8": 8
+    },
+    "total_pads": 338
+  },
+  "net_analysis": {
+    "total_unique": 78,
+    "named_nets": 36,
+    "unnamed_nets": 42,
+    "power_nets": [
+      "+3V3",
+      "+3V3A",
+      "GND"
+    ],
+    "signal_nets": [
+      "/BUSY",
+      "/D+",
+      "/D+_PA12",
+      "/D-",
+      "/D-_PA11",
+      "/DIO1",
+      "/HL",
+      "/HR",
+      "/MISO",
+      "/MOSI",
+      "/NRESET",
+      "/NRST",
+      "/NSS_CTS",
+      "/SCK_RTS",
+      "/SEL_L",
+      "/SEL_R",
+      "/SW5",
+      "/SW6",
+      "/SW7",
+      "/SW8",
+      "/SWCLK",
+      "/SWDIO",
+      "/VBAT_SENSE",
+      "/VBUS_SENSE",
+      "/VL",
+      "/VR",
+      "N/C",
+      "OUT",
+      "SH_GND1",
+      "SH_GND2",
+      "VBUS_DATA",
+      "V_BAT",
+      "V_BUS"
+    ],
+    "total_pins": 289
+  },
+  "gerbers": [
+    {
+      "filename": "Dron_Controler-B_Mask.gbs",
+      "layer_type": "B.Mask",
+      "units": "mm",
+      "aperture_count": 0,
+      "flash_count": 0,
+      "draw_count": 9728,
+      "region_count": 178,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Bot",
+        "FilePolarity": "Negative"
+      }
+    },
+    {
+      "filename": "Dron_Controler-B_Paste.gbp",
+      "layer_type": "B.Paste",
+      "units": "mm",
+      "aperture_count": 23,
+      "flash_count": 134,
+      "draw_count": 32,
+      "region_count": 4,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.125
+      },
+      "x2_component_count": 31,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_Controler-B_Silkscreen.gbo",
+      "layer_type": "B.SilkS",
+      "units": "mm",
+      "aperture_count": 5,
+      "flash_count": 0,
+      "draw_count": 14046,
+      "region_count": 1033,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.12
+      },
+      "x2_component_count": 31,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_Controler-Back.gbl",
+      "layer_type": "B.Cu",
+      "units": "mm",
+      "aperture_count": 43,
+      "flash_count": 393,
+      "draw_count": 13646,
+      "region_count": 14,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L4,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 13,
+          "SMDPad": 20,
+          "HeatsinkPad": 2,
+          "ViaPad": 2,
+          "Conductor": 6
+        },
+        "by_function_flashes": {
+          "ComponentPad": 92,
+          "SMDPad": 123,
+          "HeatsinkPad": 5,
+          "ViaPad": 173,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.2,
+          0.254,
+          0.3,
+          0.5,
+          0.508,
+          0.6
+        ],
+        "min_feature_mm": 0.125
+      },
+      "x2_component_count": 43,
+      "x2_net_count": 67,
+      "x2_pin_count": 171
+    },
+    {
+      "filename": "Dron_Controler-Edge_Cuts.gm1",
+      "layer_type": "Edge.Cuts",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 0,
+      "draw_count": 6,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Profile,NP"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "Profile": 1
+        },
+        "by_function_flashes": {
+          "Profile": 0
+        },
+        "min_feature_mm": 0.05
+      }
+    },
+    {
+      "filename": "Dron_Controler-F_Mask.gts",
+      "layer_type": "F.Mask",
+      "units": "mm",
+      "aperture_count": 0,
+      "flash_count": 0,
+      "draw_count": 8324,
+      "region_count": 181,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Top",
+        "FilePolarity": "Negative"
+      }
+    },
+    {
+      "filename": "Dron_Controler-F_Paste.gtp",
+      "layer_type": "F.Paste",
+      "units": "mm",
+      "aperture_count": 14,
+      "flash_count": 118,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.25
+      },
+      "x2_component_count": 38,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_Controler-F_Silkscreen.gto",
+      "layer_type": "F.SilkS",
+      "units": "mm",
+      "aperture_count": 5,
+      "flash_count": 0,
+      "draw_count": 10154,
+      "region_count": 182,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.1
+      },
+      "x2_component_count": 46,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_Controler-Front.gtl",
+      "layer_type": "F.Cu",
+      "units": "mm",
+      "aperture_count": 36,
+      "flash_count": 388,
+      "draw_count": 10924,
+      "region_count": 2,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L1,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "SMDPad": 14,
+          "ComponentPad": 13,
+          "HeatsinkPad": 2,
+          "ViaPad": 2,
+          "Conductor": 5
+        },
+        "by_function_flashes": {
+          "SMDPad": 118,
+          "ComponentPad": 92,
+          "HeatsinkPad": 5,
+          "ViaPad": 173,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.2,
+          0.254,
+          0.3,
+          0.4,
+          0.508
+        ],
+        "min_feature_mm": 0.2
+      },
+      "x2_component_count": 54,
+      "x2_net_count": 52,
+      "x2_pin_count": 168
+    },
+    {
+      "filename": "Dron_Controler-In1_Cu.g1",
+      "layer_type": "In1.Cu",
+      "units": "mm",
+      "aperture_count": 16,
+      "flash_count": 269,
+      "draw_count": 7180,
+      "region_count": 1,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L2,Inr",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 13,
+          "HeatsinkPad": 1,
+          "ViaPad": 2
+        },
+        "by_function_flashes": {
+          "ComponentPad": 92,
+          "HeatsinkPad": 4,
+          "ViaPad": 173
+        },
+        "min_feature_mm": 0.6
+      },
+      "x2_component_count": 16,
+      "x2_net_count": 41,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_Controler-In2_Cu.g2",
+      "layer_type": "In2.Cu",
+      "units": "mm",
+      "aperture_count": 16,
+      "flash_count": 269,
+      "draw_count": 17826,
+      "region_count": 2,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T19:45:30+01:00",
+        "ProjectId": "Dron_Controler,44726f6e-5f43-46f6-9e74-726f6c65722e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L3,Inr",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 13,
+          "HeatsinkPad": 1,
+          "ViaPad": 2
+        },
+        "by_function_flashes": {
+          "ComponentPad": 92,
+          "HeatsinkPad": 4,
+          "ViaPad": 173
+        },
+        "min_feature_mm": 0.6
+      },
+      "x2_component_count": 16,
+      "x2_net_count": 41,
+      "x2_pin_count": 0
+    }
+  ],
+  "drills": [
+    {
+      "filename": "Dron_Controler-NPTH.drl",
+      "type": "NPTH",
+      "units": "mm",
+      "hole_count": 8,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.65,
+          "hole_count": 4,
+          "aper_function": "NonPlated,NPTH,ComponentDrill"
+        },
+        "T2": {
+          "diameter_mm": 1.55,
+          "hole_count": 4,
+          "aper_function": "NonPlated,NPTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        4
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-29T19:45:31+01:00",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
+        "FileFunction": "NonPlated,1,4,NPTH"
+      }
+    },
+    {
+      "filename": "Dron_Controler-PTH.drl",
+      "type": "PTH",
+      "units": "mm",
+      "hole_count": 269,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.3,
+          "hole_count": 58,
+          "aper_function": "Plated,PTH,ViaDrill"
+        },
+        "T2": {
+          "diameter_mm": 0.3,
+          "hole_count": 10,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T3": {
+          "diameter_mm": 0.33,
+          "hole_count": 115,
+          "aper_function": "Plated,PTH,ViaDrill"
+        },
+        "T4": {
+          "diameter_mm": 0.5,
+          "hole_count": 32,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T5": {
+          "diameter_mm": 0.6,
+          "hole_count": 8,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T6": {
+          "diameter_mm": 0.8,
+          "hole_count": 3,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T7": {
+          "diameter_mm": 1.0,
+          "hole_count": 5,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T8": {
+          "diameter_mm": 1.05,
+          "hole_count": 16,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T9": {
+          "diameter_mm": 1.1,
+          "hole_count": 16,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T10": {
+          "diameter_mm": 1.4,
+          "hole_count": 2,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T11": {
+          "diameter_mm": 3.2,
+          "hole_count": 4,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        4
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-29T19:45:31+01:00",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
+        "FileFunction": "Plated,1,4,PTH"
+      }
+    }
+  ],
+  "drill_tools": {
+    "0.65mm": {
+      "diameter_mm": 0.65,
+      "count": 4,
+      "type": "NPTH"
+    },
+    "1.55mm": {
+      "diameter_mm": 1.55,
+      "count": 4,
+      "type": "NPTH"
+    },
+    "0.3mm": {
+      "diameter_mm": 0.3,
+      "count": 68,
+      "type": "PTH"
+    },
+    "0.33mm": {
+      "diameter_mm": 0.33,
+      "count": 115,
+      "type": "PTH"
+    },
+    "0.5mm": {
+      "diameter_mm": 0.5,
+      "count": 32,
+      "type": "PTH"
+    },
+    "0.6mm": {
+      "diameter_mm": 0.6,
+      "count": 8,
+      "type": "PTH"
+    },
+    "0.8mm": {
+      "diameter_mm": 0.8,
+      "count": 3,
+      "type": "PTH"
+    },
+    "1.0mm": {
+      "diameter_mm": 1.0,
+      "count": 5,
+      "type": "PTH"
+    },
+    "1.05mm": {
+      "diameter_mm": 1.05,
+      "count": 16,
+      "type": "PTH"
+    },
+    "1.1mm": {
+      "diameter_mm": 1.1,
+      "count": 16,
+      "type": "PTH"
+    },
+    "1.4mm": {
+      "diameter_mm": 1.4,
+      "count": 2,
+      "type": "PTH"
+    },
+    "3.2mm": {
+      "diameter_mm": 3.2,
+      "count": 4,
+      "type": "PTH"
+    }
+  },
+  "job_file": {
+    "generator": "Pcbnew 10.0.1",
+    "vendor": "KiCad",
+    "creation_date": "2026-12-29T19:45:30+01:00",
+    "board_width_mm": 131.05,
+    "board_height_mm": 66.05,
+    "layer_count": 4,
+    "board_thickness_mm": 1.6002,
+    "finish": "None",
+    "project_name": "Dron_Controler",
+    "design_rules": [
+      {
+        "layers": "Outer",
+        "PadToPad": 0.127,
+        "PadToTrack": 0.127,
+        "TrackToTrack": 0.127,
+        "MinLineWidth": 0.2,
+        "TrackToRegion": 0.2,
+        "RegionToRegion": 0.2
+      },
+      {
+        "layers": "Inner",
+        "PadToPad": 0.0,
+        "PadToTrack": 0.0,
+        "TrackToTrack": 0.127,
+        "TrackToRegion": 0.3,
+        "RegionToRegion": 0.3
+      }
+    ],
+    "expected_files": [
+      {
+        "path": "Dron_Controler-Front.gtl",
+        "function": "Copper,L1,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-In1_Cu.g1",
+        "function": "Copper,L2,Inr",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-In2_Cu.g2",
+        "function": "Copper,L3,Inr",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-Back.gbl",
+        "function": "Copper,L4,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-F_Paste.gtp",
+        "function": "SolderPaste,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-B_Paste.gbp",
+        "function": "SolderPaste,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-F_Silkscreen.gto",
+        "function": "Legend,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-B_Silkscreen.gbo",
+        "function": "Legend,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_Controler-F_Mask.gts",
+        "function": "SolderMask,Top",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Dron_Controler-B_Mask.gbs",
+        "function": "SolderMask,Bot",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Dron_Controler-Edge_Cuts.gm1",
+        "function": "Profile",
+        "polarity": "Positive"
+      }
+    ],
+    "stackup": [
+      {
+        "type": "Legend",
+        "name": "Top Silk Screen"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Top Solder Paste"
+      },
+      {
+        "type": "SolderMask",
+        "name": "Top Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "Copper",
+        "name": "Front",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "Front/In1.Cu",
+        "thickness_mm": 0.4801,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "In1.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "In1.Cu/In2.Cu",
+        "thickness_mm": 0.4801,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "In2.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "In2.Cu/Back",
+        "thickness_mm": 0.4801,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "Back",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "SolderMask",
+        "name": "Bottom Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Bottom Solder Paste"
+      },
+      {
+        "type": "Legend",
+        "name": "Bottom Silk Screen"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "B paste layer: 134 flashes vs 393 copper (34%)",
+      "description": "B-side paste layer has significantly fewer flashes (134) than copper layer (393). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:d5f221ee2ced"
+    },
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "F paste layer: 118 flashes vs 388 copper (30%)",
+      "description": "F-side paste layer has significantly fewer flashes (118) than copper layer (388). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:b0296bf4fc9c"
+    }
+  ],
+  "assessments": [],
+  "summary": {
+    "total_findings": 2,
+    "by_severity": {
+      "error": 0,
+      "warning": 2,
+      "info": 0
+    }
+  },
+  "trust_summary": {
+    "total_findings": 2,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 2,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 2,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "inputs": {
+    "source_files": [
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-B_Mask.gbs",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-B_Paste.gbp",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-B_Silkscreen.gbo",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-Back.gbl",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-Edge_Cuts.gm1",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-F_Mask.gts",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-F_Paste.gtp",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-F_Silkscreen.gto",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-Front.gtl",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-In1_Cu.g1",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-In2_Cu.g2",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-job.gbrjob",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-NPTH.drl",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-PTH.drl"
+    ],
+    "source_hashes": {
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-B_Mask.gbs": "5d247bf0808c109c7c661e37ed1d5ab0b63c55640ac6843cd511244b1d39febe",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-B_Paste.gbp": "3a3163b83a0506e2809f98810ff196edf15a75508bf2f3a80dd248bb2fd756da",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-B_Silkscreen.gbo": "54c9fdb03ad3015d445f0ae66f33105d61755015576216abc8aab5708f904bb6",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-Back.gbl": "4e4ac8569e2e48ead5c037d55b42f2a39baa8810746782a0b710a75f466d9d5a",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-Edge_Cuts.gm1": "73419bd99ca22c9266beee5939a74400cfe6b4c91f30c45544588589f1a6c65c",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-F_Mask.gts": "97e54a7beb6d27ecdf7f9b9a2753712afc23c13bb94911f49d990253fc3ef110",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-F_Paste.gtp": "00c9e684bdd9a496ad74bf5190ec53e670a7bddcc7aab55cb294d97e0edffccf",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-F_Silkscreen.gto": "01dffbfd711af998ba54aebd04ca1cffa2f99defd0db421f9262b7f8cc39ba85",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-Front.gtl": "b82bb93f2e7db0283a6d9cde42c4906f845220767c3190f1eb101ff1804ac1f6",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-In1_Cu.g1": "db97041aaed4cdea0c06a716bcfb4c3453438d3a31820edd122787a1ec14ae70",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-In2_Cu.g2": "741664972f29e904bdd26615b96e4fd1598251e2ae38f12a49ccd31ebf0d1511",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-job.gbrjob": "68bb7bfa52140c48638d42d3e8f8a42219e4af1af205c5f335b99da86a8d6384",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-NPTH.drl": "47363b997356827da08e2d5877d71092d3e3287c727b7b060324c9147d471906",
+      "C:\\Users\\matya\\Desktop\\Dron_Controler\\production\\gerbers\\Dron_Controler-PTH.drl": "17fcbee96c530b6e9beae9341a3add2c91ad4f821c4cdea63035350ba8c10993"
+    },
+    "run_id": "20261229T184532Z-928003",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "audience_summary": {
+    "designer": {
+      "total_findings": 2,
+      "by_severity": {
+        "error": 0,
+        "warning": 2,
+        "info": 0
+      },
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "B paste layer: 134 flashes vs 393 copper (34%)",
+          "description": "B-side paste layer has significantly fewer flashes (134) than copper layer (393). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:d5f221ee2ced"
+        },
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "F paste layer: 118 flashes vs 388 copper (30%)",
+          "description": "F-side paste layer has significantly fewer flashes (118) than copper layer (388). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:b0296bf4fc9c"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 2,
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "B paste layer: 134 flashes vs 393 copper (34%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        },
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "F paste layer: 118 flashes vs 388 copper (30%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 2,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "pass",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "2 warnings across 1 category."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261229T184532Z-928003"
+  }
+}

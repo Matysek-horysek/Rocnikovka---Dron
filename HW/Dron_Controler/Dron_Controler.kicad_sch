@@ -6345,12 +6345,6 @@
 		(uuid "0a34d2c1-4350-4d07-847f-f58fbe6a9b1d")
 	)
 	(junction
-		(at 334.01 203.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a623ca6-30c4-485d-9f00-be23fb9a5291")
-	)
-	(junction
 		(at 275.59 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6693,12 +6687,6 @@
 		(uuid "e54a072c-fe78-4daa-b4ee-d61de8d34ff1")
 	)
 	(junction
-		(at 334.01 240.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f64bc988-a79d-43cb-911c-306d6578841e")
-	)
-	(junction
 		(at 334.01 234.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6777,6 +6765,14 @@
 	(no_connect
 		(at 50.8 241.3)
 		(uuid "cc404111-84aa-430e-9ef3-ef942b56bb44")
+	)
+	(no_connect
+		(at 347.98 240.03)
+		(uuid "d1ce09ab-6122-4896-a4d9-ae7c4373975a")
+	)
+	(no_connect
+		(at 347.98 203.2)
+		(uuid "d2ba2839-f00f-4e90-988b-646b6812d6d0")
 	)
 	(no_connect
 		(at 50.8 254)
@@ -8130,7 +8126,7 @@
 	)
 	(wire
 		(pts
-			(xy 334.01 198.12) (xy 334.01 203.2)
+			(xy 334.01 198.12) (xy 334.01 204.47)
 		)
 		(stroke
 			(width 0)
@@ -9190,7 +9186,7 @@
 	)
 	(wire
 		(pts
-			(xy 334.01 242.57) (xy 334.01 240.03)
+			(xy 334.01 234.95) (xy 334.01 242.57)
 		)
 		(stroke
 			(width 0)
@@ -9497,16 +9493,6 @@
 			(type default)
 		)
 		(uuid "c7345654-9baa-416c-a401-d209ab8432c7")
-	)
-	(wire
-		(pts
-			(xy 334.01 240.03) (xy 347.98 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8c4b84e-3e1e-4a13-94ed-560eb352d0f7")
 	)
 	(wire
 		(pts
@@ -9900,16 +9886,6 @@
 	)
 	(wire
 		(pts
-			(xy 334.01 204.47) (xy 334.01 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e392ff7a-7259-434d-bdbc-ec48eb9dbe98")
-	)
-	(wire
-		(pts
 			(xy 242.57 154.94) (xy 252.73 154.94)
 		)
 		(stroke
@@ -10120,16 +10096,6 @@
 	)
 	(wire
 		(pts
-			(xy 334.01 234.95) (xy 334.01 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1b3945f-3202-48c2-944b-2061d948c240")
-	)
-	(wire
-		(pts
 			(xy 29.21 40.64) (xy 29.21 45.72)
 		)
 		(stroke
@@ -10137,16 +10103,6 @@
 			(type default)
 		)
 		(uuid "f21f7ec6-caae-4fd8-9559-47c3f2143cbe")
-	)
-	(wire
-		(pts
-			(xy 334.01 203.2) (xy 347.98 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2e978ff-1456-476f-b357-eeff52ea7dbf")
 	)
 	(wire
 		(pts
@@ -13380,7 +13336,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "COM-09032"
+		(property "Value" "FJ08K-S"
 			(at 369.57 227.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13391,7 +13347,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "COM-09032:XDCR_COM-09032"
+		(property "Footprint" "HORNET_CTRL:Joystick_FJ08K-S"
 			(at 360.68 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -14215,7 +14171,7 @@
 				)
 			)
 		)
-		(property "Value" "47nF 2kV"
+		(property "Value" "2.2nF 2kV"
 			(at 135.89 140.208 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14508,7 +14464,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "COM-09032"
+		(property "Value" "FJ08K-S"
 			(at 369.57 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14519,7 +14475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "COM-09032:XDCR_COM-09032"
+		(property "Footprint" "HORNET_CTRL:Joystick_FJ08K-S"
 			(at 360.68 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -24166,7 +24122,7 @@
 				)
 			)
 		)
-		(property "Value" "47nF 2kV"
+		(property "Value" "2.2nF 2kV"
 			(at 102.87 244.348 90)
 			(show_name no)
 			(do_not_autoplace no)
