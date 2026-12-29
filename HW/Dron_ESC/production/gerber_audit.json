@@ -15,7 +15,7 @@
     "drill_files": 2,
     "total_holes": 923,
     "total_flashes": 9047,
-    "total_draws": 113248
+    "total_draws": 113959
   },
   "completeness": {
     "found_layers": [
@@ -903,11 +903,11 @@
       "units": "mm",
       "aperture_count": 54,
       "flash_count": 1354,
-      "draw_count": 24210,
+      "draw_count": 24323,
       "region_count": 80,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L6,Bot",
@@ -955,7 +955,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:06+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Soldermask,Bot",
@@ -978,7 +978,7 @@
       "region_count": 8,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Paste,Bot",
@@ -1001,7 +1001,7 @@
       "region_count": 16,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Legend,Bot",
@@ -1024,7 +1024,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:06+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Profile,NP"
@@ -1045,11 +1045,11 @@
       "units": "mm",
       "aperture_count": 48,
       "flash_count": 1329,
-      "draw_count": 20956,
+      "draw_count": 21112,
       "region_count": 80,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:10+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L1,Top",
@@ -1096,7 +1096,7 @@
       "region_count": 0,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:06+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Soldermask,Top",
@@ -1119,7 +1119,7 @@
       "region_count": 8,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Paste,Top",
@@ -1142,7 +1142,7 @@
       "region_count": 867,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Legend,Top",
@@ -1161,11 +1161,11 @@
       "units": "mm",
       "aperture_count": 6,
       "flash_count": 919,
-      "draw_count": 11816,
+      "draw_count": 11899,
       "region_count": 1,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:10+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L2,Inr",
@@ -1192,11 +1192,11 @@
       "units": "mm",
       "aperture_count": 8,
       "flash_count": 919,
-      "draw_count": 14139,
+      "draw_count": 14285,
       "region_count": 18,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:10+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L3,Inr",
@@ -1229,11 +1229,11 @@
       "units": "mm",
       "aperture_count": 9,
       "flash_count": 919,
-      "draw_count": 16680,
-      "region_count": 39,
+      "draw_count": 16803,
+      "region_count": 40,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:10+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L4,Inr",
@@ -1267,11 +1267,11 @@
       "units": "mm",
       "aperture_count": 6,
       "flash_count": 919,
-      "draw_count": 14107,
+      "draw_count": 14197,
       "region_count": 1,
       "x2_attributes": {
         "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
-        "CreationDate": "2026-12-28T22:59:05+01:00",
+        "CreationDate": "2026-12-29T13:07:11+01:00",
         "ProjectId": "Dron_ESC,44726f6e-5f45-4534-932e-6b696361645f,rev?",
         "SameCoordinates": "Original",
         "FileFunction": "Copper,L5,Inr",
@@ -1311,7 +1311,7 @@
         6
       ],
       "x2_attributes": {
-        "CreationDate": "2026-12-28T22:59:07+01:00",
+        "CreationDate": "2026-12-29T13:07:12+01:00",
         "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
         "FileFunction": "NonPlated,1,6,NPTH"
       }
@@ -1348,7 +1348,7 @@
         6
       ],
       "x2_attributes": {
-        "CreationDate": "2026-12-28T22:59:07+01:00",
+        "CreationDate": "2026-12-29T13:07:12+01:00",
         "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
         "FileFunction": "Plated,1,6,PTH"
       }
@@ -1384,7 +1384,7 @@
   "job_file": {
     "generator": "Pcbnew 10.0.1",
     "vendor": "KiCad",
-    "creation_date": "2026-12-28T22:59:06+01:00",
+    "creation_date": "2026-12-29T13:07:11+01:00",
     "board_width_mm": 103.05,
     "board_height_mm": 50.0477,
     "layer_count": 6,
@@ -1663,22 +1663,22 @@
       "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-PTH.drl"
     ],
     "source_hashes": {
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Cu.gbl": "e0a1fd041ee21d55668f5e4a1034a3ff3c8449d72908757a093100e00017ffa2",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Mask.gbs": "70bad3c8578cba856b486f155d163f1c7875631d3850e6a18a53f824e586bd9b",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Paste.gbp": "391b0dae2ae59991a52d5e04b5904f876e0121a607ff637e34fc6909e37baf1c",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Silkscreen.gbo": "f2ac1725bbc473a0f07965b5508070339d82f883cec1ee9b1091fe6358b27e9a",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-Edge_Cuts.gm1": "1c012f0021d1d2135d8e6d761857417c39934746d820fea730f3e54d78b872a9",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Cu.gtl": "ec28f1d7c4a0d6f3b5a4d435324658d6d0275bb8906cc3e83b6e18eecf060369",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Mask.gts": "2c36498426e86db988edef66720435ee352ab808e00173c88cfa1ad0ea58342d",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Paste.gtp": "c345b2ff6090a07b03070fcd242b05e2059f0d001baa017360967d2f6ffe8cea",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Silkscreen.gto": "59a84166cd27b1ed21555c2f4ead62708fc3bdd9eab2cb4df028123daf596b8f",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In1_Cu.g1": "3aa29eec2fffb3a90027e4d2a0adf5c86cd26372ce53daeaa363497b180bf8c5",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In2_Cu.g2": "ebdad70d910d4d3fb11478483030cdfceccc19e26072d8957bcfdc4fcfd6e19f",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In3_Cu.g3": "65727c0842786e7d454348244a9235b2e0d0dc2e3faa4069c491d396dbc5086e",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In4_Cu.g4": "f938ee46483571b8d6e6484e3625038c14935cf59428b2bf6ca8e3af13a92fb0",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-job.gbrjob": "fcef5723f9b63c5846b07d615a43798e7d032fa0f0ce3320f809943e2e8c6744",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-NPTH.drl": "6f8bbab37c3bc27c5561eb254e3620d86741dd8d1ee946c8e8dcc50491c73389",
-      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-PTH.drl": "bb0d20c55212074b537bce5ed7f3604f36d9108384d618a2eb8db2dcd7b45d82"
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Cu.gbl": "b959e66239e1c730ff807439ed634eb950fc2b03aa25a4eec5defb9c6122c722",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Mask.gbs": "65feb03d9f3d2e12afd8c7f2140cfe1940c149988b3de26679b8e01508a93228",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Paste.gbp": "d227614e8fe4801ebe2cdba64299118f275f745026a6285ea8ecd72dcc2d8e7e",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-B_Silkscreen.gbo": "eacd9a5324b747c74a9f477ce1bd0cf82d0a292344fdb84b7079a7c7b18ef0e1",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-Edge_Cuts.gm1": "90e161a7416c36465434547208ed478d241f73f2fcf54074c19987ee23943557",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Cu.gtl": "b46d0b4efd103e3e56beff5f44440164dfce62e0d2644eec3adbba0ad1bf63cc",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Mask.gts": "abb11d6a78df138e11cd7b11e7c34d5e66451cd5274d323d51e7798e0e38634a",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Paste.gtp": "c1c204f640d25f21d2b74cfb88d1e59d7cfdbabead6d7c8ee2b295b54c429737",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-F_Silkscreen.gto": "a6dac4ec9ef1aed0f7bb1fea7ce0e438dd154e9693ccad899b01fada390668c2",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In1_Cu.g1": "881b14946c064bc8e1d3d2fa9d8f7b79245377f41be7aa14387d135a41fe27e6",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In2_Cu.g2": "6fe9a0b69be8998931d4ff7e0c83f4ae81636e6d3984812b4aef216e26abab5f",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In3_Cu.g3": "e5894d2cea55227a68944e189c1b47902d29ae628dfdc7b7dcc70ea06a042405",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-In4_Cu.g4": "147c6f9825adc75f39852b1512a5498ef87ec43de72c8213f3667512507a6a3e",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-job.gbrjob": "cbd8368109f9971a06c4c0f66ba71ddb781deea729154adcd6d493da834b4e32",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-NPTH.drl": "4f4467aea5f104f372859a1b57485417f347f29cb3f885858b5dc7a1e54ac38d",
+      "C:\\Users\\matya\\Desktop\\Dron_ESC\\production\\gerbers\\Dron_ESC-PTH.drl": "1e8f8f04bc7fcfd6363bb6b8a1150c0377c1362166a4c543fc3c898d67b5c7b8"
     },
     "run_id": "20261228T174530Z-dedec5",
     "config_hash": null,
