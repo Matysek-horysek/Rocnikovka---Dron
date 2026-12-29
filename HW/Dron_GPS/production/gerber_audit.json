@@ -1,0 +1,965 @@
+{
+  "analyzer_type": "gerber",
+  "schema_version": "1.4.0",
+  "directory": "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers",
+  "generator": "Pcbnew 10.0.1",
+  "layer_count": 4,
+  "board_dimensions": {
+    "width_mm": 40.1,
+    "height_mm": 40.1,
+    "area_mm2": 1608.0,
+    "source": "gbrjob"
+  },
+  "statistics": {
+    "gerber_files": 11,
+    "drill_files": 2,
+    "total_holes": 78,
+    "total_flashes": 571,
+    "total_draws": 9142
+  },
+  "completeness": {
+    "found_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS",
+      "In1.Cu",
+      "In2.Cu"
+    ],
+    "expected_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS",
+      "In1.Cu",
+      "In2.Cu"
+    ],
+    "missing": [],
+    "extra": [],
+    "has_pth_drill": true,
+    "has_npth_drill": true,
+    "complete": true,
+    "source": "gbrjob"
+  },
+  "alignment": {
+    "aligned": true,
+    "issues": [],
+    "layer_extents": {
+      "B.Cu": {
+        "width": 38.0,
+        "height": 38.0
+      },
+      "B.Mask": {
+        "width": 32.0,
+        "height": 32.0
+      },
+      "B.Paste": {
+        "width": 26.545,
+        "height": 25.694
+      },
+      "B.SilkS": {
+        "width": 38.0,
+        "height": 38.0
+      },
+      "Edge.Cuts": {
+        "width": 40.0,
+        "height": 40.0
+      },
+      "F.Cu": {
+        "width": 38.0,
+        "height": 38.0
+      },
+      "F.Mask": {
+        "width": 32.0,
+        "height": 32.0
+      },
+      "F.Paste": {
+        "width": 19.46,
+        "height": 20.835
+      },
+      "F.SilkS": {
+        "width": 38.0,
+        "height": 38.0
+      },
+      "In1.Cu": {
+        "width": 38.0,
+        "height": 38.0
+      },
+      "In2.Cu": {
+        "width": 38.0,
+        "height": 38.0
+      },
+      "drill_NPTH": {
+        "width": 32.0,
+        "height": 32.0
+      },
+      "drill_PTH": {
+        "width": 35.0,
+        "height": 35.0
+      }
+    }
+  },
+  "drill_classification": {
+    "vias": {
+      "count": 74,
+      "tools": [
+        {
+          "diameter_mm": 0.3,
+          "count": 74
+        }
+      ]
+    },
+    "component_holes": {
+      "count": 0,
+      "tools": []
+    },
+    "mounting_holes": {
+      "count": 4,
+      "tools": [
+        {
+          "diameter_mm": 3.2,
+          "count": 4,
+          "type": "NPTH"
+        }
+      ]
+    },
+    "classification_method": "x2_attributes"
+  },
+  "pad_summary": {
+    "smd_apertures": 81,
+    "via_apertures": 296,
+    "heatsink_apertures": 0,
+    "tht_holes": 0,
+    "smd_source": "x2_aperture_function",
+    "smd_ratio": 1.0
+  },
+  "trace_widths": {
+    "unique_widths_mm": [
+      0.2,
+      0.254,
+      0.508
+    ],
+    "min_trace_mm": 0.2,
+    "max_trace_mm": 0.508,
+    "width_count": 3,
+    "min_feature_mm": 0.2
+  },
+  "component_analysis": {
+    "total_unique": 26,
+    "front_side": 6,
+    "back_side": 20,
+    "component_refs": [
+      "3V3",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "D1",
+      "D2",
+      "G1",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "IC1",
+      "J1",
+      "Q1",
+      "R1",
+      "R2",
+      "RX1",
+      "SAFEBOOT_N1",
+      "TX1",
+      "U1",
+      "U2"
+    ],
+    "has_x2_data": true,
+    "pads_per_component": {
+      "3V3": 1,
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "C4": 2,
+      "C5": 2,
+      "C6": 2,
+      "C7": 2,
+      "C8": 2,
+      "D1": 2,
+      "D2": 2,
+      "G1": 1,
+      "H1": 1,
+      "H2": 1,
+      "H3": 1,
+      "H4": 1,
+      "IC1": 5,
+      "J1": 8,
+      "Q1": 3,
+      "R1": 2,
+      "R2": 2,
+      "RX1": 1,
+      "SAFEBOOT_N1": 1,
+      "TX1": 1,
+      "U1": 20,
+      "U2": 16
+    },
+    "total_pads": 85
+  },
+  "net_analysis": {
+    "total_unique": 20,
+    "named_nets": 8,
+    "unnamed_nets": 12,
+    "power_nets": [
+      "+3V3_GPS",
+      "+5V",
+      "GND"
+    ],
+    "signal_nets": [
+      "/GPS_RX",
+      "/GPS_TX",
+      "/SCL_CMPS",
+      "/SDA_CMPS",
+      "N/C"
+    ],
+    "total_pins": 80
+  },
+  "gerbers": [
+    {
+      "filename": "Dron_GPS-B_Cu.gbl",
+      "layer_type": "B.Cu",
+      "units": "mm",
+      "aperture_count": 16,
+      "flash_count": 133,
+      "draw_count": 3087,
+      "region_count": 3,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:44+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L4,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "SMDPad": 12,
+          "ViaPad": 1,
+          "Conductor": 3
+        },
+        "by_function_flashes": {
+          "SMDPad": 59,
+          "ViaPad": 74,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.2,
+          0.254,
+          0.508
+        ],
+        "min_feature_mm": 0.2
+      },
+      "x2_component_count": 20,
+      "x2_net_count": 16,
+      "x2_pin_count": 58
+    },
+    {
+      "filename": "Dron_GPS-B_Mask.gbs",
+      "layer_type": "B.Mask",
+      "units": "mm",
+      "aperture_count": 13,
+      "flash_count": 63,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Bot",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.204
+      },
+      "x2_component_count": 24,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_GPS-B_Paste.gbp",
+      "layer_type": "B.Paste",
+      "units": "mm",
+      "aperture_count": 10,
+      "flash_count": 54,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.3
+      },
+      "x2_component_count": 15,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_GPS-B_Silkscreen.gbo",
+      "layer_type": "B.SilkS",
+      "units": "mm",
+      "aperture_count": 17,
+      "flash_count": 63,
+      "draw_count": 614,
+      "region_count": 2,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.1
+      },
+      "x2_component_count": 24,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_GPS-Edge_Cuts.gm1",
+      "layer_type": "Edge.Cuts",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 0,
+      "draw_count": 8,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Profile,NP"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "Profile": 1
+        },
+        "by_function_flashes": {
+          "Profile": 0
+        },
+        "min_feature_mm": 0.1
+      }
+    },
+    {
+      "filename": "Dron_GPS-F_Cu.gtl",
+      "layer_type": "F.Cu",
+      "units": "mm",
+      "aperture_count": 6,
+      "flash_count": 96,
+      "draw_count": 1501,
+      "region_count": 1,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:44+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L1,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "SMDPad": 3,
+          "ViaPad": 1,
+          "Conductor": 2
+        },
+        "by_function_flashes": {
+          "SMDPad": 22,
+          "ViaPad": 74,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.2,
+          0.508
+        ],
+        "min_feature_mm": 0.2
+      },
+      "x2_component_count": 2,
+      "x2_net_count": 12,
+      "x2_pin_count": 22
+    },
+    {
+      "filename": "Dron_GPS-F_Mask.gts",
+      "layer_type": "F.Mask",
+      "units": "mm",
+      "aperture_count": 3,
+      "flash_count": 6,
+      "draw_count": 80,
+      "region_count": 20,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Top",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.475
+      },
+      "x2_component_count": 6,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_GPS-F_Paste.gtp",
+      "layer_type": "F.Paste",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 2,
+      "draw_count": 320,
+      "region_count": 80,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.475
+      },
+      "x2_component_count": 2,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_GPS-F_Silkscreen.gto",
+      "layer_type": "F.SilkS",
+      "units": "mm",
+      "aperture_count": 7,
+      "flash_count": 6,
+      "draw_count": 286,
+      "region_count": 20,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.12
+      },
+      "x2_component_count": 6,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_GPS-In1_Cu.g1",
+      "layer_type": "In1.Cu",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 74,
+      "draw_count": 649,
+      "region_count": 1,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:44+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L2,Inr",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ViaPad": 1
+        },
+        "by_function_flashes": {
+          "ViaPad": 74
+        },
+        "min_feature_mm": 0.6
+      },
+      "x2_component_count": 0,
+      "x2_net_count": 8,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Dron_GPS-In2_Cu.g2",
+      "layer_type": "In2.Cu",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 74,
+      "draw_count": 2597,
+      "region_count": 1,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-29T18:32:44+01:00",
+        "ProjectId": "Dron_GPS,44726f6e-5f47-4505-932e-6b696361645f,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L3,Inr",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ViaPad": 1
+        },
+        "by_function_flashes": {
+          "ViaPad": 74
+        },
+        "min_feature_mm": 0.6
+      },
+      "x2_component_count": 0,
+      "x2_net_count": 8,
+      "x2_pin_count": 0
+    }
+  ],
+  "drills": [
+    {
+      "filename": "Dron_GPS-NPTH.drl",
+      "type": "NPTH",
+      "units": "mm",
+      "hole_count": 4,
+      "tools": {
+        "T1": {
+          "diameter_mm": 3.2,
+          "hole_count": 4,
+          "aper_function": "NonPlated,NPTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        4
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
+        "FileFunction": "NonPlated,1,4,NPTH"
+      }
+    },
+    {
+      "filename": "Dron_GPS-PTH.drl",
+      "type": "PTH",
+      "units": "mm",
+      "hole_count": 74,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.3,
+          "hole_count": 74,
+          "aper_function": "Plated,PTH,ViaDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        4
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-29T18:32:45+01:00",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
+        "FileFunction": "Plated,1,4,PTH"
+      }
+    }
+  ],
+  "drill_tools": {
+    "3.2mm": {
+      "diameter_mm": 3.2,
+      "count": 4,
+      "type": "NPTH"
+    },
+    "0.3mm": {
+      "diameter_mm": 0.3,
+      "count": 74,
+      "type": "PTH"
+    }
+  },
+  "job_file": {
+    "generator": "Pcbnew 10.0.1",
+    "vendor": "KiCad",
+    "creation_date": "2026-12-29T18:32:45+01:00",
+    "board_width_mm": 40.1,
+    "board_height_mm": 40.1,
+    "layer_count": 4,
+    "board_thickness_mm": 1.6,
+    "finish": "None",
+    "project_name": "Dron_GPS",
+    "design_rules": [
+      {
+        "layers": "Outer",
+        "PadToPad": 0.2,
+        "PadToTrack": 0.2,
+        "TrackToTrack": 0.2,
+        "MinLineWidth": 0.2,
+        "TrackToRegion": 0.2,
+        "RegionToRegion": 0.2
+      },
+      {
+        "layers": "Inner",
+        "PadToPad": 0.2,
+        "PadToTrack": 0.2,
+        "TrackToTrack": 0.2,
+        "TrackToRegion": 0.2,
+        "RegionToRegion": 0.2
+      }
+    ],
+    "expected_files": [
+      {
+        "path": "Dron_GPS-F_Cu.gtl",
+        "function": "Copper,L1,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-In1_Cu.g1",
+        "function": "Copper,L2,Inr",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-In2_Cu.g2",
+        "function": "Copper,L3,Inr",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-B_Cu.gbl",
+        "function": "Copper,L4,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-F_Paste.gtp",
+        "function": "SolderPaste,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-B_Paste.gbp",
+        "function": "SolderPaste,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-F_Silkscreen.gto",
+        "function": "Legend,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-B_Silkscreen.gbo",
+        "function": "Legend,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Dron_GPS-F_Mask.gts",
+        "function": "SolderMask,Top",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Dron_GPS-B_Mask.gbs",
+        "function": "SolderMask,Bot",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Dron_GPS-Edge_Cuts.gm1",
+        "function": "Profile",
+        "polarity": "Positive"
+      }
+    ],
+    "stackup": [
+      {
+        "type": "Legend",
+        "name": "Top Silk Screen"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Top Solder Paste"
+      },
+      {
+        "type": "SolderMask",
+        "name": "Top Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "Copper",
+        "name": "F.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "F.Cu/In1.Cu",
+        "thickness_mm": 0.1,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "In1.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "In1.Cu/In2.Cu",
+        "thickness_mm": 1.24,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "In2.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "In2.Cu/B.Cu",
+        "thickness_mm": 0.1,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "B.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "SolderMask",
+        "name": "Bottom Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Bottom Solder Paste"
+      },
+      {
+        "type": "Legend",
+        "name": "Bottom Silk Screen"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "B paste layer: 54 flashes vs 133 copper (41%)",
+      "description": "B-side paste layer has significantly fewer flashes (54) than copper layer (133). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:505cc98e1afe"
+    },
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "F paste layer: 2 flashes vs 96 copper (2%)",
+      "description": "F-side paste layer has significantly fewer flashes (2) than copper layer (96). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:6fa92164a0d5"
+    }
+  ],
+  "assessments": [],
+  "summary": {
+    "total_findings": 2,
+    "by_severity": {
+      "error": 0,
+      "warning": 2,
+      "info": 0
+    }
+  },
+  "trust_summary": {
+    "total_findings": 2,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 2,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 2,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "inputs": {
+    "source_files": [
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Cu.gbl",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Mask.gbs",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Paste.gbp",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Silkscreen.gbo",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-Edge_Cuts.gm1",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Cu.gtl",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Mask.gts",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Paste.gtp",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Silkscreen.gto",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-In1_Cu.g1",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-In2_Cu.g2",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-job.gbrjob",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-NPTH.drl",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-PTH.drl"
+    ],
+    "source_hashes": {
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Cu.gbl": "a2a0f3702b516f34a22d3d24e324776ca369fecd8777bc272eb941933e75a2da",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Mask.gbs": "55510742e5bcf00ed009338816dd2ea5988dd8cdb07504c770433aa0bec1864c",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Paste.gbp": "2bba17f84b0d1bfda908144469012c3c51705daea79e33407310b9473d84a694",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-B_Silkscreen.gbo": "d4c417e92254f02ad6eeaf095a878127527ca2b4a0b41c82813062dd326ee043",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-Edge_Cuts.gm1": "9bd70ae9e04f28c35f3ad4a7d65a4fb5f6f48e47fd9afc1d2282ba9a814e24ae",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Cu.gtl": "16c6f0eaf362538701b90514738ef2e8ecba99df319a2a5abb9da176ee3713cc",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Mask.gts": "f1b4ab540ade260837f236eff585e00c0a55367da6bf8721ca3049bb884f0c02",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Paste.gtp": "a9fe159dec9f37eecdb0b03c64f2808af8aaaedc9bb833eaf44d1344cec1fa9d",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-F_Silkscreen.gto": "a4f5a1790fc7d4284b1ece630e3232098bde01e9fde358ae52f8ebb7fb60e1b6",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-In1_Cu.g1": "ed169f98e0d8fcbf1086c54aff4269eccf6ce3ee7091d882ff5a760f86763eea",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-In2_Cu.g2": "a18eb372caff681e94f55ba465f3a3d1c171fc249a046b6f9976d3f1092ea960",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-job.gbrjob": "1aa175539e5b30c11ba10cb2635d3d9d9ba8da20f04a6d3a402b8b70d4a97e46",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-NPTH.drl": "d07e3f2f01693edbfd0d62f6854bf330ce8dd036b623d7cb125e60fd989f92fb",
+      "C:\\Users\\matya\\Desktop\\Dron_GPS\\production\\gerbers\\Dron_GPS-PTH.drl": "a9835af3c3ca1ae011fbdfe02f06c8735c485da7f9dbd0cb1d82a9fd7a6dd908"
+    },
+    "run_id": "20261229T172641Z-18b144",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "audience_summary": {
+    "designer": {
+      "total_findings": 2,
+      "by_severity": {
+        "error": 0,
+        "warning": 2,
+        "info": 0
+      },
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "B paste layer: 54 flashes vs 133 copper (41%)",
+          "description": "B-side paste layer has significantly fewer flashes (54) than copper layer (133). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:505cc98e1afe"
+        },
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "F paste layer: 2 flashes vs 96 copper (2%)",
+          "description": "F-side paste layer has significantly fewer flashes (2) than copper layer (96). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:6fa92164a0d5"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 2,
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "B paste layer: 54 flashes vs 133 copper (41%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        },
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "F paste layer: 2 flashes vs 96 copper (2%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 2,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "pass",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "2 warnings across 1 category."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261229T172641Z-18b144"
+  }
+}
