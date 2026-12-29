@@ -1,0 +1,25 @@
+﻿RefDes;Hodnota;Strana;X [mm];Y [mm];Rotace KiCad [°];Co hledat;Poloha při pohledu na danou stranu (B = zrcadleně);Pad 1 X [mm];Pad 1 Y [mm];Síť padu 1;Značka viditelná po osazení;Co zkontrolovat;Hotovo
+D1;B340A;B;172.9;53.3;0.0;katoda (pad 1);vpravo;170.9;53.3;Net-(D1-K);ANO, čára na konci s katodou;"proužek k cívce L1; pad 1 = Net-(D1-K)";
+D2;B340A;F;147.220124;80.125884;90.0;katoda (pad 1);dole;147.220124;82.125884;+5V_SYS;ANO;"proužek dolů, k D3; pad 1 = +5V_SYS";
+D3;B340A;F;147.220124;87.525884;-90.0;katoda (pad 1);nahoře;147.220124;85.525884;+5V_SYS;ANO;"proužek nahoru, k D2; pad 1 = +5V_SYS";
+D4;SMF18A;B;187.1;57.45;90.0;katoda (pad 1);dole;187.1;58.9;+BATT;ANO;"proužek na +BATT; obrácená TVS zkratuje baterii přes propustný směr";
+D5;LED;B;155.9;45.69;0.0;katoda (pad 1);vpravo;155.025;45.69;GND;ANO, uzavřený konec rámečku;"katoda na GND; značení LED ověřit multimetrem";
+D6;LED;F;160.68;88.935;90.0;katoda (pad 1);dole;160.68;89.81;GND;ANO, uzavřený konec rámečku;"katoda na GND; značení LED ověřit multimetrem";
+D8;LED;F;159.600607;46.192727;-90.0;katoda (pad 1);nahoře;159.600607;45.317727;GND;ANO, uzavřený konec rámečku;"katoda na GND; značení LED ověřit multimetrem";
+D9;LED;F;157.599309;46.183493;-90.0;katoda (pad 1);nahoře;157.599309;45.308493;GND;ANO, uzavřený konec rámečku;"katoda na GND; značení LED ověřit multimetrem";
+D10;1N4148W;B;159.4;87.2;0.0;katoda (pad 1);vpravo;157.75;87.2;Net-(BZ1-+);ANO;proužek na kladný pól bzučáku;
+D7;BAT54S;F;145.3425;68.169586;0.0;pin 1 (GND);nahoře vlevo;144.405;67.219586;GND;ANO, trojúhelník;"SOT-23 jde osadit jen jedním směrem; ověřit kód BAT54S, ne BAT54/A/C";
+Q1;BC847B;B;168.5375;79.44;180.0;pin 1 (báze);nahoře vlevo;169.475;78.49;Net-(Q1-B);ANO, trojúhelník;"SOT-23 jde osadit jen jedním směrem; ověřit kód BC847B";
+U1;TPS54331D;B;173.158028;59.71304;180.0;pin 1 (BOOT);nahoře vlevo;175.628028;57.80804;Net-(U1-BOOT);ANO, tečka vedle pinu 1;"tečka na pouzdře; pin 2 = +BATT";
+U2;STM32F405RGTx;F;159.83;58.885;0.0;pin 1 (VBAT);nahoře vlevo;154.155;55.135;+3V3;ANO, trojúhelník u rohu;"tečka pouzdra do rohu s trojúhelníkem; mostíky mezi vývody (rozteč 0,5 mm)";
+U3;W25Q128JVS;B;182.7875;75.605;180.0;pin 1 (CS);nahoře vlevo;186.375;73.7;/FC_Core/FLASH_CS;ANO, trojúhelník;"tečka na pouzdře; pouzdro 208 mil, ne 150 mil";
+U4;USBLC6-2SC6;F;178.8375;75.16;180.0;pin 1;dole vpravo;179.975;76.11;/FC_Core/USB_D-_CON;ANO, trojúhelník;"SOT-23-6 jde otočit o 180°; pin 2 GND, pin 5 +5V_USB";
+U5;ICM-42688-P;F;160.205;72.21;0.0;pin 1;nahoře vlevo;159.04;71.46;/SPI1_MISO;ANO, tečka vedle pouzdra;"tečka na pouzdře k tečce na desce; po zapájení není na spoje vidět";
+U6;BMP280;B;179.175;81.6;180.0;pin 1;nahoře vlevo;180.15;80.8;GND;ANO, malý trojúhelník;"číslování je po směru hodin; neucpat otvor ve víčku tavidlem ani čisticím prostředkem";
+U7;E28-2G4M12SX;F;178.68;62.36;90.0;pin 1 (VCC);dole vlevo;178.68;62.36;+3V3;NE, chybí značka pinu 1;orientaci dává obrys: řady padů blíž levému okraji, konektor IPEX vpravo nahoře u pinu 8;
+IC1;RT9080-33GJ5;F;154.520124;85.225884;0.0;pin 1 (VIN);nahoře vlevo;153.270124;84.285884;+5V_SYS;ANO, čára nad pinem 1;SOT-23-5 jde osadit jen jedním směrem (3 a 2 vývody);
+J1;J_ESC;B;181.725;45.25;0.0;pin 1 (+BATT);dole vpravo;177.35;47.1;+BATT;ANO, krátká čára u pinu 1;"otvor pro kabel k horní hraně; pin 2 GND; názvy pinů na desce nejsou";
+J2;Conn_01x06;B;187.075;88.75;180.0;pin 1 (+5V_SYS);nahoře vlevo;190.2;86.9;+5V_SYS;ANO, krátká čára u pinu 1;"otvor pro kabel k dolní hraně; názvy pinů na desce nejsou";
+J3;Conn_01x05;B;166.72;88.7;-90.0;pin 1 (+3V3);vpravo;166.72;88.7;+3V3;"ANO, roh rámečku na B; na F jen čtvercový pad";"pořadí 3V3, SWCLK, GND, SWDIO, NRST; názvy pinů na desce nejsou";
+J4;USB_C_Receptacle_USB2.0_16P;F;190.82;75.38;90.0;pad A1 (GND);dole vlevo;187.14;78.58;GND;není potřeba;"ústí USB ven do výřezu desky; prohlédnout mostíky mezi pady";
+BZ1;Buzzer;B;155.6;79.5;0.0;pin 1 (+);vpravo;155.6;79.5;Net-(BZ1-+);NE, znak + je pod tělem;"pin 1 = čtvercový pad, viditelný i z F strany; delší vývod je +";

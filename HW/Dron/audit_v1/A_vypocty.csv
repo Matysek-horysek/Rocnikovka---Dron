@@ -1,0 +1,90 @@
+oblast;polozka;hodnota;jednotka;poznamka
+U1 FB;Vout nom;4.963;V;Vref 0,772/0,8/0,828 V (DS 6.5), R 1 %
+U1 FB;Vout min;4.710;V;Vref 0,772/0,8/0,828 V (DS 6.5), R 1 %
+U1 FB;Vout max;5.224;V;Vref 0,772/0,8/0,828 V (DS 6.5), R 1 %
+U1 UVLO;Vstart/Vstop typ;7.01/6.02;V;uzlova rovnice, proudy 1 a 4 uA
+U1 UVLO;Vstart/Vstop max prah;7.60/6.60;V;uzlova rovnice, proudy 1 a 4 uA
+U1 EN;V(EN) pri VIN=16.8;3.09;V;abs max 6 V
+U1 EN;V(EN) pri VIN=29.2;5.20;V;abs max 6 V
+U1 SS;tss 10nF;4.0;ms;DS rov. 3, povoleno 1-10 ms
+L1;zvlneni nom 14,8V;0.854;A pp;hranice CCM 0.43 A
+L1;zvlneni nom 16,8V;0.906;A pp;hranice CCM 0.45 A
+L1;zvlneni nejhorsi 16,8V L-20% f min;1.416;A pp;hranice CCM 0.71 A
+U1;ton pri 16,8V;522;ns;min on-time max 130 ns
+C8/C9;zvlneni Vout pri C=36uF;5.5;mVpp;
+U1 teplo;Pd / dT pri 0.3 A;0.043 W / 5;K;Rds 150 mOhm, RthJA 116,3 (JEDEC)
+D1 teplo;Pd pri 0.3 A;0.105;W;VF 0,5 V max
+U1 teplo;Pd / dT pri 0.6 A;0.079 W / 9;K;Rds 150 mOhm, RthJA 116,3 (JEDEC)
+D1 teplo;Pd pri 0.6 A;0.211;W;VF 0,5 V max
+U1 teplo;Pd / dT pri 1 A;0.140 W / 16;K;Rds 150 mOhm, RthJA 116,3 (JEDEC)
+D1 teplo;Pd pri 1 A;0.351;W;VF 0,5 V max
+U1 teplo;Pd / dT pri 2 A;0.354 W / 41;K;Rds 150 mOhm, RthJA 116,3 (JEDEC)
+D1 teplo;Pd pri 2 A;0.702;W;VF 0,5 V max
+U1 teplo;Pd / dT pri 3 A;0.658 W / 77;K;Rds 150 mOhm, RthJA 116,3 (JEDEC)
+D1 teplo;Pd pri 3 A;1.054;W;VF 0,5 V max
+smycka osazeno 29,4k/1n/47p;C=94uF I=0,3A;fc 9.7 kHz / PM 56;deg;GM 29.7 dB
+smycka osazeno 29,4k/1n/47p;C=94uF I=3A;fc 9.6 kHz / PM 62;deg;GM 29.8 dB
+smycka osazeno 29,4k/1n/47p;C=75uF I=0,3A;fc 11.7 kHz / PM 59;deg;GM 27.6 dB
+smycka osazeno 29,4k/1n/47p;C=75uF I=3A;fc 11.6 kHz / PM 65;deg;GM 27.7 dB
+smycka osazeno 29,4k/1n/47p;C=54uF I=0,3A;fc 15.5 kHz / PM 63;deg;GM 24.6 dB
+smycka osazeno 29,4k/1n/47p;C=54uF I=3A;fc 15.4 kHz / PM 69;deg;GM 24.6 dB
+smycka osazeno 29,4k/1n/47p;C=45uF I=0,3A;fc 18.3 kHz / PM 64;deg;GM 22.9 dB
+smycka osazeno 29,4k/1n/47p;C=45uF I=3A;fc 18.2 kHz / PM 70;deg;GM 22.9 dB
+smycka osazeno 29,4k/1n/47p;C=36uF I=0,3A;fc 22.4 kHz / PM 64;deg;GM 20.8 dB
+smycka osazeno 29,4k/1n/47p;C=36uF I=3A;fc 22.3 kHz / PM 71;deg;GM 20.9 dB
+smycka osazeno 29,4k/1n/47p;C=28uF I=0,3A;fc 28.4 kHz / PM 64;deg;GM 18.5 dB
+smycka osazeno 29,4k/1n/47p;C=28uF I=3A;fc 28.2 kHz / PM 70;deg;GM 18.7 dB
+smycka osazeno 29,4k/1n/47p;C=20uF I=0,3A;fc 38.8 kHz / PM 61;deg;GM 15.5 dB
+smycka osazeno 29,4k/1n/47p;C=20uF I=3A;fc 38.5 kHz / PM 67;deg;GM 15.7 dB
+smycka osazeno 29,4k/1n/47p;worst-case PM;41;deg;fc=5.7 kHz C=112uF gm x0.7 gps x0.8, fc rozsah 5.3-44.2 kHz, min GM 11.5 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=94uF I=0,3A;fc 14.7 kHz / PM 77;deg;GM 26.7 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=94uF I=3A;fc 14.6 kHz / PM 80;deg;GM 26.7 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=75uF I=0,3A;fc 18.2 kHz / PM 75;deg;GM 24.5 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=75uF I=3A;fc 18.2 kHz / PM 78;deg;GM 24.5 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=54uF I=0,3A;fc 24.9 kHz / PM 70;deg;GM 21.3 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=54uF I=3A;fc 24.9 kHz / PM 74;deg;GM 21.4 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=45uF I=0,3A;fc 29.5 kHz / PM 67;deg;GM 19.6 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=45uF I=3A;fc 29.4 kHz / PM 71;deg;GM 19.7 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=36uF I=0,3A;fc 36.1 kHz / PM 62;deg;GM 17.5 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=36uF I=3A;fc 35.9 kHz / PM 66;deg;GM 17.6 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=28uF I=0,3A;fc 44.8 kHz / PM 56;deg;GM 15.2 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=28uF I=3A;fc 44.6 kHz / PM 60;deg;GM 15.3 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=20uF I=0,3A;fc 58.9 kHz / PM 48;deg;GM 12.1 dB
+smycka TI tabulka 49,9k/4,7n/39p;C=20uF I=3A;fc 58.7 kHz / PM 52;deg;GM 12.3 dB
+smycka TI tabulka 49,9k/4,7n/39p;worst-case PM;39;deg;fc=63.8 kHz C=28uF gm x1.3 gps x1.2, fc rozsah 6.9-67.8 kHz, min GM 8.0 dB
+smycka TI;fco z rov. 26 pro 54 uF;16.8;kHz;doporuceny strop 25 kHz
+smycka TI;fz / fp osazeno;5413 / 115179;Hz;rov. 18, 19
++3V3;soucet max;187;mA;{'STM32_max85C': 102, 'ADC3x': 4.8, 'SX1280_TX': 45, 'flash': 25, 'IMU': 0.9, 'BMP280': 1.1, 'I2C_pullup': 3, 'LED': 5}
+IC1;baterie max;Vin 4.84 V, rezerva 1.47 V, Pd 0.29 W, dT 29-54;K;RT9080 dropout max 0,53 V @600 mA, AP2112K 0,20 V max @300 mA, RthJA 184
+IC1;USB 5,25V;Vin 4.95 V, rezerva 1.58 V, Pd 0.31 W, dT 31-58;K;RT9080 dropout max 0,53 V @600 mA, AP2112K 0,20 V max @300 mA, RthJA 184
+IC1;USB 4,75V;Vin 4.35 V, rezerva 0.98 V, Pd 0.20 W, dT 20-37;K;RT9080 dropout max 0,53 V @600 mA, AP2112K 0,20 V max @300 mA, RthJA 184
+IC1;USB 4,40V (nejhorsi hub);Vin 4.00 V, rezerva 0.63 V, Pd 0.13 W, dT 13-25;K;RT9080 dropout max 0,53 V @600 mA, AP2112K 0,20 V max @300 mA, RthJA 184
+cesta;+BATT 0,508 B.Cu 35um;1.46 / 1.99;A;IPC-2221 pri +10/+20 K (vlastni skript, pcb-toolkit chybi)
+cesta;+5V 0,762 In2 35um;0.98 / 1.33;A;IPC-2221 pri +10/+20 K (vlastni skript, pcb-toolkit chybi)
+cesta;+5V 0,762 In2 15,2um (0,5 oz);0.54 / 0.73;A;IPC-2221 pri +10/+20 K (vlastni skript, pcb-toolkit chybi)
+cesta;+5V_SYS 0,508 In2 15,2um;0.40 / 0.54;A;IPC-2221 pri +10/+20 K (vlastni skript, pcb-toolkit chybi)
+cesta;VBAT sense 0,127 In2 15,2um;0.15 / 0.20;A;IPC-2221 pri +10/+20 K (vlastni skript, pcb-toolkit chybi)
+hot loop;plocha pres C2 / C3;50 / 37;mm2;stredy plosek
+odpor;R J1.1-U1.2;23.5;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R J1.1-D4.1;17.9;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R L1.2-C8.1;0.86;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R L1.2-D3.2;36.2;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R L1.2-TP9;5.25;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R D3.1-J2.1;40.6;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R D3.1-IC1.1;0.76;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R J4.B9-D2.2;41.8;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R +3V3 IC1.5-U2.19;12.2;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R +3V3 IC1.5-U2.48;25.8;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U1.7;2.37;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-D1.2;1.36;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-J2.2;2.2;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-IC1.2;3.7;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U2.18;4.69;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U2.63;3.21;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U2.12;27.2;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U7.2;2.39;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U7.8;1.74;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U3.4;5.27;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U6.1;3.72;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-U5.6;2.9;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
+odpor;R GND J1.2-C33.2;2.7;mOhm;raster 0,1 mm, 35 um, 20 C, +-15 %
