@@ -1,0 +1,8 @@
+﻿RefDes;Hodnota;Strana;X [mm];Y [mm];Rotace KiCad [°];Co hledat;Poloha při pohledu na danou stranu (B = zrcadleně);Pad 1 X [mm];Pad 1 Y [mm];Síť padu 1;Značka viditelná po osazení;Co zkontrolovat;Hotovo
+U1;SAM-M10Q;F;117.0;82.5;0.0;pin 1 (GND);levý sloupec, nahoře;110.4;78.7;GND;"ANO, tečka vlevo vedle pinu 1 (108,5; 78,7), mimo tělo modulu";"pin 1 najít na spodku modulu podle datasheetu str. 16 (zkosený roh mezi piny 1 a 20); keramická anténa nahoru; po zapájení změřit zkrat +3V3-GND";
+U2;QMC5883L;B;110.225;93.525;180.0;pin 1 (SCL);levá řada, nahoře;111.5;92.775;/SCL_CMPS;ANO, trojúhelník vlevo od pinu 1;"tečka na pouzdře (nad textem 5883) k levému hornímu rohu s trojúhelníkem; pouzdro musí být QMC5883L; mostíky pod pouzdrem nejsou vidět, změřit sousední piny";
+IC1;RT9080-33GJ5;B;125.3;71.4;180.0;pin 1 (VIN);vlevo nahoře;126.55;70.46;+5V;ANO, čára nad pinem 1;"SOT-23-5 jde osadit jen jedním směrem (3 vývody vlevo, 2 vpravo); mostík mezi piny 1-2-3 = zkrat +5V na GND";
+D1;SMF5V0A;B;125.05;74.3;180.0;katoda (pad 1);vlevo;126.5;74.3;+5V;ANO, uzavřený konec rámečku;"proužek k uzavřenému konci (k J1); obráceně zkratuje +5V v propustném směru";
+D2;LED;F;105.0;70.0;90.0;katoda (pad 1);dole;105.0;70.875;Net-(D2-K);ANO, uzavřený konec rámečku;katodu LED ověřit multimetrem, značení LG-Q396 neověřeno;
+Q1;BSS138;B;106.8;78.4375;90.0;pin 1 (gate);vlevo dole;107.75;79.375;Net-(Q1-G);ANO, trojúhelník u pinu 1;"SOT-23 jde osadit jen jedním směrem; ověřit kód BSS138";
+J1;Conn_01x06;B;128.75;81.525;-90.0;pin 1 (+5V);nahoře (blíž k D1);126.9;78.4;+5V;"ČÁSTEČNĚ, jen krátká čára u pinu 1; chybí 1 i +5V";"otvor pro kabel k levé hraně; před připojením propípat pin 1 = +5V, pin 2 = GND";

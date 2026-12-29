@@ -1,0 +1,37 @@
+﻿velicina;hodnota;jednotka;vypocet_a_zdroj
+Odber 3V3 akvizice;17.1;mA;U1 13+2,3 (tab.14), U2 0,45 (100Hz), LED 1,3
+Odber 3V3 spicka;103.9;mA;U1 100 inrush + U2 2,6 + LED
+LED proud;1.3;mA;Vf 2,0 V odhad, R1 1k
+Rezerva RT9080, baterie min (4,71-0,35);0.95;V;"vstup - 20 mV kabel - 3,3 - max. ubytek umerne 104 mA; Schottky 0,35 V odhad"
+Rezerva AP2112, baterie min (4,71-0,35);0.97;V;"vstup - 20 mV kabel - 3,3 - max. ubytek umerne 104 mA; Schottky 0,35 V odhad"
+Rezerva MIC5504, baterie min (4,71-0,35);0.91;V;"vstup - 20 mV kabel - 3,3 - max. ubytek umerne 104 mA; Schottky 0,35 V odhad"
+Rezerva RT9080, USB min (4,40-0,35);0.64;V;"vstup - 20 mV kabel - 3,3 - max. ubytek umerne 104 mA; Schottky 0,35 V odhad"
+Rezerva AP2112, USB min (4,40-0,35);0.66;V;"vstup - 20 mV kabel - 3,3 - max. ubytek umerne 104 mA; Schottky 0,35 V odhad"
+Rezerva MIC5504, USB min (4,40-0,35);0.6;V;"vstup - 20 mV kabel - 3,3 - max. ubytek umerne 104 mA; Schottky 0,35 V odhad"
+Ztrata LDO typ 4,8 V, akvizice;25.6;mW;dT = 4.8 K RT9080 (189,4), 4.7 K AP2112, 6.5 K MIC5504
+Ztrata LDO 5,2 V, trvale 104 mA (nerealne nejhorsi);197.4;mW;dT = 37.4 K RT9080 (189,4), 36.3 K AP2112, 49.9 K MIC5504
+Kapacita na 3V3;5.0;uF;C4 4,7 + C3,C5,C6 3x0,1
+Min. doba nabehu 0-3,3 V;82.5;us;V_IO ramp min 25 us/V (tab.11)
+Rampa AP2112 tS typ;6.1;us/V;datasheet, 1 uF
+Rampa MIC5504 tON typ;15.2;us/V;datasheet, 1 uF
+Rampa MIC5504 tON max;37.9;us/V;datasheet, 1 uF
+Rampa omezena proudem RT9080 1,1 A;4.5;us/V;C/I
+Rampa omezena proudem RT9080 0,6 A foldback;8.3;us/V;C/I
+Rampa omezena proudem MIC5504 0,63 A;7.9;us/V;C/I
+Rampa omezena proudem AP2112 1 A? neznamo, 50 mA foldback;100.0;us/V;C/I
+Rampa pri soft-startu FC;800.0;us/V;4 ms / 5 V, vystup sleduje vstup
+Hot-plug kabel 0.1 m, 4.4 V;6.85;V;"bez D1 6.93 V; Imax 9.9 A; nad 6,5 V 381 ns; L=0.12uH R=0.12, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.1 m, 4.8 V;7.07;V;"bez D1 7.56 V; Imax 10.8 A; nad 6,5 V 536 ns; L=0.12uH R=0.12, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.1 m, 5.2 V;7.24;V;"bez D1 8.19 V; Imax 11.7 A; nad 6,5 V 686 ns; L=0.12uH R=0.12, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.2 m, 4.4 V;6.81;V;"bez D1 6.85 V; Imax 7.8 A; nad 6,5 V 448 ns; L=0.19uH R=0.16, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.2 m, 4.8 V;7.0;V;"bez D1 7.47 V; Imax 8.5 A; nad 6,5 V 653 ns; L=0.19uH R=0.16, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.2 m, 5.2 V;7.15;V;"bez D1 8.09 V; Imax 9.2 A; nad 6,5 V 849 ns; L=0.19uH R=0.16, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.3 m, 4.4 V;6.75;V;"bez D1 6.75 V; Imax 6.6 A; nad 6,5 V 473 ns; L=0.26uH R=0.20, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.3 m, 4.8 V;6.95;V;"bez D1 7.36 V; Imax 7.2 A; nad 6,5 V 734 ns; L=0.26uH R=0.20, tvrdy zdroj (nejhorsi)"
+Hot-plug kabel 0.3 m, 5.2 V;7.08;V;"bez D1 7.97 V; Imax 7.7 A; nad 6,5 V 969 ns; L=0.26uH R=0.20, tvrdy zdroj (nejhorsi)"
+Pole u U2: +5V u J1/D1 (bez navratu);0.142;uT;d=24 mm, uhel 0.41 st. proti 20 uT
+Pole u U2: smycka LED (bez navratu);0.017;uT;d=15.5 mm, uhel 0.05 st. proti 20 uT
+Pole u U2: VDDIO cesta pod U2, 2,6 mA;1.04;uT;d=0.5 mm, uhel 2.98 st. proti 20 uT
+Odpor IC1.5 -> U1.17;12.6;mohm;"11,5 mm x 0,508 mm + prokov; limit 200"
+TVS zbytkovy proud;5;uA max;Vishay 85881 pri 5 V
+Rampa RT9080 z grafu;120;us/V;prumer 0-3,3 V za asi 400 us (Power On from EN, str. 10), prvnich 1,4 V asi 15-20 us/V, odecet z obrazku
