@@ -12,12 +12,14 @@ ať to spolužák zohlední v návrhu desky: Betaflight má vestavěné ovladač
 
 ## Hardware (HW/)
 
-- `HW/Dron/` – letová jednotka / Flight Controller `STM32F405RGT6` + `ICM-42688-P` + `BMP280` + `W25Q128JVS` + `E28-2G4M12SX` + `TPS54331D` (hotovo, 4vrstvé PCB `57.5 × 50 mm`, M3 rozteč `56 × 42 mm`, `ERC/DRC/Parity 0/0/0`, výrobní Gerbery + BOM ve složce `production/`)
-- `HW/Dron_GPS/` – externí GNSS + kompas modul `SAM-M10Q` + `QMC5883L` (hotovo, 4vrstvé PCB, výrobní Gerbery + BOM ve složce `production/`)
-- `HW/Dron_Controler/` – dálkový ovladač (hotovo, výrobní Gerbery + BOM ve složce `production/`)
-- `HW/Dron_ESC/` – 4-in-1 ESC pro 4S LiPo (`4× STM32G071KBU6N` + `4× FD6288Q` + `24× BSC028N06LS3` + `TPS54331D` + `NCP718` + `INA139`; schémata ověřená `ERC 0/0`, rozmístění součástek hotovo, připraveno k routování)
-- `HW/3d/` – barevné interaktivní 3D modely (`.glb`, včetně nepájivé masky, mědi, potisku a barevných součástek) + webový 3D prohlížeč (`HW/3d/index.html`) + `.stl` modely pro rychlý náhled přímo na GitHubu
-- `HW/soucastky.md` – poznámky k součástkám a objednávání (přejmenováno z původního `HW / součástky` kvůli kompatibilitě s Windows)
+- `HW/Dron/` – letová jednotka / Flight Controller `STM32F405RGT6` + `ICM-42688-P` + `DPS368` + `W25Q128JVS` + `E28-2G4M12SX` + `TPS54331D` (hotovo, 4vrstvé PCB `65 × 50 mm`, `ERC/DRC 0/0`, výrobní Gerbery + BOM ve složce `production/`)
+- `HW/Dron_GPS/` – externí GNSS + kompas modul `SAM-M10Q` + `QMC5883L` (hotovo, 4vrstvé PCB `40 × 40 mm`, výrobní Gerbery + BOM ve složce `production/`)
+- `HW/Dron_Controler/` – dálkový ovladač `STM32G431KBT6` + `E28-2G4M12SX` + `BQ24072` + `TPS63021` + `2× FJ08K-S` (hotovo, 4vrstvé PCB `131 × 66 mm`, výrobní Gerbery + BOM ve složce `production/`)
+- `HW/Dron_ESC/` – 4-in-1 ESC pro 4S LiPo (`4× STM32G071K8U6` + `4× FD6288Q` + `24× BSC028N06NS` + `TPS54331D` + `NCP718` + `INA139`; hotovo, 6vrstvé PCB `103 × 50 mm`, `ERC/DRC 0/0`, výrobní Gerbery + JLCPCB PCBA BOM/CPL ve složce `production/`)
+- `HW/3d/` – barevné interaktivní 3D modely (`.glb`) + webový 3D prohlížeč (`HW/3d/index.html`) + `.stl` modely
+- `HW/renders/` – 12 high-res 3D renderů všech 4 desek (`top`, `bottom`, `iso`) se všemi 3D modely součástek
+- `HW/HORNET_KM_KOMPLETNI_BOM.md` (+ `.xlsx`) – kompletní BOM a rozpočet projektu (50 / 50)
+- `HW/audity/` – archiv všech HW/PCB auditů, protokolů oprav a poznámek
 
 ### 3D náhledy PCB (barevný interaktivní 3D prohlížeč + obrázky)
 
