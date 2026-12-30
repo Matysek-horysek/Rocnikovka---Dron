@@ -1474,6 +1474,17 @@
 			(uuid "3a8f2803-a506-4b69-9d44-2b7c664e0b4f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/Joystick_FJ08K-S.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
@@ -5191,6 +5202,17 @@
 			(uuid "32323ff6-9f18-4cd0-807a-d715a3da7516")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/E28-2G4M12SX.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
 		(layer "F.Cu")
@@ -6716,6 +6738,17 @@
 			(uuid "6ffc80e8-c6d6-450c-b1b8-76d03b18a26a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/SK12D07VG4.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "SW_Push_4pin:SW_PUSH_6mm"
 		(layer "F.Cu")
@@ -8414,6 +8447,17 @@
 			(uuid "b6e2ced8-cb6f-483a-814d-7ca8f6308505")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/Joystick_FJ08K-S.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 		(layer "F.Cu")
@@ -10110,7 +10154,7 @@
 			(uuid "e2eb2baa-ea58-45a4-8836-ac5b95fdd484")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Taiyo-Yuden_NR-40xx.step"
+		(model "${KIPRJMOD}/3dmodels/L_Taiyo-Yuden_NRS4018_4x4mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12779,7 +12823,7 @@
 			(uuid "f60a713e-8869-4d9f-9f45-144501ba8c79")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13942,6 +13986,17 @@
 			(uuid "561812be-6b50-4a8f-8af4-7221f4930654")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/TPS63021DSJR_VSON14.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SMF"
 		(layer "B.Cu")

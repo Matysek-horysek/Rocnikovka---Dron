@@ -1867,6 +1867,17 @@
 			(uuid "8399f7e1-f877-4b88-a66a-a0b3cd88a8d3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/SAM-M10Q-00B.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint ""
 		(layer "F.Cu")
@@ -4682,6 +4693,17 @@
 			(uuid "ec88c071-5f3d-4aea-b5ba-86fbda66700d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "B.Cu")
