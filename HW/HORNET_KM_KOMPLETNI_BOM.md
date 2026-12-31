@@ -1,25 +1,25 @@
 # HORNET-KM — Kompletní BOM & Rozpočet (Matyáš & Jakub 50 / 50)
 
 > **Excel verze se živými vzorci ke stažení:** [`HORNET_KM_KOMPLETNI_BOM.xlsx`](./HORNET_KM_KOMPLETNI_BOM.xlsx)  
-> **Kurz banky:** `1 EUR = 24.53 CZK` | Všechny ceny jsou ověřené z košíků a faktur (včetně DPH a dopravy).
+> **Kurz banky:** `1 EUR = 24.53 CZK` | Všechny ceny jsou ověřené z košíků, výpisu z účtu a faktur (včetně DPH a dopravy).
 
 ## 1. Přehled rozpočtu (dělení napůl 50 / 50)
 
 | Obchod / Sekce | Obsah objednávky | Stav | Cena (EUR) | Celkem (Kč) | Matyáš (÷ 2) | Jakub (÷ 2) |
 | :--- | :--- | :---: | ---: | ---: | ---: | ---: |
-| **JLCPCB** | 4× PCB (ESC 6L PCBA + FC, GPS, Ovladač HASL) + 3× šablona + doprava | Čeká na EDU | €436,52 | **10 707,84 Kč** | 5 353,92 Kč | 5 353,92 Kč |
-| **LCSC.com** | 16 čipů vč. `ICM-42688-P` + doprava + EU Tariff (`€25`) | V košíku | €106,66 | **2 616,37 Kč** | 1 308,18 Kč | 1 308,18 Kč |
+| **JLCPCB** | 4× PCB (ESC 6L PCBA + FC, GPS, Ovladač HASL) + 3× šablona + FedEx DDP vč. DPH | Čeká na EDU | €516,00 | **12 657,48 Kč** | 6 328,74 Kč | 6 328,74 Kč |
+| **LCSC.com** | 16 čipů vč. `ICM-42688-P` + doprava + EU Tariff (strženo z účtu) | **OBJEDNÁNO** | €106,66 | **2 771,81 Kč** | 1 385,90 Kč | 1 385,90 Kč |
 | **TME.eu** | 37 pasivek, diod, TVS, USB-C, bzučák, `C14` + doprava | V košíku | — | **1 171,29 Kč** | 585,65 Kč | 585,65 Kč |
 | **FYFT.cz** | 4× `ECOII 2306 2400KV` + `4S 1800mAh 120C` + `u.FL` anténa + doprava | V košíku | — | **3 033,00 Kč** | 1 516,50 Kč | 1 516,50 Kč |
 | **LaskaKit.cz** | 2× `FJ08K-S`, `1S 1000mAh`, Pigtail, anténa nRF24 + doprava − kupon | **KOUPENO** | — | **371,00 Kč** | 185,50 Kč | 185,50 Kč |
 | **AliExpress (LoRa)** | 2× `E28-2G4M12SX` + clo (`88,36 Kč`) + poplatek (`58,90 Kč`) | **KOUPENO** | — | **426,76 Kč** | 213,38 Kč | 213,38 Kč |
-| **CELKEM OVĚŘENÉ** | **Součet všech reálných košíků a faktur** | **OVĚŘENO** | **€543,18** | **18 326,26 Kč** | **9 163,13 Kč** | **9 163,13 Kč** |
+| **CELKEM OVĚŘENÉ** | **Součet všech reálných košíků a faktur** | **OVĚŘENO** | **€622,66** | **20 431,34 Kč** | **10 215,67 Kč** | **10 215,67 Kč** |
 | *Zbývá dokoupit (odhad)* | *`XT60` + 12AWG, `JST-GH` kabely 8P/6P, vrtule 5", rám* | *Odhad* | — | *320,00 Kč* | *160,00 Kč* | *160,00 Kč* |
-| **CELKEM PROJEKT** | **Kompletní odhad projektu HORNET-KM** | | | **18 646,26 Kč** | **9 323,13 Kč** | **9 323,13 Kč** |
+| **CELKEM PROJEKT** | **Kompletní odhad projektu HORNET-KM** | | | **20 751,34 Kč** | **10 375,67 Kč** | **10 375,67 Kč** |
 
-- **Již zaplaceno doma (LaskaKit + LoRa E28):** **797,76 Kč** → **398,88 Kč** na osobu.
+- **Již reálně zaplaceno (LCSC + LaskaKit + LoRa E28):** **3 569,57 Kč** → **1 784,78 Kč** na osobu.
 
-## 2. Plošné spoje — JLCPCB (`€436,52` bez EDU slevy)
+## 2. Plošné spoje — JLCPCB (`€516,00` vč. FedEx DDP a 21 % DPH, před EDU slevou)
 
 | Deska / Položka | Popis | Množství | Celkem (EUR) | Celkem (Kč) | Podíl ÷ 2 |
 | :--- | :--- | :---: | ---: | ---: | ---: |
@@ -31,32 +31,32 @@
 | Dron FC šablona | SMT Stencil 380×280 mm (Top, No-Framework) | 1 ks šablona | €6,75 | 165,58 Kč | 82,79 Kč |
 | Ovladač PCB | Dron_Controler_JLCPCB_Y11 — 4L PCB (1.6mm, HASL) | 5 ks PCB | €29,42 | 721,67 Kč | 360,84 Kč |
 | Ovladač šablona | SMT Stencil 380×280 mm (Bottom, No-Framework) | 1 ks šablona | €6,75 | 165,58 Kč | 82,79 Kč |
-| Doprava + DPH | Doprava + IOSS DPH + poplatky JLCPCB (do celkových €436,52) | vč. DPH | €54,68 | 1 341,30 Kč | 670,65 Kč |
-| **JLCPCB CELKEM** | **4× PCB + 2× PCBA ESC + 3× šablona + doprava/DPH** | | **€436,52** | **10 707,84 Kč** | **5 353,92 Kč** |
+| Doprava + DPH | FedEx Express DDP + 21% DPH + UHF (po zmenšení šablon na €516 celkem) | vč. DPH (DDP) | €134,16 | 3 290,94 Kč | 1 645,47 Kč |
+| **JLCPCB CELKEM** | **4× PCB + 2× PCBA ESC + 3× šablona + FedEx DDP / DPH** | | **€516,00** | **12 657,48 Kč** | **6 328,74 Kč** |
 
-## 3. Elektronika — LCSC.com (16 položek, celkem `€106,66`)
+## 3. Elektronika — LCSC.com (OBJEDNÁNO — strženo `2 771,81 Kč`)
 
-| Deska | Ref | Součástka | Pouzdro | LCSC | Ks | Cena / ks | Celkem (EUR) | Celkem (Kč) | Podíl ÷ 2 | Poznámka |
-| :--- | :--- | :--- | :--- | :--- | :---: | ---: | ---: | ---: | ---: | :--- |
-| Dron_FC | `U2` | STM32F405RGT6 (MCU) | LQFP-64 | `C15742` | 1 | €0.0000 | €0,00 | 0,00 Kč | 0,00 Kč | Sample ZDARMA! (pův. €6,88) — ST originál |
-| Dron_FC | `U6` | DPS368XTSA1 (Barometr) | VLGA-8 | `C3232508` | 1 | €3.8494 | €3,85 | 94,44 Kč | 47,22 Kč | Pinově 100% náhrada za BMP280 |
-| Dron_FC | `U3` | W25Q128JVSIQ (Flash 128Mbit) | SOIC-8 208mil | `C113767` | 1 | €0.0000 | €0,00 | 0,00 Kč | 0,00 Kč | Sample ZDARMA! (pův. €2,25) — Winbond |
-| Dron_FC | `U1` | TPS54331DR (5V 3A Buck) | SOIC-8 | `C9865` | 5 | €0.2740 | €1,37 | 33,61 Kč | 16,80 Kč | 5 ks v košíku (rezerva) |
-| Dron_FC + GPS | `IC1 (FC+GPS)` | RT9080-33GJ5 (3.3V LDO) | TSOT-23-5 | `C841192` | 5 | €0.1093 | €0,55 | 13,49 Kč | 6,75 Kč | NE RT9080N! Pokryje FC + GPS |
-| Dron_FC | `Y1` | Krystal 8 MHz (CL = 12 pF) | SMD 5032-2P | `C2450805` | 2 | €1.7088 | €3,42 | 83,89 Kč | 41,95 Kč | 5032 2-pin, přesně CL = 12 pF |
-| Dron_FC | `L1` | Cívka 6.8 uH (Isat 6 A) | SMD 7.1x6.6 | `C3224095` | 2 | €1.4083 | €2,82 | 69,17 Kč | 34,59 Kč | Bourns 6.8uH 6A |
-| Dron_FC | `J1` | JST-GH 8-pin SMD (ESC) | JST-GH 1.25mm | `C265111` | 5 | €0.3879 | €1,94 | 47,59 Kč | 23,79 Kč | Originál JST (MOQ 5) |
-| Dron_FC + GPS | `J2 (FC), J1 (GPS)` | JST-GH 6-pin SMD (GPS) | JST-GH 1.25mm | `C133065` | 5 | €0.2498 | €1,25 | 30,66 Kč | 15,33 Kč | Originál JST (MOQ 5), FC + GPS |
-| Dron_GPS | `U1` | SAM-M10Q-00B (GNSS u-blox) | LGA-20 | `C5443880` | 1 | €18.6127 | €18,61 | 456,50 Kč | 228,25 Kč | u-blox M10 s integrovanou anténou |
-| Dron_Controler | `U5` | STM32G431KBT6 (MCU) | LQFP-32 | `C529357` | 1 | €10.7102 | €10,71 | 262,72 Kč | 131,36 Kč | ST originál |
-| Dron_Controler | `U1` | BQ24072RGTR (LiPo nabíječka) | VQFN-16 3x3 | `C140288` | 2 | €1.0028 | €2,01 | 49,31 Kč | 24,65 Kč | TI 1.5A nabíječka (1 ks + rezerva) |
-| Dron_Controler | `U4` | TPS63021DSJT (3.3V Buck-Boost) | VSON-14 | `C2070616` | 2 | €5.3327 | €10,67 | 261,74 Kč | 130,87 Kč | TI Buck-Boost (1 ks + rezerva) |
-| Dron_Controler | `L1` | Cívka 2.2 uH (Isat 3 A) | SMD 4x4mm | `C92959` | 5 | €0.0948 | €0,47 | 11,53 Kč | 5,76 Kč | Taiyo Yuden (MOQ 5) |
-| Dron_Controler | `J3` | JST-SH 2-pin SMD (LiPo) | JST-SH 1.0mm | `C160402` | 5 | €0.1206 | €0,60 | 14,72 Kč | 7,36 Kč | Originál JST (MOQ 5) |
-| Dron_FC | `U5` | ICM-42688-P (IMU 6-osa) | LGA-14 | `C1850418` | 1 | €21.2549 | €21,25 | 521,26 Kč | 260,63 Kč | TDK InvenSense originál |
-| Doprava | — | Global Direct Standard Line (`€10,14 − €8,00` sleva) | — | — | 1 | — | €2,14 | 52,49 Kč | 26,25 Kč | 10–18 prac. dnů |
-| EU Tariff | — | EU celní poplatky (`Duty €15 + UHF €10`) | — | — | 1 | — | €25,00 | 613,25 Kč | 306,62 Kč | Secure Checkout |
-| **LCSC CELKEM** | | **Včetně `ICM-42688-P`, dopravy a EU Tariffu** | | | | | **€106,66** | **2 616,37 Kč** | **1 308,18 Kč** | |
+| Deska | Ref | Součástka | Pouzdro | LCSC | Ks | Cena / ks | Celkem (EUR) | Poznámka |
+| :--- | :--- | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
+| Dron_FC | `U2` | STM32F405RGT6 (MCU) | LQFP-64 | `C15742` | 1 | €0.0000 | €0,00 | Sample ZDARMA! (pův. €6,88) — ST originál |
+| Dron_FC | `U6` | DPS368XTSA1 (Barometr) | VLGA-8 | `C3232508` | 1 | €3.8494 | €3,85 | Pinově 100% náhrada za BMP280 |
+| Dron_FC | `U3` | W25Q128JVSIQ (Flash 128Mbit) | SOIC-8 208mil | `C113767` | 1 | €0.0000 | €0,00 | Sample ZDARMA! (pův. €2,25) — Winbond |
+| Dron_FC | `U1` | TPS54331DR (5V 3A Buck) | SOIC-8 | `C9865` | 5 | €0.2740 | €1,37 | 5 ks v košíku (rezerva) |
+| Dron_FC + GPS | `IC1 (FC+GPS)` | RT9080-33GJ5 (3.3V LDO) | TSOT-23-5 | `C841192` | 5 | €0.1093 | €0,55 | NE RT9080N! Pokryje FC + GPS |
+| Dron_FC | `Y1` | Krystal 8 MHz (CL = 12 pF) | SMD 5032-2P | `C2450805` | 2 | €1.7088 | €3,42 | 5032 2-pin, přesně CL = 12 pF |
+| Dron_FC | `L1` | Cívka 6.8 uH (Isat 6 A) | SMD 7.1x6.6 | `C3224095` | 2 | €1.4083 | €2,82 | Bourns 6.8uH 6A |
+| Dron_FC | `J1` | JST-GH 8-pin SMD (ESC) | JST-GH 1.25mm | `C265111` | 5 | €0.3879 | €1,94 | Originál JST (MOQ 5) |
+| Dron_FC + GPS | `J2 (FC), J1 (GPS)` | JST-GH 6-pin SMD (GPS) | JST-GH 1.25mm | `C133065` | 5 | €0.2498 | €1,25 | Originál JST (MOQ 5), FC + GPS |
+| Dron_GPS | `U1` | SAM-M10Q-00B (GNSS u-blox) | LGA-20 | `C5443880` | 1 | €18.6127 | €18,61 | u-blox M10 s integrovanou anténou |
+| Dron_Controler | `U5` | STM32G431KBT6 (MCU) | LQFP-32 | `C529357` | 1 | €10.7102 | €10,71 | ST originál |
+| Dron_Controler | `U1` | BQ24072RGTR (LiPo nabíječka) | VQFN-16 3x3 | `C140288` | 2 | €1.0028 | €2,01 | TI 1.5A nabíječka (1 ks + rezerva) |
+| Dron_Controler | `U4` | TPS63021DSJT (3.3V Buck-Boost) | VSON-14 | `C2070616` | 2 | €5.3327 | €10,67 | TI Buck-Boost (1 ks + rezerva) |
+| Dron_Controler | `L1` | Cívka 2.2 uH (Isat 3 A) | SMD 4x4mm | `C92959` | 5 | €0.0948 | €0,47 | Taiyo Yuden (MOQ 5) |
+| Dron_Controler | `J3` | JST-SH 2-pin SMD (LiPo) | JST-SH 1.0mm | `C160402` | 5 | €0.1206 | €0,60 | Originál JST (MOQ 5) |
+| Dron_FC | `U5` | ICM-42688-P (IMU 6-osa) | LGA-14 | `C1850418` | 1 | €21.2549 | €21,25 | TDK InvenSense originál |
+| Doprava | — | Global Direct Standard Line (`€10,14 − €8,00` sleva) | — | — | 1 | — | €2,14 | 10–18 prac. dnů |
+| EU Tariff | — | EU celní poplatky (`Duty €15 + UHF €10`) | — | — | 1 | — | €25,00 | Secure Checkout |
+| **LCSC CELKEM** | | **OBJEDNÁNO — přesně strženo z účtu: `2 771,81 Kč` (`1 385,90 Kč` / osobu)** | | | | | **€106,66** | |
 
 ## 4. Elektronika — TME.eu (37 položek, ceny vč. 21 % DPH)
 
